@@ -42,7 +42,7 @@ The profile establishes the following important relationships:
 - **Pathology Observation** — `result` links the report to the individual pathology results and measurements.
 - **Practitioner / PractitionerRole / Organization** — `performer` identifies the party responsible for performing the investigation, while `resultsInterpreter` identifies the party responsible for interpreting or reviewing the results.
 
-### Report Presentation
+### Lab Report Presentation
 
 The `presentedForm` element is mandatory and is intended to support exchange of the complete human-readable pathology report in addition to the structured FHIR representation. The profile requires the content type and report data to be present. The language may also be specified using the language ValueSet defined for the Fiji Implementation Guide.
 

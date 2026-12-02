@@ -12,7 +12,7 @@ The profile references Fiji-specific patient, encounter, practitioner, practitio
 
 A medication request records the details of a medication that is requested or prescribed for a patient, including the medication, the status and intent of the request, the requester, the date the request was authored, and any associated clinical reasons and dosage instructions.
 
-### Scope and Usage
+### Scope and Usage {#medreq-scope-and-usage}
 
 This profile is intended for use when recording medication requests in Fiji healthcare information systems. It supports:
 
@@ -69,7 +69,7 @@ Both elements are optional and marked Must Support. Implementations should suppo
 
 The `dosageInstruction` element supports instructions for medication use. Its `text` sub-element provides a human-readable representation that can be displayed in clinical applications and used to communicate medication directions. Both elements are marked Must Support but are not made mandatory by this profile.
 
-### Referenced Fiji Profiles
+### Referenced Fiji Profiles {#medreq-referenced-fiji-profiles}
 
 Where the profile restricts references to Fiji-specific resources, the target resources are:
 

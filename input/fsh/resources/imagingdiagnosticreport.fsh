@@ -49,7 +49,7 @@ Both slices are optional individually, but at least one `category` element is re
 
 This approach avoids combining multiple modality codes into a single code or comma-separated value and allows multiple classifications to be represented using standard FHIR coding structures.
 
-### Report Presentation
+### Imaging Report Presentation
 
 At least one `presentedForm` is required so that the diagnostic report can be exchanged in a human-readable or otherwise renderable form. The content type and encoded data are required. Where appropriate, implementations may provide the final report as a PDF document using `application/pdf`.
 

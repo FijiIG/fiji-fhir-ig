@@ -29,7 +29,7 @@ This profile can be used to represent both confirmed allergies and other adverse
 | `reaction.manifestation` | 1..* | ✓ | **Clinical symptoms/signs associated with the adverse reaction.** Bound to the [Condition (Diagnosis) Value Set](ValueSet-fiji-condition-code-vs.html) using a preferred binding. |
 | `reaction.severity` | 0..1 | ✓ | Indicates the severity of the reaction, such as mild, moderate, or severe. |
 
-#### Terminology
+#### Terminology {#allergy-terminology}
 
 The following terminology bindings are defined by this profile:
 

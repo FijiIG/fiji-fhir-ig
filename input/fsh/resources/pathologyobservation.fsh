@@ -36,7 +36,7 @@ The profile supports two approaches for grouping related results:
 | `component.value[x]`         |        0..1 |      Yes     | Contains the value of the component observation.                                                                                                                                                |
 | `component.dataAbsentReason` |        0..1 |      Yes     | Provides a reason when a component result is not available.                                                                                                                                     |
 
-### Terminology
+### Terminology {#pathobs-terminology}
 
 The following terminology bindings are defined by this profile:
 

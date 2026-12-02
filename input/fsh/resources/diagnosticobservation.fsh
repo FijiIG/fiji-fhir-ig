@@ -28,7 +28,7 @@ The profile is intended to support the representation of individual diagnostic f
 | `component.value[x]` | 0..1 | The result of the component observation. |
 | `component.dataAbsentReason` | 0..1 | Provides a reason when the value of a component observation is not available. |
 
-#### Terminology Bindings
+#### Terminology Bindings {#diagobs-terminology-bindings}
 
 | Element | Value Set | Binding | Purpose |
 |---|---|---|---|

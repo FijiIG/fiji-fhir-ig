@@ -9,7 +9,7 @@ The Fiji Medication Dispense profile defines the minimum expectations for record
 
 The profile introduces a mandatory mSupply dispense identifier to support consistent identification and traceability of dispensing records across systems. It also constrains references to Fiji-specific profiles to improve interoperability between Fiji healthcare information systems.
 
-### Scope and Usage
+### Scope and Usage {#meddisp-scope-and-usage}
 
 This profile is intended for recording medication dispensing events, including the supply of medications in response to an authorized prescription. It supports:
 
@@ -106,7 +106,7 @@ Where a dispense fulfils a prescription, the dosage instructions should be consi
 
 Neither `dosageInstruction` nor `dosageInstruction.text` is made mandatory by the profile.
 
-### Referenced Fiji Profiles
+### Referenced Fiji Profiles {#meddisp-referenced-fiji-profiles}
 
 | Profile | Purpose |
 |---|---|

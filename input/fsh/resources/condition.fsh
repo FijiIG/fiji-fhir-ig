@@ -27,7 +27,7 @@ Free text entry should only be permitted if no coded value is available or to re
 * evidence.code - coded concept for the manifestation or symptom leading to diagnosis (there may be multiple values).  It is preferred that these concepts 
 be derived from [Condition Evidence Value Set](ValueSet-fiji-evidence-vs.html) SNOMED CT clinical finding or procedure sets, or LOINC lab studies or radiology codes.
 
-### Terminology  
+### Terminology {#cond-terminology}
 
 As noted above, it is intended that future deployments will use SNOMED CT valuesets for most coded concepts,  but current and 
 past information is dominantly recorded using ICD-10-AM terminology for condition codes.

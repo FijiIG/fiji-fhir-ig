@@ -33,7 +33,7 @@ The following elements must be recorded:
   * `reaction.date` - mandatory if a reaction is recorded.  The date/time the adverse reaction started.
   * `reaction.detail`  - mandatory if a reaction is recorded. This is a reference to an Observation that describes the adverse reaction.
 
-### Terminology  
+### Terminology {#imm-terminology}
 
 Immunization.vaccineCode.coding shall be populated by one of the codes from [Immunization Value Set](ValueSet-imm-vs.html) where such a code exists
 for the vaccine.  Additional codes may be used where no matching code is present.

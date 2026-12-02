@@ -56,7 +56,7 @@ The `location.location` element identifies where the encounter occurred and is r
 
 The `serviceProvider` identifies the organisation responsible for the healthcare service and is restricted to a `FijiOrganization`.
 
-### Terminology Bindings
+### Terminology Bindings {#enc-terminology-bindings}
 
 | Element | Value Set | Binding |
 |---|---|---|

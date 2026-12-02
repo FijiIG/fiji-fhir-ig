@@ -13,7 +13,7 @@ It also supports Fiji-specific naming conventions through `FijiHumanName`, admin
 
 The profile encourages the use of Fiji-specific resource profiles where available, while retaining compatibility with standard FHIR resources.
 
-### Scope and Usage
+### Scope and Usage {#patient-scope-and-usage}
 
 `FijiPatient` is intended to represent a person receiving or having received healthcare services within the scope of the Fiji Implementation Guide.
 
