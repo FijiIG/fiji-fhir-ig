@@ -104,7 +104,7 @@ To create or derive another IG from this content, you will need to use a text ed
   ```
 
 ### References and Acknowledgements
-* [FHIR Shorthand repository for this IG](https://github.com/healthinfoservices/fiji-fhir-ig)
+* [FHIR Shorthand repository for this IG](https://github.com/FijiIG/fiji-fhir-ig)
 * [FHIR Shorthand FSH](https://build.fhir.org/ig/HL7/fhir-shorthand/overview.html)
 * [FHIR Shorthand training][fsh-url]
 * [Guidance for FHIR IG Creation](https://build.fhir.org/ig/FHIR/ig-guidance/best-practice.html#pages-and-organization)
@@ -117,5 +117,5 @@ To create or derive another IG from this content, you will need to use a text ed
 [linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg
 [fsh-badge]: https://fshschool.org/favicon.ico
 [fsh-url]: https://fshschool.org/
-[license-url]: https://pacific-base-ig.healthinfoservices.net/LICENSE.txt
+
 
