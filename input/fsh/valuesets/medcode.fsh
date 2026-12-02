@@ -10,6 +10,6 @@ Provisionally SNOMED CT medication refset and ATC codes have also been added.
 
 * include codes from system FijiMedCS
 // Include all SNOMED concepts descending from the Pharmaceutical/biologic product hierarchy."
-* include codes from system $SCT where constraint = "< 105590001"
+* include codes from system $SCT where constraint = "< 373873005"
 // Include all therapeutic classification codes from the WHO ATC system."
 * include codes from system $ATC
