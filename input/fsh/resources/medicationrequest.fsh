@@ -93,7 +93,7 @@ Must Support does not, by itself, make an element mandatory or require that it b
 
 For this profile, `status`, `intent`, `medication[x]`, `authoredOn`, and `requester` are mandatory and Must Support. Other Must Support elements remain optional unless their cardinality is constrained elsewhere.
 
-### Alignment with Regional IGs
+### Alignment with Regional IGs {#medreq-alignment-with-regional-igs}
 
 The following specifications have been reviewed in the development of this profile:
 

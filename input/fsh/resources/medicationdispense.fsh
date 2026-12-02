@@ -127,7 +127,7 @@ Must Support does not, by itself, make an element mandatory or require it to be 
 
 For this profile, mandatory elements include the identifier and mSupply identifier slice, `status`, `medication[x]`, `subject`, `performer`, `performer.actor`, `authorizingPrescription`, `quantity`, and `whenHandedOver`. Other Must Support elements remain optional unless their cardinality is constrained elsewhere.
 
-### Alignment with Regional IGs
+### Alignment with Regional IGs {#meddisp-alignment-with-regional-igs}
 
 The following specifications have been reviewed in the development of this profile:
 

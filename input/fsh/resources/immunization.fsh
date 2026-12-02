@@ -38,7 +38,7 @@ The following elements must be recorded:
 Immunization.vaccineCode.coding shall be populated by one of the codes from [Immunization Value Set](ValueSet-imm-vs.html) where such a code exists
 for the vaccine.  Additional codes may be used where no matching code is present.
 
-### Alignment with Regional IGs  
+### Alignment with Regional IGs {#imm-alignment-with-regional-igs}
 
 The following specifications have been reviewed in development of this profile. 
 -	Australian Clinical Data for Interoperability Release 2

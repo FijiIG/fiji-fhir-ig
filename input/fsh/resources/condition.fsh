@@ -32,7 +32,7 @@ be derived from [Condition Evidence Value Set](ValueSet-fiji-evidence-vs.html) S
 As noted above, it is intended that future deployments will use SNOMED CT valuesets for most coded concepts,  but current and 
 past information is dominantly recorded using ICD-10-AM terminology for condition codes.
 
-### Alignment with Regional IGs  
+### Alignment with Regional IGs {#condition-alignment-with-regional-igs}
 
 The following specifications have been reviewed in development of this profile. 
 -	Australian Clinical Data for Interoperability Release 2
