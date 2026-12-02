@@ -6,7 +6,7 @@ Description: """
 This profile defines the requirements and usage of a resource recording Blood Pressure vital observations.
 It is based on the FHIR Blood Pressure Profile and adapted as required for the Fiji Core Implementation Guide.
 
-### Mandatory elements  
+### Mandatory elements {#bp-mandatory-elements}
 The following elements must be recorded:
 * status - one of the following codes (registered | preliminary | final | amended +)
 * code - code defining this is a blood pressure measurement

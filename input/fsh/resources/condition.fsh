@@ -9,7 +9,7 @@ Description: """
 This profile sets minimum expectations for an Condition resource to record, search, and fetch diagnoses or problmen-list items 
 associated with a patient. 
 
-### Mandatory elements  
+### Mandatory elements {#cond-mandatory-elements}
 The following elements must be recorded:
 * code - a coded concept for the condition.  The recommendation for future terminology of this element should be selected from [Condition (Diagnosis) Value Set](ValueSet-fiji-condition-code-vs.html) SNOMED CT 
  Clinical Finding or Situation with Explicit Context reference sets.   Current and past records may use ICD-10 AM terminology.

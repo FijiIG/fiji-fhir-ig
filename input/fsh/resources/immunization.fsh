@@ -9,7 +9,7 @@ Description: """
 This profile sets minimum expectations for an Immunization resource to record, search, and fetch immunisation history 
 associated with a patient. 
 
-### Mandatory elements  
+### Mandatory elements {#imm-mandatory-elements}
 The following elements must be recorded:
 * `status` - one of the following codes (`completed`, `entered-in-error` or `not-done`)
 * `vaccineCode` - a vaccine code from [Immunization Value Set](ValueSet-imm-vs.html) If no appropriate value is available then a coded value from another terminology may be used. Free text entry should only be permitted if no coded value is available or to record historic immunizations.

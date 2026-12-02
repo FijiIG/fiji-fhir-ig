@@ -6,7 +6,7 @@ Description: """
 This profile defines the requirements and usage of an Observation resource recording Body Weight vital observations.
 It is based on the FHIR Body Weight Profile and adapted as required for the Fiji Core Implementation Guide.
 
-### Mandatory elements  
+### Mandatory elements {#bodywght-mandatory-elements}
 The following elements must be recorded:
 * status - one of the following codes (registered | preliminary | final | amended +)
 * code.coding.system - must be http ://loinc.org 
