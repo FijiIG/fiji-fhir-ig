@@ -33,7 +33,7 @@ The following elements must be recorded:
   * valueQuantity.system - "http://unitsofmeasure.org"
   * valueQuantity.code - the UCUM unit code **'/min'**
 
-### Other elements defined
+### Other elements defined in Heart Rate
 * dataAbsentReason - reason why no value present for this vital sign (mandatory if no value)
 * encounter - a reference to an encounter where/when the Heart Rate measurement took place	 
 * bodySite - a SNOMED coded concept specifying the part of the body used in this measurement

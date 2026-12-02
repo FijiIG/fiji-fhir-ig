@@ -47,7 +47,7 @@ The following table describes the important, mandatory, and Must Support element
 
 **Cardinality note:** Elements described as retaining their base cardinality are not made mandatory by this profile. Their actual cardinality is inherited from FHIR R4 `MedicationRequest`.
 
-### Medication Identification
+### Medication Request Identification
 
 The `medication[x]` element is mandatory and supports two alternative representations:
 
@@ -85,7 +85,7 @@ Where the profile restricts references to Fiji-specific resources, the target re
 | `FijiPathologyObservation` | Represents a pathology-related observation that may support the clinical reason. |
 | `FijiDiagnosticObservation` | Represents a diagnostic observation that may support the clinical reason. |
 
-### Must Support Interpretation
+### Must Support Interpretation {#medreq-must-support-interpretation}
 
 Elements marked Must Support indicate that implementations claiming conformance to this profile are expected to support the element according to the implementation guide's conformance requirements.
 

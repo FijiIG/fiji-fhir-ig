@@ -18,7 +18,7 @@ Free text entry should only be permitted if no coded value is available or to re
 * clinicalStatus - the clinical status of the condition from one of (`active`, `recurrence`, `relapse`, `inactive`, `remission` or `resolved`)
 * category - at least one item from the extensible valueset (`problem-list-item` or `encounter-diagnosis`)
 
-### Other elements defined
+### Other elements defined in Condition
 * verificationStatus - the verification status supports or declines the clincal status (`unconfirmed, `provisional`,  `differential`,  `confirmed`, `refuted` or  `entered-in-error`)
 * onset[x] -  the estimated or actual date or age when the condition was first observed/diagnosed
 * abatement[x] - the estimated or actual date when the condition was resolved or went into remission

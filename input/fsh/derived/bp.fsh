@@ -33,7 +33,7 @@ The following elements must be recorded:
     * component.valueQuantity.system = http://unitsofmeasure.org
     * component.valueQuantity.code = **'mm[Hg]'**
 
-### Other elements defined
+### Other elements defined in Blood Pressure
 * dataAbsentReason - reason why no value present for this vital sign (mandatory if no value)
 * encounter - a reference to an encounter where/when the BMI measurement took place	 
 * method -  a SNOMED coded concept from a valueset that describes procedures used for vitals measurement

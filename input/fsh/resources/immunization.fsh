@@ -18,7 +18,7 @@ The following elements must be recorded:
   * `occurenceDateTime`  (recommended for use where possible)
   * `occurrenceString` - this is a free text representation of the date or administration
 
-### Other elements defined
+### Other elements defined in Immunization
 * `statusReason` -  provides reason for administration of vaccine - mandatory if vaccine not administered (currently uses ICD11 valueset from DAK, suggest converting to SNOMED CT)
 * `lotNumber` - is not mandatory but should be recorded if known
 * `encounter` - a reference to an encounter where/when the immunization took place

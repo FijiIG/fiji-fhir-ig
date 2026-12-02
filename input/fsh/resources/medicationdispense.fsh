@@ -69,7 +69,7 @@ Every `FijiMedicationDispense` resource must contain at least one identifier. Th
 
 The open slicing rule allows additional identifiers to be recorded alongside the mandatory mSupply identifier. This supports interoperability with other dispensing systems, local identifiers, and external workflows without compromising the requirement for mSupply traceability.
 
-### Medication Identification
+### Medication Dispense Identification
 
 The `medication[x]` element is mandatory and supports two alternative representations:
 
@@ -119,7 +119,7 @@ Neither `dosageInstruction` nor `dosageInstruction.text` is made mandatory by th
 | `FijiMedication` | Represents the medication supplied. |
 | `FijiMedicationRequest` | Represents the medication request authorizing the dispense. |
 
-### Must Support Interpretation
+### Must Support Interpretation {#meddisp-must-support-interpretation}
 
 Elements marked Must Support indicate that implementations claiming conformance to this profile are expected to support those elements according to the implementation guide's conformance requirements.
 

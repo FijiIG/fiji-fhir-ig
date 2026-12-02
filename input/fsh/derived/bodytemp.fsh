@@ -23,7 +23,7 @@ The following elements must be recorded:
   * valueQuantity.system - "http://unitsofmeasure.org"
   * valueQuantity.code - the UCUM unit code **'Cel'**
 
-### Other elements defined
+### Other elements defined in Body Temperature
 * dataAbsentReason - reason why no value present for this vital sign (mandatory if no value)
 * encounter - a reference to an encounter where/when the BMI measurement took place	 
 * method -  a SNOMED coded concept from a valueset that describes procedures used for vitals measurement

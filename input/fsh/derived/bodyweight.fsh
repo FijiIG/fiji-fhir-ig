@@ -23,7 +23,7 @@ The following elements must be recorded:
   * valueQuantity.system - "http://unitsofmeasure.org"
   * valueQuantity.code - the UCUM unit code **'kg'**
 
-### Other elements defined
+### Other elements defined in Body Weight
 * dataAbsentReason - reason why no value present for this vital sign (mandatory if no value)
 * encounter - a reference to an encounter where/when the Body Weight measurement took place	 
 * interpretation - a coded concept providing interpretation for the value 

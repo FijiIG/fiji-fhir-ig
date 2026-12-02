@@ -22,7 +22,7 @@ The following elements must be recorded:
   * valueQuantity.system - "http://unitsofmeasure.org"
   * valueQuantity.code - the UCUM unit code **'%'**
 
-### Other elements defined
+### Other elements defined in Oxygen Saturation
 * dataAbsentReason - reason why no value present for this vital sign (mandatory if no value)
 * encounter - a reference to an encounter where/when the Oxygen Saturation measurement took place	 
 * bodyPosition (extension) - a SNOMED coded concept that desciribes the position of the body at time of measurement
