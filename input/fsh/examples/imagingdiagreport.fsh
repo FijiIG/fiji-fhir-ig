@@ -54,7 +54,7 @@ Usage: #example
 * category[dicomModality].coding.display = "Computed Tomography"
 
 * code.coding[0].system = "http://snomed.info/sct"
-* code.coding[0].code = #20160731
+* code.coding[0].code = #4261000179100
 * code.coding[0].display = "Computed tomography imaging report"
 
 * subject = Reference(FijiPatientExample)
