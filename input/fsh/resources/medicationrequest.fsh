@@ -56,7 +56,7 @@ The `medication[x]` element is mandatory and supports two alternative representa
 
 Exactly one of these alternatives must be populated. The choice allows systems to exchange medication requests using either a directly coded medication or a separately maintained medication resource.
 
-The preferred binding to `FijiMedVS` encourages consistent medication coding across Fiji implementations while allowing alternative codes where necessary.
+The preferred binding to [Medication Value Set](ValueSet-fiji-med-vs.html) encourages consistent medication coding across Fiji implementations while allowing alternative codes where necessary.
 
 ### Clinical Reason and Dosage Instructions
 

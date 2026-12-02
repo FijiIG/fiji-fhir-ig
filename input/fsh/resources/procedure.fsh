@@ -39,9 +39,9 @@ The following table describes the key elements defined or constrained by the pro
 | `performer` | 0..* | BackboneElement | — | Identifies the individuals or organisations involved in performing the procedure. |
 | `performer.actor` | — | Reference(`FijiPractitioner`, `FijiPractitionerRole`, `FijiOrganization`, or `FijiPatient`) | — | Identifies the person, role, organisation, or patient who performed the procedure. |
 | `reasonCode` | 0..* | CodeableConcept | `$proc-reason-vs` (Preferred) | Records the reason or clinical indication for performing the procedure. |
-| `bodySite` | 0..* | CodeableConcept | `FijiBodySiteVS` (Extensible) | Identifies the anatomical location on which the procedure was performed. |
+| `bodySite` | 0..* | CodeableConcept | [Body Site Value Set](ValueSet-fiji-body-site-vs.html) (Extensible) | Identifies the anatomical location on which the procedure was performed. |
 | `outcome` | 0..1 | CodeableConcept | `$proc-outcome-vs` (Preferred) | Records the outcome of the procedure, where known. |
-| `complication` | 0..* | CodeableConcept | `FijiConditionCodeVS` (Preferred) | Records complications associated with the procedure. |
+| `complication` | 0..* | CodeableConcept | [Condition Diagnosis Value Set](ValueSet-fiji-condition-code-vs.html) (Preferred) | Records complications associated with the procedure. |
 | `note` | 0..* | Annotation | — | Provides additional narrative information about the procedure. |
 
 ### Implementation Guidance {#proc-implementation-guidance}
@@ -73,13 +73,13 @@ This allows procedures performed by healthcare professionals, healthcare organis
 
 #### Clinical Context and Anatomical Site
 
-The `reasonCode` element captures the clinical reason or indication for the procedure. The `bodySite` element identifies the relevant anatomical site and uses the `FijiBodySiteVS` value set with an extensible binding.
+The `reasonCode` element captures the clinical reason or indication for the procedure. The `bodySite` element identifies the relevant anatomical site and uses the [Body Site Value Set](ValueSet-fiji-body-site-vs.html) with an extensible binding.
 
 Implementations should record these elements when the information is relevant and available.
 
 #### Outcomes and Complications
 
-The optional `outcome` element records the result of the procedure using the preferred `$proc-outcome-vs` value set. The `complication` element allows one or more complications to be recorded using the preferred `FijiConditionCodeVS` value set.
+The optional `outcome` element records the result of the procedure using the preferred `$proc-outcome-vs` value set. The `complication` element allows one or more complications to be recorded using the preferred [Condition Diagnosis Value Set](ValueSet-fiji-condition-code-vs.html).
 
 #### Additional Notes
 
