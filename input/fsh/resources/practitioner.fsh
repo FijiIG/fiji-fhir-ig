@@ -12,7 +12,7 @@ The profile uses the FHIR `Practitioner` resource and supports professional iden
 
 At least one professional identifier and exactly one official name are required. A usual name may be recorded when the practitioner is commonly known by a different name in clinical or community settings.
 
-### Key elements
+### Key elements {#pract-key-elements}
 
 | Element | Cardinality | Constraints / requirements | Description |
 |---|---|---|---|

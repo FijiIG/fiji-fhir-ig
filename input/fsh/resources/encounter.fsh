@@ -10,7 +10,7 @@ The **Fiji Healthcare Encounter** profile represents an interaction between a pa
 
 The profile constrains the patient, encounter classification, service type, participants, timing, reasons for the encounter, locations, and responsible healthcare organisation. Where appropriate, references are restricted to the corresponding Fiji profiles.
 
-### Key Elements
+### Key Elements {#enc-key-elements}
 
 | Element | Cardinality | Type / Binding | Description |
 |---|---:|---|---|

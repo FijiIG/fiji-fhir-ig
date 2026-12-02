@@ -19,7 +19,7 @@ The national facility identifier provides a consistent means of identifying orga
 
 The profile supports a range of healthcare entities, including hospitals, health centres, clinics, nursing stations, laboratories, and other healthcare service providers. Organizations may be associated with a parent organization to represent organizational hierarchies, such as a health facility belonging to a larger healthcare administration.
 
-### Key Elements
+### Key Elements {#fac-key-elements}
 
 The following table describes the key elements defined or constrained by the `FijiOrganization` profile.
 

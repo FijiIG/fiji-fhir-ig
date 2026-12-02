@@ -14,7 +14,7 @@ The profile supports two approaches for grouping related results:
 * **`hasMember`** — used to link a panel or other higher-level observation to independently represented member observations.
 * **`component`** — used when multiple values are intrinsically part of a single observation and are represented within the same resource.
 
-### Key Elements
+### Key Elements {#pathobs-key-elements}
 
 | Element                      | Cardinality | Must Support | Description                                                                                                                                                                                     |
 | ---------------------------- | ----------: | :----------: | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

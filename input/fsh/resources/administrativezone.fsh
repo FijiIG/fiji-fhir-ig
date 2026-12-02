@@ -11,7 +11,7 @@ FijiAdministrativeZone resources combine to create a hierarchy of organizational
 
 This profile is based on the FHIR `Organization` resource and supports the identification of healthcare organizations, classification of their roles, contact details, physical addresses, and relationships between organizational entities.  This profile is to be distinguished from the `FijiFacility` profile which represents the organizational units are involved in the direct provision of healthcare services.
 
-### Key Elements
+### Key Elements {#adminzone-key-elements}
 
 The following table describes the key elements defined or constrained by the `FijiOrganization` profile.
 

@@ -9,7 +9,7 @@ The **Fiji Diagnostic Observation** profile represents an individual observation
 
 The profile is intended to support the representation of individual diagnostic findings, including coded radiology findings, anatomical locations, performers, and component observations.
 
-#### Key Elements
+#### Key Elements {#diagobs-key-elements}
 
 | Element | Cardinality | Description |
 |---|---:|---|

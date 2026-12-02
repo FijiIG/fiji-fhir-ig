@@ -25,7 +25,7 @@ This profile is intended for use when recording medication requests in Fiji heal
 
 The profile establishes minimum conformance expectations for the key elements required to exchange medication request information. Implementers may populate additional elements permitted by the base FHIR resource where required by local workflows.
 
-### Key Elements
+### Key Elements {#medreq-key-elements}
 
 The following table describes the important, mandatory, and Must Support elements defined by this profile.
 

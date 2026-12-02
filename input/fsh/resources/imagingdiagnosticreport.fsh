@@ -13,7 +13,7 @@ The `category` element supports both **HL7 diagnostic service classification** a
 
 The `code` element identifies the type of imaging diagnostic report and is bound to the Fiji radiology findings value set. The patient, encounter, report timing, performers, interpreters, and report presentation are also constrained to support consistent exchange of imaging results.
 
-### Key Elements
+### Key Elements {#imagdiag-key-elements}
 
 | Element | Cardinality | Description |
 |---|---:|---|

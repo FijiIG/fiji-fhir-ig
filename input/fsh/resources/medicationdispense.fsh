@@ -22,7 +22,7 @@ This profile is intended for recording medication dispensing events, including t
 - Recording the quantity supplied and the date the medication was handed over.
 - Optionally associating the dispense with an encounter, dispensing location, preparation date, days supply, and dosage instructions.
 
-### Key Elements
+### Key Elements {#meddisp-key-elements}
 
 The following table describes the important, mandatory, and Must Support elements defined by this profile.
 

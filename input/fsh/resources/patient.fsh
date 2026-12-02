@@ -30,7 +30,7 @@ It supports:
 
 Optional demographic and cultural information should be recorded only when available, relevant, and appropriate for the intended healthcare purpose.
 
-### Key Elements
+### Key Elements {#pat-key-elements}
 
 | Element | Cardinality | Description and implementation guidance |
 |---|---|---|

@@ -11,7 +11,7 @@ A pathology diagnostic report provides a summary of the investigation performed,
 
 The profile requires a report identifier, a pathology service category, a coded description of the investigation, the patient, the clinically relevant date/time, and at least one pathology result. Where applicable, the report can also reference the `ServiceRequest` that initiated the investigation and the `Specimen` used for testing.
 
-### Key Elements
+### Key Elements {#labdiag-key-elements}
 
 | Element | Cardinality | Description |
 |---|---:|---|

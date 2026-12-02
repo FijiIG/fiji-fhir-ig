@@ -12,7 +12,7 @@ The profile is based on the FHIR `AllergyIntolerance` resource and constrains th
 
 This profile can be used to represent both confirmed allergies and other adverse reactions or intolerances where clinically relevant.
 
-#### Key Elements
+#### Key Elements {#allergy-key-elements}
 
 | Element | Cardinality | Must Support | Description |
 |---|---:|:---:|---|
