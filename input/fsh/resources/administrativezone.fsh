@@ -24,7 +24,7 @@ The following table describes the key elements defined or constrained by the `Fi
 | `address` | 0..* | `FijiAddress` | One or more addresses associated with the organization. Addresses must conform to the `FijiAddress` profile, enabling the use of Fiji-specific address structures. |
 | `partOf` | 0..1 | `Reference(FijiAdministrativeZone)` | Identifies the parent FijiAdministrativeZone to which this administrative zone belongs. This supports the representation of organizational hierarchies and administrative relationships. |
 
-### Implementation Guidance
+### Implementation Guidance {#adminzone-implementation-guidance}
 
 - **Organization classification:** The `type` element should be used to classify the administrative zone using codes from [Health Administrative Zones Value Set](ValueSet-fiji-admin-zones.html). The required binding mandates that any resource of this type must use the specified terminology.
 - **Organization naming:** The `name` element is mandatory and must contain the organization's name.
@@ -32,7 +32,7 @@ The following table describes the key elements defined or constrained by the `Fi
 - **Fiji-specific addresses:** All organization addresses must conform to `FijiAddress`, supporting consistent representation of address information in the Fiji context.
 - **Organizational hierarchy:** The `partOf` element can reference another `FijiOrganization` instance to represent parent–child relationships. For example, a health centre may be part of a divisional or national health service organization.
 
-### Conformance Notes
+### Conformance Notes {#meddisp-conformance-notes}
 
 The `FijiAdministrativeZone` profile constrains the base FHIR `Organization` resource to meet the requirements of the Fiji IG.
 

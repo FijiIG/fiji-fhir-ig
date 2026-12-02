@@ -44,7 +44,7 @@ The following table describes the key elements defined or constrained by the pro
 | `complication` | 0..* | CodeableConcept | `FijiConditionCodeVS` (Preferred) | Records complications associated with the procedure. |
 | `note` | 0..* | Annotation | — | Provides additional narrative information about the procedure. |
 
-### Implementation Guidance
+### Implementation Guidance {#proc-implementation-guidance}
 
 #### Procedure Identification and Classification
 
@@ -85,7 +85,7 @@ The optional `outcome` element records the result of the procedure using the pre
 
 The `note` element supports narrative information that supplements the structured procedure data, such as relevant clinical observations or additional details about how the procedure was performed.
 
-### Conformance Requirements
+### Conformance Requirements {#proc-conformance-notes}
 
 - The `status`, `code`, and `subject` elements are mandatory.
 - The `subject` must reference a `FijiPatient`.
