@@ -8,8 +8,9 @@ Status Reason codes for reason a vaccine was not administered.
 Initial codes used are ICD-11 codes from DAK.
 TODO: Converted and/or extend from vaccine specific exception codes from SNOMED CT codes or whatever code system chosen
 """
+* ^status = #active
 * ^experimental = false
-// * ^version = "0.1.0"
+
 
 
 * include $ICD11MMS#1498576014 "Immunization not carried out due to patient having had the disease"

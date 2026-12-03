@@ -9,7 +9,7 @@ Proposed valueset is taken from SNOMED Problem/Diagnosis refsets.
 * ^status = #active
 * ^experimental = false
 * ^publisher = "MHMS Fiji"
-// * ^version = "0.1.0"
+
 
 // GP/FP Reason for Encounter reference sets
 
