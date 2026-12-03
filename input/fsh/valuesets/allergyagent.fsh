@@ -4,7 +4,7 @@ Title: "Allergy Causative Agent Value Set"
 Description: "A subset of SNOMED CT concepts representing substances or products that cause allergies or intolerances."
 * ^status = #active
 * ^experimental = false
-* ^version = "0.1.0"
+// * ^version = "0.1.0"
 
 
 // Intersecting allergen hierarchies aligned with the IPS Reference Set

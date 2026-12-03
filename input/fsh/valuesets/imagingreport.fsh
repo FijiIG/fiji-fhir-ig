@@ -5,7 +5,7 @@ Description: "Fiji imaging report including SNOMED CT concepts for radiology rep
 * ^status = #active
 * ^experimental = false
 * ^publisher = "MHMS Fiji"
-* ^version = "0.1.0"
+// * ^version = "0.1.0"
 
 * include codes from system $SCT where constraint = "<<  371527006"
 * include codes from system $SCT where constraint = "<<  4201000179104"

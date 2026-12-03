@@ -5,7 +5,7 @@ Description: "Ethnicity as recorded by Fiji MHMS"
 
 * ^experimental = false
 * ^caseSensitive = true
-* ^version = "0.1.0"
+// * ^version = "0.1.0"
 * ^url = $ethnicity-cs
 * ^status = #active
 

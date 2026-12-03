@@ -7,7 +7,7 @@ NOTE: This is not currently used but may be used in future when a full valueset 
 """
 
 * ^experimental = false
-* ^version = "0.1.0"
+// * ^version = "0.1.0"
 
 
 * include $loinc#29463-7 "Body weight"

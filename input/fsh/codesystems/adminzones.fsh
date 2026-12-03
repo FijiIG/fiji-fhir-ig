@@ -5,7 +5,7 @@ Description: "Health administrative zones in Fiji"
 
 * ^experimental = false
 * ^caseSensitive = true
-* ^version = "0.1.0"
+// * ^version = "0.1.0"
 * ^url = $admin-zones-cs
 * ^status = #active
 

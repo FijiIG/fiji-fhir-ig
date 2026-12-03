@@ -10,7 +10,7 @@ Includes "clinical finding"  codes and codes for "situation with explicit conten
 * ^status = #active
 * ^experimental = false
 * ^publisher = "MHMS Fiji"
-* ^version = "0.1.0"
+// * ^version = "0.1.0"
 
 // This options Intersects Clinical Finding and Situation with explict context with the IPS RefSet
 // * include codes from system $SCT where constraint = "< 404684003 AND ^ 816080008"

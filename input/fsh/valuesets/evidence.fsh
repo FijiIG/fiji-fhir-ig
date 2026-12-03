@@ -4,7 +4,7 @@ Title: "Condition Evidence Value Set"
 Description: "Evidence: Signs, symptoms, procedures, and labs, explicitly excluding formal diseases."
 * ^status = #active
 * ^experimental = false
-* ^version = "0.1.0"
+// * ^version = "0.1.0"
 
 // 1. SNOMED CT: Include clinical findings, MINUS formal disorders
 // option a, filtered by the IPS refset
