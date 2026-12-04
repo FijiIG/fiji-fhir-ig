@@ -1,4 +1,4 @@
-Source file: religion.csv
+Source file: religion.csv  (read as utf-8-sig)
 Data rows read: 33  (blank rows skipped: 0)
 Concepts written to religion.fsh: 33
 Rows rejected: 0

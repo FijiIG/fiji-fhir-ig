@@ -2,10 +2,10 @@ ValueSet: FijiAllergyAgentVS
 Id: fiji-allergy-agent-vs
 Title: "Allergy Causative Agent Value Set"
 Description: "A subset of SNOMED CT concepts representing substances or products that cause allergies or intolerances."
+
 * ^status = #active
 * ^experimental = false
-
-
+* ^version = "2026-12-04"
 
 // Intersecting allergen hierarchies aligned with the IPS Reference Set
 // * include codes from system $SCT where constraint = "< 762766007 AND ^ 816080008"

@@ -2,8 +2,10 @@ ValueSet: FijiEvidenceVS
 Id: fiji-evidence-vs
 Title: "Condition Evidence Value Set"
 Description: "Evidence: Signs, symptoms, procedures, and labs, explicitly excluding formal diseases."
+
 * ^status = #active
 * ^experimental = false
+* ^version = "2026-12-04"
 
 
 // 1. SNOMED CT: Include clinical findings, MINUS formal disorders

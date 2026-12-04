@@ -246,6 +246,7 @@ The profile also defines mandatory cardinalities for identifiers, identifier sys
 * extension contains $patient-religion named religion 0..1
 * extension[religion] ^short = "The patient's religious affiliation"
 * extension[religion] ^definition = "The patient's professed religious affilition with an extensible valueset based on [ReligiousAffiliation valueset](http://terminology.hl7.org/ValueSet/v3-ReligiousAffiliation)."
+* extension[religion].valueCodeableConcept from FijiReligiousAffiliationVS (preferred)
 
 // -----------------------------
 // Occupation Extension

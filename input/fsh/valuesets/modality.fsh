@@ -6,6 +6,7 @@ Imaging acquisition modalities based on DICOM CID 29.
 """
 * ^status = #active
 * ^experimental = false
+* ^version = "2026-12-04"
 
 
 * include codes from system $DCM

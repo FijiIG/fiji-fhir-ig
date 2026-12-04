@@ -9,7 +9,7 @@ Includes "clinical finding"  codes and codes for "situation with explicit conten
 """
 * ^status = #active
 * ^experimental = false
-* ^publisher = "MHMS Fiji"
+* ^version = "2026-12-04"
 
 
 // This options Intersects Clinical Finding and Situation with explict context with the IPS RefSet

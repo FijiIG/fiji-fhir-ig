@@ -5,10 +5,10 @@ Description: """
 Concepts representing options that provide further context for body weight coding. (eg.  Birth Weight...)
 NOTE: This is not currently used but may be used in future when a full valueset has been developed
 """
+
 * ^status = #active
 * ^experimental = false
-
-
+* ^version = "2026-12-04"
 
 * include $loinc#29463-7 "Body weight"
 * include $loinc#8339-4 "Birth weight Measured"

@@ -4,7 +4,7 @@ Title: "Fiji Yasana CodeSystem"
 Description: """
 A code system representing Yasana largest administrative division codes in Fiji iTaukei society as recognised in Fiji,
 
-Codes and display names below are derived from authoritative Fiji geographic administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs).
+Codes and display names below are derived from authoritative Fiji administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs).
 """
 * ^url = $yasana-cs
 * ^status = #active

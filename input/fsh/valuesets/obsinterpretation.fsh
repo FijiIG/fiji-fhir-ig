@@ -19,7 +19,7 @@ Values from  HL7 v3 Code System ObservationInterpretation with added values from
 """
 * ^status = #active
 * ^experimental = false
-* ^publisher = "MHMS Fiji"
+* ^version = "2026-12-04"
 
 
 // Pulls the observation interpretation codes from HL7 v3 CodeSystem

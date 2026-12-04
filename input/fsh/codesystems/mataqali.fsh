@@ -4,7 +4,7 @@ Title: "Fiji Mataqali CodeSystem"
 Description: """
 A code system representing Mataqali for use in healthcare information exchange.
 
-Codes and display names below are derived from authoritative Fiji geographic administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs).
+Codes and display names below are derived from authoritative Fiji administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs).
 
 ERRORS in source data (rows not written to the .fsh file)
 Row 132: description has no alphanumeric characters: '????'  [code='361', description='????']

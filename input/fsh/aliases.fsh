@@ -50,6 +50,7 @@ Alias: $enc-class-cs = http://terminology.hl7.org/CodeSystem/v3-ActCode
 Alias: $participant-type-cs = 	http://terminology.hl7.org/CodeSystem/v3-ParticipationType
 
 Alias: $obs-diag-svc-cs = http://terminology.hl7.org/CodeSystem/v2-0074
+Alias: $v3-religion-cs = http://terminology.hl7.org/CodeSystem/v3-ReligiousAffiliation
 
 // Value sets for specific elements
 Alias: $iso-country-vs = http://hl7.org/fhir/ValueSet/iso3166-1-2
@@ -113,6 +114,7 @@ Alias: $fiji-msupply-cs = https://core.fhir.health.gov.fj/CodeSystem/fiji-msuppl
 Alias: $admin-zones-cs = https://core.fhir.health.gov.fj/CodeSystem/fiji-admin-zones
 Alias: $ethnicity-cs = https://core.fhir.health.gov.fj/CodeSystem/fiji-ethnicity
 Alias: $occupation-cs = https://core.fhir.health.gov.fj/CodeSystem/fiji-occupation
+Alias: $religion-cs = https://core.fhir.health.gov.fj/CodeSystem/fiji-religious-affiliation
 
 // Fiji Valueset urls
 Alias: $yasana-vs = https://core.fhir.health.gov.fj/ValueSet/fiji-yasana
@@ -125,7 +127,7 @@ Alias: $bodypos-vs = https://core.fhir.health.gov.fj/ValueSet/fiji-body-position
 Alias: $admin-zones-vs = https://core.fhir.health.gov.fj/ValueSet/fiji-admin-zones
 Alias: $ethnicity-vs = https://core.fhir.health.gov.fj/ValueSet/fiji-ethnicity
 Alias: $occupation-vs = https://core.fhir.health.gov.fj/ValueSet/fiji-occupation
-
+Alias: $religion-vs = https://core.fhir.health.gov.fj/ValueSet/fiji-religious-affiliation
 
 // Fiji specific extensions
 Alias: $birthdate-verified = https://core.fhir.health.gov.fj/StructureDefinition/birthdate-verified-indicator

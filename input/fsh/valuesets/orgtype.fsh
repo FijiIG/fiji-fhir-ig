@@ -7,7 +7,7 @@ Values from SNOMED CT Hospital environment, Site of care, Outpatient environment
 """
 * ^status = #active
 * ^experimental = false
-* ^publisher = "MHMS Fiji"
+* ^version = "2026-12-04"
 
 
 // include SCT codes for Hospital environment & Outpatient environment & Inpatient environment

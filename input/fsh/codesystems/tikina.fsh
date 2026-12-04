@@ -4,7 +4,7 @@ Title: "Fiji Tikina CodeSystem"
 Description: """
 A code system representing Tikina for use in healthcare information exchange.
 
-Codes and display names below are derived from authoritative Fiji geographic administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs).
+Codes and display names below are derived from authoritative Fiji administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs).
 """
 * ^url = $tikina-cs
 * ^status = #active

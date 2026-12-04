@@ -5,7 +5,7 @@ Description: """
 A code system representing MSupply medication codes used in Fiji, for use in healthcare information exchange with legacy medication dispense information
 and until a standardised codesystem for medications is agreed.
 
-Codes and display names below are derived from authoritative Fiji geographic administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs).
+Codes and display names below are derived from authoritative Fiji administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs).
 
 ERRORS in source data (rows not written to the .fsh file)
 

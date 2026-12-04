@@ -6,9 +6,10 @@ Description:
 """Encounter reason valueset for Fiji Core. 
 Proposed valueset is taken from SNOMED descendant of clinical findings and Procedures.
 """
+
 * ^status = #active
 * ^experimental = false
-* ^publisher = "MHMS Fiji"
+* ^version = "2026-12-04"
 
 
 // include SCT codes for Problem/diagnosis ref set or Procedures
