@@ -1,0 +1,13 @@
+Source file: tikina.csv
+Data rows read: 195  (blank rows skipped: 0)
+Concepts written to tikina.fsh: 195
+Rows rejected: 0
+Warnings: 0
+
+ERRORS (rows not written to the .fsh file)
+==========================================
+None
+
+WARNINGS (rows were written to the .fsh file)
+==============================================
+None

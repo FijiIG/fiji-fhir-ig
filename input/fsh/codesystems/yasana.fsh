@@ -2,31 +2,31 @@ CodeSystem: FijiYasanaCS
 Id: fiji-yasana
 Title: "Fiji Yasana CodeSystem"
 Description: """
-A code system representing Yasana (province) largest administrative division codes in Fiji iTaukei society as recognised in Fiji,
+A code system representing Yasana largest administrative division codes in Fiji iTaukei society as recognised in Fiji,
 
-Codes and display names should be sourced from the
-authoritative Fiji geographic administrative dataset
-adopted by the Fiji Implementation Guide.
+Codes and display names below are derived from authoritative Fiji geographic administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs).
 """
 * ^url = $yasana-cs
 * ^status = #active
 * ^experimental = false
 * ^caseSensitive = true
-// * ^version = "0.1.0"
+* ^version = "2026-12-04"
+* ^content = #complete
 
-// uncomment the next line once the code system is fully populated with all relevant codeable concepts
-// * ^content = #complete
+// Populate with coded concepts using the syntax '* #concept_code "concept_description"':
 
-* #ba "Ba" "Ba"
-* #nadroga-navosa "" ""
-* #ra "" ""
-* #tailevu "" ""
-* #naitasiri "" ""
-* #namosi "" ""
-* #serua "" ""
-* #rewa "" ""
-* #cakaudrove "" ""
-* #macuata "" ""
-* #bua "Bua" "Bua"
-* #lau "" ""
-* #lomaiviti "" ""
+* #13 "Ba"
+* #10 "Bua"
+* #11 "Cakaudrove"
+* #6 "Kadavu"
+* #7 "Lau"
+* #8 "Lomaiviti"
+* #12 "Macuata"
+* #14 "Nadroga/Navosa"
+* #1 "Naitasiri"
+* #2 "Namosi"
+* #15 "Ra"
+* #3 "Rewa"
+* #9 "Rotuma"
+* #4 "Serua"
+* #5 "Tailevu"

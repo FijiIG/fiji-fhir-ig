@@ -108,12 +108,12 @@ Example Fijian patient of iTaukei background demonstrating:
 
 
 // iTaukei affiliation
-* extension[iTaukei].extension[yasana].valueCodeableConcept = $yasana-cs#bua "Bua"
-* extension[iTaukei].extension[tikina].valueCodeableConcept = $tikina-cs#dama "Dama Tikina"
-* extension[iTaukei].extension[korodina].valueCodeableConcept = $korodina-cs#nagadoa "NagaDoa"
-* extension[iTaukei].extension[yavusa].valueCodeableConcept = $yavusa-cs#kai-narocake "Kai Narocake"
-* extension[iTaukei].extension[mataqali].valueCodeableConcept = $mataqali-cs#tova-natokalau "Tova Natokalau"
-* extension[iTaukei].extension[tokatoka].valueCodeableConcept = $tokatoka-cs#tk-bureta "Tk Bureta"
+* extension[iTaukei].extension[yasana].valueCodeableConcept = $yasana-cs#10 "Bua"
+* extension[iTaukei].extension[tikina].valueCodeableConcept = $tikina-cs#100 "Dama"
+* extension[iTaukei].extension[korodina].valueCodeableConcept = $korodina-cs#595 "Nagadoa"
+* extension[iTaukei].extension[yavusa].valueCodeableConcept = $yavusa-cs#897 "KAI NAROCAKE"
+* extension[iTaukei].extension[mataqali].valueCodeableConcept = $mataqali-cs#2159 "TOVA(NATOKALAU) TK:402403"
+* extension[iTaukei].extension[tokatoka].valueCodeableConcept = $tokatoka-cs#11544 "BURETA"
 
 // ethnicity
 * extension[ethnicity].valueCodeableConcept.coding[0] = $ethnicity-cs#iTaukei "iTaukei"

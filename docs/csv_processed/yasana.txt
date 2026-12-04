@@ -1,0 +1,13 @@
+Source file: yasana.csv
+Data rows read: 15  (blank rows skipped: 0)
+Concepts written to yasana.fsh: 15
+Rows rejected: 0
+Warnings: 0
+
+ERRORS (rows not written to the .fsh file)
+==========================================
+None
+
+WARNINGS (rows were written to the .fsh file)
+==============================================
+None

@@ -1,0 +1,152 @@
+Source file: msupply.csv  (read as cp1252)
+Data rows read: 7146  (blank rows skipped: 0)
+Concepts written to msupply.fsh: 7136
+Rows rejected: 10
+Warnings: 131
+
+ERRORS (rows not written to the .fsh file)
+==========================================
+Row 332: duplicate code '169' (first seen at row 17)  [code='169', description='Jelly KY Ointment 42g']
+Row 379: duplicate code '1881' (first seen at row 88)  [code='1881', description='Chloral Hydrate Syrup 100mg/mL (100mL)']
+Row 865: duplicate code '296' (first seen at row 43)  [code='296', description='Valproate Sodium Elixir 200mg/5mL 300mL']
+Row 872: duplicate code '297' (first seen at row 45)  [code='297', description='Valproate Sodium Tablets IR 200mg']
+Row 889: duplicate code '30' (first seen at row 6)  [code='30', description='Benzatropine Injection 2mg/2mL']
+Row 3940: duplicate code '6328' (first seen at row 112)  [code='6328', description='Oxycodone Tablets 5mg']
+Row 3984: duplicate code '6450' (first seen at row 113)  [code='6450', description='Mycophenolic acid (Mycophenolate) Mofetil Tablets 500mg']
+Row 4096: duplicate code '6614' (first seen at row 116)  [code='6614', description='Ethambutol Tablets 100mg']
+Row 5235: duplicate code '7091' (first seen at row 123)  [code='7091', description='Diclofenac Suppositories']
+Row 5699: duplicate code '7885' (first seen at row 128)  [code='7885', description='Dolutegravir Tablets 50mg']
+
+WARNINGS (rows were written to the .fsh file)
+==============================================
+Row 7109: code 'VERF 10' contains spaces - written as quoted code #"VERF 10"
+Row 7110: code 'VERF 11' contains spaces - written as quoted code #"VERF 11"
+Row 7111: code 'VERF 12' contains spaces - written as quoted code #"VERF 12"
+Row 7112: code 'VERF 13' contains spaces - written as quoted code #"VERF 13"
+Row 7113: code 'VERF 14' contains spaces - written as quoted code #"VERF 14"
+Row 7114: code 'VERF 15' contains spaces - written as quoted code #"VERF 15"
+Row 7115: code 'VERF 16' contains spaces - written as quoted code #"VERF 16"
+Row 7116: code 'VERF 17' contains spaces - written as quoted code #"VERF 17"
+Row 7117: code 'VERF 18' contains spaces - written as quoted code #"VERF 18"
+Row 7118: code 'VERF 19' contains spaces - written as quoted code #"VERF 19"
+Row 7119: code 'VERF 20' contains spaces - written as quoted code #"VERF 20"
+Row 7120: code 'VERF 21' contains spaces - written as quoted code #"VERF 21"
+Row 7121: code 'VERF 22' contains spaces - written as quoted code #"VERF 22"
+Row 7122: code 'VERF 23' contains spaces - written as quoted code #"VERF 23"
+Row 7123: code 'VERF 24' contains spaces - written as quoted code #"VERF 24"
+Row 7124: code 'VERF 25' contains spaces - written as quoted code #"VERF 25"
+Row 7125: code 'VERF 26' contains spaces - written as quoted code #"VERF 26"
+Row 7126: code 'VERF 27' contains spaces - written as quoted code #"VERF 27"
+Row 7127: code 'VERF 28' contains spaces - written as quoted code #"VERF 28"
+Row 7128: code 'VERF 29' contains spaces - written as quoted code #"VERF 29"
+Row 7129: code 'VERF 30' contains spaces - written as quoted code #"VERF 30"
+Row 7130: code 'VERF 31' contains spaces - written as quoted code #"VERF 31"
+Row 7131: code 'VERF 32' contains spaces - written as quoted code #"VERF 32"
+Row 7132: code 'VERF 33' contains spaces - written as quoted code #"VERF 33"
+Row 7133: code 'VERF 37' contains spaces - written as quoted code #"VERF 37"
+Row 7134: code 'VERF 38' contains spaces - written as quoted code #"VERF 38"
+Row 7135: code 'VERF 39' contains spaces - written as quoted code #"VERF 39"
+Row 7136: code 'VERF 40' contains spaces - written as quoted code #"VERF 40"
+Row 7137: code 'VERF 41' contains spaces - written as quoted code #"VERF 41"
+Row 7138: code 'VERF 43' contains spaces - written as quoted code #"VERF 43"
+Row 7139: code 'VERF 44' contains spaces - written as quoted code #"VERF 44"
+Row 7140: code 'VERF 45' contains spaces - written as quoted code #"VERF 45"
+Row 7141: code 'VERF 46' contains spaces - written as quoted code #"VERF 46"
+Row 7142: code 'VERF 47' contains spaces - written as quoted code #"VERF 47"
+Row 7143: code 'VERF 48' contains spaces - written as quoted code #"VERF 48"
+Row 7144: code 'VERF 5' contains spaces - written as quoted code #"VERF 5"
+Row 7145: code 'VERF 7' contains spaces - written as quoted code #"VERF 7"
+Row 7146: code 'VERF 8' contains spaces - written as quoted code #"VERF 8"
+Row 7147: code 'VERF 9' contains spaces - written as quoted code #"VERF 9"
+Description 'Atropine Injection 1mg/1ml' is used by multiple codes: '00023A' (row 4), '60172' (row 3576)
+Description 'Glyceryl Trinitrate (GTN) Tablets 500mcg' is used by multiple codes: '00215A' (row 25), '7573' (row 5602)
+Description 'Risperidone Tablets 4mg' is used by multiple codes: '05926A' (row 108), '4927' (row 2080)
+Description 'Anti-S Human Antisera Vial 2mL' is used by multiple codes: '3146' (row 967), '3147' (row 968)
+Description 'Anti-E Mouse Monoclonal IgM Reagent Vial 5mL' is used by multiple codes: '3150' (row 972), '3151' (row 973)
+Description 'Anti-C Mouse Monoclonal IgM Reagent Vial 5mL' is used by multiple codes: '3152' (row 974), '3153' (row 975)
+Description 'Potassium Permanganate' is used by multiple codes: '3341' (row 1229), 'NS00049' (row 6929)
+Description 'Sodium Chloride 500g' is used by multiple codes: '3359' (row 1242), 'NS00051' (row 6931)
+Description 'Paracetamal 100mg' is used by multiple codes: '38764008' (row 1616), '38764009' (row 1617), '38764010' (row 1618), '38764Test' (row 1619)
+Description 'Upper Anterior Teeth - 2M1 - T50' is used by multiple codes: '4900' (row 2071), '90283' (row 6811)
+Description 'Main Board' is used by multiple codes: '50014A13' (row 2154), '50098A61' (row 2387), '50238A' (row 2590), '50264A' (row 2664)
+Description 'Temperature Probe' is used by multiple codes: '50015A' (row 2173), '50015A2' (row 2175)
+Description 'Filter' is used by multiple codes: '50016A' (row 2181), '50103A24' (row 2404), '50200A26' (row 2517), '50264A3' (row 2667)
+Description 'Flow Meter' is used by multiple codes: '50016A20' (row 2194), '50337A13' (row 2920)
+Description 'Power Cord' is used by multiple codes: '50016A4' (row 2198), '50139A1' (row 2483)
+Description 'CTG Machine' is used by multiple codes: '50036' (row 2232), '50328' (row 2879)
+Description 'Acrylic Trimmer' is used by multiple codes: '50039' (row 2237), '50223' (row 2564)
+Description 'Power Switch' is used by multiple codes: '50098A20' (row 2343), '50238A7' (row 2598), '50308A5' (row 2801)
+Description 'Light Shield' is used by multiple codes: '50098A3' (row 2353), '50098A37' (row 2360), '50098A8' (row 2393)
+Description 'Halogen lamp' is used by multiple codes: '50098A35' (row 2358), 'VERF 38' (row 7134)
+Description 'Solenoid Valve' is used by multiple codes: '50098A62' (row 2388), '50337A117' (row 2908), '50337A15' (row 2922)
+Description 'Sleeve Iris' is used by multiple codes: '50103A26' (row 2406), '50201A05' (row 2531)
+Description 'Control Valve' is used by multiple codes: '50111A11' (row 2419), '50111A17' (row 2425)
+Description 'Inflation Bulb' is used by multiple codes: '50111A13' (row 2421), '50111A16' (row 2424)
+Description 'Stepper Motor (Haematology Analyzer)' is used by multiple codes: '50133A4' (row 2468), '50133A9' (row 2473)
+Description 'RBC Shielding Box (Haematology Analyzer)' is used by multiple codes: '50133A6' (row 2470), '50133A8' (row 2472)
+Description 'Port Mount' is used by multiple codes: '50201A10' (row 2536), '50319A228' (row 2842)
+Description 'Ultrasound Machine' is used by multiple codes: '50257' (row 2624), '71054' (row 5390)
+Description 'Oxygen Sensor' is used by multiple codes: '50259A2' (row 2649), '50270A22' (row 2696)
+Description 'H-DRV Board' is used by multiple codes: '50264A2' (row 2666), '50740' (row 3043)
+Description 'Temperature Sensor' is used by multiple codes: '50269A1' (row 2676), '50300' (row 2750)
+Description 'Communication Cables' is used by multiple codes: '50270A14' (row 2687), '50302A5' (row 2763)
+Description 'Bracket' is used by multiple codes: '50270A2' (row 2693), '50270A20' (row 2694)
+Description 'Heater Wire' is used by multiple codes: '50299' (row 2748), '8183' (row 6393)
+Description 'X-Cont Board' is used by multiple codes: '50308A2' (row 2798), 'VERF 40' (row 7136)
+Description 'Power Convertor Board' is used by multiple codes: '50308A4' (row 2800), 'VERF 44' (row 7139)
+Description 'Power Supply Board' is used by multiple codes: '50319A234' (row 2849), '50330A22' (row 2885), 'VERF 39' (row 7135)
+Description 'reverse osmosis' is used by multiple codes: '50321' (row 2857), '50337' (row 2899)
+Description 'Mains Distributor Board Aquawtu' is used by multiple codes: '50321A21' (row 2858), '50337A110' (row 2901)
+Description 'Microprocessor Unit Wo Display Aquawtu' is used by multiple codes: '50321A22' (row 2859), '50337A111' (row 2902)
+Description 'Ring Magnet Hard Ferrite' is used by multiple codes: '50321A23' (row 2860), '50337A112' (row 2903)
+Description 'Rotary Vane Pump 250L Version Aquawtu' is used by multiple codes: '50321A24' (row 2861), '50337A113' (row 2904)
+Description 'Curved Tooth Plug-in Coupling Aquawtu' is used by multiple codes: '50321A25' (row 2862), '50337A114' (row 2905)
+Description 'LCD Display' is used by multiple codes: '50339A11' (row 2944), '50748A03' (row 3055)
+Description 'Complete Set' is used by multiple codes: '50342A21' (row 2956), '50343A21' (row 2958)
+Description 'Solvent Recycler' is used by multiple codes: '50354' (row 2980), '50356' (row 2982)
+Description 'Filter 4FC Fibredyne' is used by multiple codes: '50763' (row 3079), '50772' (row 3088)
+Description 'Midicap Nylon 0.2um Capsule filters' is used by multiple codes: '50765' (row 3081), '50773' (row 3089)
+Description 'Slopes c 6000/c 8000 modules' is used by multiple codes: '50767' (row 3083), '50775' (row 3091)
+Description 'Oxaliplatin Injection 100mg/20mL' is used by multiple codes: '60101' (row 3497), '8020' (row 5929)
+Description 'Influenza Vaccine' is used by multiple codes: '60105' (row 3501), '7011' (row 4392)
+Description 'Fluconazole Suspension 50mg/mL (EXTEMPORANEOUS)' is used by multiple codes: '60220' (row 3628), '60477' (row 3755)
+Description 'Apron, Lead Aprons with Back Strapping (X-Ray Protective), Thickness 0.5mm, Size' is used by multiple codes: '6188' (row 3852), '6189' (row 3853), '6190' (row 3855), '6191' (row 3856), '6192' (row 3857)
+Description 'Lamivudine/Zidovudine Dispersible Tablets 30mg/60mg' is used by multiple codes: '6746' (row 4187), '8515' (row 6500)
+Description '3/0 Ethibond Round Needle' is used by multiple codes: '70030' (row 4308), '70236' (row 4524)
+Description '4/0 Ethibond Round Needle' is used by multiple codes: '70031' (row 4309), '70237' (row 4525)
+Description '5/0 Vicryl Round Tip Needle' is used by multiple codes: '70032' (row 4310), '70241' (row 4529)
+Description '6/0 Vicryl Rapide on Cutting Needle' is used by multiple codes: '70033' (row 4311), '70248' (row 4536)
+Description '5/0 Vicryl Rapide on Cutting Needle' is used by multiple codes: '70034' (row 4312), '70249' (row 4537)
+Description 'Endotracheal Tube, Double Lumen s28' is used by multiple codes: '70202' (row 4489), '7692' (row 5645)
+Description 'Endotracheal Tube, Double Lumen s39' is used by multiple codes: '70203' (row 4490), '7696' (row 5649)
+Description 'UNO DRG BAG 2000ML NRV 90CM (1X250) INT' is used by multiple codes: '70375' (row 4667), '70395' (row 4689)
+Description 'DHS Plate short barrel 145deg; 5 holes' is used by multiple codes: '70600' (row 4906), '70758' (row 5070)
+Description 'Hand Sanitizer Stand' is used by multiple codes: '70805' (row 5122), 'TEMP-375' (row 6999)
+Description 'Metzenbaum Thin-tipped dissecting S/S scissors with light, have long handles and' is used by multiple codes: '70997' (row 5327), '70998' (row 5328)
+Description 'Elbow crutches - Rubber Tips' is used by multiple codes: '71045' (row 5381), '71047' (row 5383)
+Description 'High hand stool' is used by multiple codes: '71049' (row 5385), '71057' (row 5393)
+Description 'Total ß Human Chorionic Gonadotropin (CLIA)' is used by multiple codes: '80100' (row 5821), '80519' (row 6267)
+Description 'Total ß HCG Calibrators' is used by multiple codes: '80101' (row 5822), '80520' (row 6269)
+Description 'Reproductive Multi Control (L)' is used by multiple codes: '80102' (row 5823), '80531' (row 6281)
+Description 'Reproductive Multi Control (H)' is used by multiple codes: '80103' (row 5824), '80532' (row 6282)
+Description 'Reaction Cuvette for Chemiluminescence Immunoassay Analyzer' is used by multiple codes: '80104' (row 5825), '80575' (row 6326)
+Description 'Wash buffer' is used by multiple codes: '80106' (row 5827), '80574' (row 6325)
+Description 'Sample Diluent' is used by multiple codes: '80108' (row 5829), '80564' (row 6315)
+Description 'ALTP (Cobas)' is used by multiple codes: '80217' (row 5948), '80344' (row 6080)
+Description 'Chloride Cartridge (Cobas)' is used by multiple codes: '80225' (row 5957), '80368' (row 6104)
+Description 'U/CSF Prot (Cobas)' is used by multiple codes: '80230' (row 5963), '80354' (row 6090)
+Description 'Dbil  (Cobas)' is used by multiple codes: '80231' (row 5964), '80349' (row 6085)
+Description 'Phosphate (Cobas)' is used by multiple codes: '80241' (row 5975), '80350' (row 6086)
+Description 'Potassium Cartridge (Cobas)' is used by multiple codes: '80242' (row 5976), '80366' (row 6102)
+Description 'Sodium Cartridge (Cobas)' is used by multiple codes: '80244' (row 5978), '80367' (row 6103)
+Description 'TBil (Cobas)' is used by multiple codes: '80246' (row 5980), '80352' (row 6088)
+Description 'TP (Cobas)' is used by multiple codes: '80248' (row 5982), '80353' (row 6089)
+Description 'Acrylic Teeth LA 1MI 37' is used by multiple codes: '90078' (row 6634), '90285' (row 6813)
+Description 'Acrylic Teeth UA 2M1 49' is used by multiple codes: '90090' (row 6646), '90091' (row 6647)
+Description 'Pointed Football Diamond Bur' is used by multiple codes: '90108' (row 6664), '90153' (row 6694)
+Description 'Small Round Surgical Bur' is used by multiple codes: '90109' (row 6665), '90154' (row 6695)
+Description 'Hydro Flask' is used by multiple codes: '90190' (row 6721), '90231' (row 6761)
+Description 'Dressing, Alginate Dressing - 10cm x 10cm' is used by multiple codes: '90250' (row 6780), '90251' (row 6781)
+Description 'Graduated Pipette 10ml' is used by multiple codes: 'NS00006' (row 6886), 'NS00007' (row 6887)
+Description 'testdrugname1' is used by multiple codes: 'Test10202' (row 7102), 'Test102023' (row 7103)
+Description 'Adult bacterial Viral HME Filter' is used by multiple codes: 'VERF 23' (row 7122), 'VERF 26' (row 7125)

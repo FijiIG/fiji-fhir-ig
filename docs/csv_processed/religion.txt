@@ -1,0 +1,13 @@
+Source file: religion.csv
+Data rows read: 33  (blank rows skipped: 0)
+Concepts written to religion.fsh: 33
+Rows rejected: 0
+Warnings: 0
+
+ERRORS (rows not written to the .fsh file)
+==========================================
+None
+
+WARNINGS (rows were written to the .fsh file)
+==============================================
+None
