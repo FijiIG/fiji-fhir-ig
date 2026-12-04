@@ -5,13 +5,6 @@ Description: """
 A code system representing Korodina for use in healthcare information exchange.
 
 Codes and display names below are derived from authoritative Fiji geographic administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs).
-
-WARNINGS (rows were written to the .fsh file)
-==============================================
-Description 'Natavea' is used by multiple codes: '19' (row 723), '297' (row 724)
-Description 'Navoka' is used by multiple codes: '18' (row 802), '91' (row 803)
-Description 'Navolau' is used by multiple codes: '100' (row 804), '1252' (row 805)
-Description 'Nawaca' is used by multiple codes: '597' (row 838), '638' (row 839)
 """
 * ^url = $korodina-cs
 * ^status = #active
