@@ -1,0 +1,827 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="fiji-tikina"/>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem fiji-tikina</b></p><a name="fiji-tikina"> </a><a name="hcfiji-tikina"> </a><p>This case-sensitive code system <code>https://core.fhir.health.gov.fj/CodeSystem/fiji-tikina</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style="white-space:nowrap">80<a name="fiji-tikina-80"> </a></td><td>Batiki</td></tr><tr><td style="white-space:nowrap">29<a name="fiji-tikina-29"> </a></td><td>Batiwai</td></tr><tr><td style="white-space:nowrap">35<a name="fiji-tikina-35"> </a></td><td>Bau</td></tr><tr><td style="white-space:nowrap">155<a name="fiji-tikina-155"> </a></td><td>Bemana</td></tr><tr><td style="white-space:nowrap">99<a name="fiji-tikina-99"> </a></td><td>Bua</td></tr><tr><td style="white-space:nowrap">135<a name="fiji-tikina-135"> </a></td><td>Bulu</td></tr><tr><td style="white-space:nowrap">22<a name="fiji-tikina-22"> </a></td><td>Burebasaga</td></tr><tr><td style="white-space:nowrap">36<a name="fiji-tikina-36"> </a></td><td>Bureitu</td></tr><tr><td style="white-space:nowrap">176<a name="fiji-tikina-176"> </a></td><td>Bureivanua</td></tr><tr><td style="white-space:nowrap">177<a name="fiji-tikina-177"> </a></td><td>Bureiwai</td></tr><tr><td style="white-space:nowrap">81<a name="fiji-tikina-81"> </a></td><td>Bureta</td></tr><tr><td style="white-space:nowrap">108<a name="fiji-tikina-108"> </a></td><td>Cakaudrove</td></tr><tr><td style="white-space:nowrap">82<a name="fiji-tikina-82"> </a></td><td>Cawa</td></tr><tr><td style="white-space:nowrap">66<a name="fiji-tikina-66"> </a></td><td>Cicia</td></tr><tr><td style="white-space:nowrap">123<a name="fiji-tikina-123"> </a></td><td>Cikobia</td></tr><tr><td style="white-space:nowrap">156<a name="fiji-tikina-156"> </a></td><td>Conua</td></tr><tr><td style="white-space:nowrap">157<a name="fiji-tikina-157"> </a></td><td>Cuvu</td></tr><tr><td style="white-space:nowrap">100<a name="fiji-tikina-100"> </a></td><td>Dama</td></tr><tr><td style="white-space:nowrap">37<a name="fiji-tikina-37"> </a></td><td>Dawasamu</td></tr><tr><td style="white-space:nowrap">30<a name="fiji-tikina-30"> </a></td><td>Deuba</td></tr><tr><td style="white-space:nowrap">124<a name="fiji-tikina-124"> </a></td><td>Dogotuki</td></tr><tr><td style="white-space:nowrap">38<a name="fiji-tikina-38"> </a></td><td>Dravo</td></tr><tr><td style="white-space:nowrap">125<a name="fiji-tikina-125"> </a></td><td>Dreketi(Macuata)</td></tr><tr><td style="white-space:nowrap">23<a name="fiji-tikina-23"> </a></td><td>Dreketi(Rewa)</td></tr><tr><td style="white-space:nowrap">92<a name="fiji-tikina-92"> </a></td><td>Itumuta</td></tr><tr><td style="white-space:nowrap">93<a name="fiji-tikina-93"> </a></td><td>Juju</td></tr><tr><td style="white-space:nowrap">67<a name="fiji-tikina-67"> </a></td><td>Kabara</td></tr><tr><td style="white-space:nowrap">178<a name="fiji-tikina-178"> </a></td><td>Kavula</td></tr><tr><td style="white-space:nowrap">31<a name="fiji-tikina-31"> </a></td><td>Komave(Nadroga)</td></tr><tr><td style="white-space:nowrap">158<a name="fiji-tikina-158"> </a></td><td>Komave(Nadroga/Navosa)</td></tr><tr><td style="white-space:nowrap">32<a name="fiji-tikina-32"> </a></td><td>Komave(Serua)</td></tr><tr><td style="white-space:nowrap">159<a name="fiji-tikina-159"> </a></td><td>Koroinasau</td></tr><tr><td style="white-space:nowrap">109<a name="fiji-tikina-109"> </a></td><td>Korolau</td></tr><tr><td style="white-space:nowrap">160<a name="fiji-tikina-160"> </a></td><td>Korolevuiwai</td></tr><tr><td style="white-space:nowrap">101<a name="fiji-tikina-101"> </a></td><td>Kubulau</td></tr><tr><td style="white-space:nowrap">126<a name="fiji-tikina-126"> </a></td><td>Labasa</td></tr><tr><td style="white-space:nowrap">68<a name="fiji-tikina-68"> </a></td><td>Lakeba</td></tr><tr><td style="white-space:nowrap">110<a name="fiji-tikina-110"> </a></td><td>Laucala</td></tr><tr><td style="white-space:nowrap">179<a name="fiji-tikina-179"> </a></td><td>Lawaki</td></tr><tr><td style="white-space:nowrap">102<a name="fiji-tikina-102"> </a></td><td>Lekutu</td></tr><tr><td style="white-space:nowrap">83<a name="fiji-tikina-83"> </a></td><td>Levuka</td></tr><tr><td style="white-space:nowrap">69<a name="fiji-tikina-69"> </a></td><td>Lomaloma</td></tr><tr><td style="white-space:nowrap">24<a name="fiji-tikina-24"> </a></td><td>Lomanikoro</td></tr><tr><td style="white-space:nowrap">84<a name="fiji-tikina-84"> </a></td><td>Lovoni</td></tr><tr><td style="white-space:nowrap">1<a name="fiji-tikina-1"> </a></td><td>Lutu</td></tr><tr><td style="white-space:nowrap">127<a name="fiji-tikina-127"> </a></td><td>Macuata</td></tr><tr><td style="white-space:nowrap">136<a name="fiji-tikina-136"> </a></td><td>Magodro</td></tr><tr><td style="white-space:nowrap">94<a name="fiji-tikina-94"> </a></td><td>Malahaha</td></tr><tr><td style="white-space:nowrap">128<a name="fiji-tikina-128"> </a></td><td>Mali</td></tr><tr><td style="white-space:nowrap">161<a name="fiji-tikina-161"> </a></td><td>Malomalo</td></tr><tr><td style="white-space:nowrap">2<a name="fiji-tikina-2"> </a></td><td>Matailobau</td></tr><tr><td style="white-space:nowrap">180<a name="fiji-tikina-180"> </a></td><td>Mataso</td></tr><tr><td style="white-space:nowrap">70<a name="fiji-tikina-70"> </a></td><td>Matuku</td></tr><tr><td style="white-space:nowrap">162<a name="fiji-tikina-162"> </a></td><td>Mavua</td></tr><tr><td style="white-space:nowrap">72<a name="fiji-tikina-72"> </a></td><td>Moala</td></tr><tr><td style="white-space:nowrap">71<a name="fiji-tikina-71"> </a></td><td>Moce</td></tr><tr><td style="white-space:nowrap">163<a name="fiji-tikina-163"> </a></td><td>Momi</td></tr><tr><td style="white-space:nowrap">85<a name="fiji-tikina-85"> </a></td><td>Moturiki</td></tr><tr><td style="white-space:nowrap">95<a name="fiji-tikina-95"> </a></td><td>Motusa</td></tr><tr><td style="white-space:nowrap">3<a name="fiji-tikina-3"> </a></td><td>Muaira</td></tr><tr><td style="white-space:nowrap">73<a name="fiji-tikina-73"> </a></td><td>Mualevu</td></tr><tr><td style="white-space:nowrap">86<a name="fiji-tikina-86"> </a></td><td>Mudu</td></tr><tr><td style="white-space:nowrap">181<a name="fiji-tikina-181"> </a></td><td>Nababa</td></tr><tr><td style="white-space:nowrap">4<a name="fiji-tikina-4"> </a></td><td>Nabaitavo</td></tr><tr><td style="white-space:nowrap">57<a name="fiji-tikina-57"> </a></td><td>Nabukelevu</td></tr><tr><td style="white-space:nowrap">58<a name="fiji-tikina-58"> </a></td><td>Naceva</td></tr><tr><td style="white-space:nowrap">137<a name="fiji-tikina-137"> </a></td><td>Nacula</td></tr><tr><td style="white-space:nowrap">5<a name="fiji-tikina-5"> </a></td><td>Nadaravakawalu</td></tr><tr><td style="white-space:nowrap">138<a name="fiji-tikina-138"> </a></td><td>Nadi(Ba)</td></tr><tr><td style="white-space:nowrap">103<a name="fiji-tikina-103"> </a></td><td>Nadi(Bua)</td></tr><tr><td style="white-space:nowrap">129<a name="fiji-tikina-129"> </a></td><td>Nadogo</td></tr><tr><td style="white-space:nowrap">164<a name="fiji-tikina-164"> </a></td><td>Nadrau</td></tr><tr><td style="white-space:nowrap">6<a name="fiji-tikina-6"> </a></td><td>Nagonenicolo</td></tr><tr><td style="white-space:nowrap">139<a name="fiji-tikina-139"> </a></td><td>Nailaga</td></tr><tr><td style="white-space:nowrap">195<a name="fiji-tikina-195"> </a></td><td>Naileva</td></tr><tr><td style="white-space:nowrap">87<a name="fiji-tikina-87"> </a></td><td>Nairai</td></tr><tr><td style="white-space:nowrap">7<a name="fiji-tikina-7"> </a></td><td>Naitasiri</td></tr><tr><td style="white-space:nowrap">59<a name="fiji-tikina-59"> </a></td><td>Nakasaleka</td></tr><tr><td style="white-space:nowrap">39<a name="fiji-tikina-39"> </a></td><td>Nakelo</td></tr><tr><td style="white-space:nowrap">183<a name="fiji-tikina-183"> </a></td><td>Nakorotubu</td></tr><tr><td style="white-space:nowrap">182<a name="fiji-tikina-182"> </a></td><td>Nakuailava</td></tr><tr><td style="white-space:nowrap">184<a name="fiji-tikina-184"> </a></td><td>Nalaba</td></tr><tr><td style="white-space:nowrap">185<a name="fiji-tikina-185"> </a></td><td>Nalawa</td></tr><tr><td style="white-space:nowrap">140<a name="fiji-tikina-140"> </a></td><td>Nalotawa</td></tr><tr><td style="white-space:nowrap">40<a name="fiji-tikina-40"> </a></td><td>Naloto(Tailevu)</td></tr><tr><td style="white-space:nowrap">41<a name="fiji-tikina-41"> </a></td><td>Namalata</td></tr><tr><td style="white-space:nowrap">43<a name="fiji-tikina-43"> </a></td><td>Namara</td></tr><tr><td style="white-space:nowrap">44<a name="fiji-tikina-44"> </a></td><td>Namata</td></tr><tr><td style="white-space:nowrap">165<a name="fiji-tikina-165"> </a></td><td>Namataku</td></tr><tr><td style="white-space:nowrap">45<a name="fiji-tikina-45"> </a></td><td>Namena</td></tr><tr><td style="white-space:nowrap">17<a name="fiji-tikina-17"> </a></td><td>Namosi</td></tr><tr><td style="white-space:nowrap">130<a name="fiji-tikina-130"> </a></td><td>Namuka</td></tr><tr><td style="white-space:nowrap">166<a name="fiji-tikina-166"> </a></td><td>Naqalimare</td></tr><tr><td style="white-space:nowrap">18<a name="fiji-tikina-18"> </a></td><td>Naqarawai</td></tr><tr><td style="white-space:nowrap">186<a name="fiji-tikina-186"> </a></td><td>Naroko</td></tr><tr><td style="white-space:nowrap">187<a name="fiji-tikina-187"> </a></td><td>Nasau</td></tr><tr><td style="white-space:nowrap">46<a name="fiji-tikina-46"> </a></td><td>Nasautoka</td></tr><tr><td style="white-space:nowrap">167<a name="fiji-tikina-167"> </a></td><td>Nasikawa</td></tr><tr><td style="white-space:nowrap">88<a name="fiji-tikina-88"> </a></td><td>Nasinu</td></tr><tr><td style="white-space:nowrap">111<a name="fiji-tikina-111"> </a></td><td>Natewa</td></tr><tr><td style="white-space:nowrap">42<a name="fiji-tikina-42"> </a></td><td>Nausori</td></tr><tr><td style="white-space:nowrap">104<a name="fiji-tikina-104"> </a></td><td>Navakasiga</td></tr><tr><td style="white-space:nowrap">168<a name="fiji-tikina-168"> </a></td><td>Navatusila</td></tr><tr><td style="white-space:nowrap">141<a name="fiji-tikina-141"> </a></td><td>Naviti</td></tr><tr><td style="white-space:nowrap">188<a name="fiji-tikina-188"> </a></td><td>Navitilevu</td></tr><tr><td style="white-space:nowrap">189<a name="fiji-tikina-189"> </a></td><td>Navolau</td></tr><tr><td style="white-space:nowrap">8<a name="fiji-tikina-8"> </a></td><td>Navuakece</td></tr><tr><td style="white-space:nowrap">89<a name="fiji-tikina-89"> </a></td><td>Navukailagi</td></tr><tr><td style="white-space:nowrap">9<a name="fiji-tikina-9"> </a></td><td>Nawaidina</td></tr><tr><td style="white-space:nowrap">142<a name="fiji-tikina-142"> </a></td><td>Nawaka</td></tr><tr><td style="white-space:nowrap">112<a name="fiji-tikina-112"> </a></td><td>Naweni</td></tr><tr><td style="white-space:nowrap">74<a name="fiji-tikina-74"> </a></td><td>Nayau</td></tr><tr><td style="white-space:nowrap">47<a name="fiji-tikina-47"> </a></td><td>Nayavu</td></tr><tr><td style="white-space:nowrap">96<a name="fiji-tikina-96"> </a></td><td>Noatau</td></tr><tr><td style="white-space:nowrap">25<a name="fiji-tikina-25"> </a></td><td>Noco</td></tr><tr><td style="white-space:nowrap">169<a name="fiji-tikina-169"> </a></td><td>Noikoro</td></tr><tr><td style="white-space:nowrap">10<a name="fiji-tikina-10"> </a></td><td>Noimalu</td></tr><tr><td style="white-space:nowrap">170<a name="fiji-tikina-170"> </a></td><td>Nokonoko</td></tr><tr><td style="white-space:nowrap">33<a name="fiji-tikina-33"> </a></td><td>Nuku(Serua)</td></tr><tr><td style="white-space:nowrap">48<a name="fiji-tikina-48"> </a></td><td>Nuku(Tailevu)</td></tr><tr><td style="white-space:nowrap">97<a name="fiji-tikina-97"> </a></td><td>Oinafa</td></tr><tr><td style="white-space:nowrap">75<a name="fiji-tikina-75"> </a></td><td>Oneata</td></tr><tr><td style="white-space:nowrap">60<a name="fiji-tikina-60"> </a></td><td>Ono(Kadavu)</td></tr><tr><td style="white-space:nowrap">76<a name="fiji-tikina-76"> </a></td><td>Ono(Lau)</td></tr><tr><td style="white-space:nowrap">98<a name="fiji-tikina-98"> </a></td><td>Pepejei</td></tr><tr><td style="white-space:nowrap">143<a name="fiji-tikina-143"> </a></td><td>Qaliyalatina</td></tr><tr><td style="white-space:nowrap">190<a name="fiji-tikina-190"> </a></td><td>Rakiraki</td></tr><tr><td style="white-space:nowrap">11<a name="fiji-tikina-11"> </a></td><td>Rara</td></tr><tr><td style="white-space:nowrap">191<a name="fiji-tikina-191"> </a></td><td>Raviravi</td></tr><tr><td style="white-space:nowrap">61<a name="fiji-tikina-61"> </a></td><td>Ravitaki</td></tr><tr><td style="white-space:nowrap">144<a name="fiji-tikina-144"> </a></td><td>Rukuruku</td></tr><tr><td style="white-space:nowrap">145<a name="fiji-tikina-145"> </a></td><td>Sabeto</td></tr><tr><td style="white-space:nowrap">192<a name="fiji-tikina-192"> </a></td><td>Saivou</td></tr><tr><td style="white-space:nowrap">62<a name="fiji-tikina-62"> </a></td><td>Sanima</td></tr><tr><td style="white-space:nowrap">113<a name="fiji-tikina-113"> </a></td><td>Saqani</td></tr><tr><td style="white-space:nowrap">131<a name="fiji-tikina-131"> </a></td><td>Sasa</td></tr><tr><td style="white-space:nowrap">146<a name="fiji-tikina-146"> </a></td><td>Savatu</td></tr><tr><td style="white-space:nowrap">114<a name="fiji-tikina-114"> </a></td><td>Savusavu</td></tr><tr><td style="white-space:nowrap">90<a name="fiji-tikina-90"> </a></td><td>Sawaieke</td></tr><tr><td style="white-space:nowrap">49<a name="fiji-tikina-49"> </a></td><td>Sawakasa</td></tr><tr><td style="white-space:nowrap">132<a name="fiji-tikina-132"> </a></td><td>Seaqaqa</td></tr><tr><td style="white-space:nowrap">34<a name="fiji-tikina-34"> </a></td><td>Serua</td></tr><tr><td style="white-space:nowrap">171<a name="fiji-tikina-171"> </a></td><td>Sigatoka</td></tr><tr><td style="white-space:nowrap">147<a name="fiji-tikina-147"> </a></td><td>Sikituru</td></tr><tr><td style="white-space:nowrap">105<a name="fiji-tikina-105"> </a></td><td>Solevu</td></tr><tr><td style="white-space:nowrap">12<a name="fiji-tikina-12"> </a></td><td>Soloira</td></tr><tr><td style="white-space:nowrap">26<a name="fiji-tikina-26"> </a></td><td>Suva</td></tr><tr><td style="white-space:nowrap">50<a name="fiji-tikina-50"> </a></td><td>Tai</td></tr><tr><td style="white-space:nowrap">51<a name="fiji-tikina-51"> </a></td><td>Taivugalei</td></tr><tr><td style="white-space:nowrap">148<a name="fiji-tikina-148"> </a></td><td>Tavua(Ba)</td></tr><tr><td style="white-space:nowrap">193<a name="fiji-tikina-193"> </a></td><td>Tavua(Ra)</td></tr><tr><td style="white-space:nowrap">63<a name="fiji-tikina-63"> </a></td><td>Tavuki</td></tr><tr><td style="white-space:nowrap">115<a name="fiji-tikina-115"> </a></td><td>Tawake</td></tr><tr><td style="white-space:nowrap">27<a name="fiji-tikina-27"> </a></td><td>Toga</td></tr><tr><td style="white-space:nowrap">194<a name="fiji-tikina-194"> </a></td><td>Tokaimalo</td></tr><tr><td style="white-space:nowrap">52<a name="fiji-tikina-52"> </a></td><td>Tokatoka</td></tr><tr><td style="white-space:nowrap">77<a name="fiji-tikina-77"> </a></td><td>Totoya</td></tr><tr><td style="white-space:nowrap">78<a name="fiji-tikina-78"> </a></td><td>Totoya(Vanuavatu)</td></tr><tr><td style="white-space:nowrap">116<a name="fiji-tikina-116"> </a></td><td>Tunuloa</td></tr><tr><td style="white-space:nowrap">172<a name="fiji-tikina-172"> </a></td><td>Tuva</td></tr><tr><td style="white-space:nowrap">133<a name="fiji-tikina-133"> </a></td><td>Udu</td></tr><tr><td style="white-space:nowrap">91<a name="fiji-tikina-91"> </a></td><td>Vanuaso</td></tr><tr><td style="white-space:nowrap">173<a name="fiji-tikina-173"> </a></td><td>Vatulele</td></tr><tr><td style="white-space:nowrap">121<a name="fiji-tikina-121"> </a></td><td>Vaturova</td></tr><tr><td style="white-space:nowrap">149<a name="fiji-tikina-149"> </a></td><td>Vaturu</td></tr><tr><td style="white-space:nowrap">20<a name="fiji-tikina-20"> </a></td><td>Veinuqa</td></tr><tr><td style="white-space:nowrap">19<a name="fiji-tikina-19"> </a></td><td>Veivatuloa</td></tr><tr><td style="white-space:nowrap">53<a name="fiji-tikina-53"> </a></td><td>Verata</td></tr><tr><td style="white-space:nowrap">13<a name="fiji-tikina-13"> </a></td><td>Viria</td></tr><tr><td style="white-space:nowrap">150<a name="fiji-tikina-150"> </a></td><td>Vitogo</td></tr><tr><td style="white-space:nowrap">151<a name="fiji-tikina-151"> </a></td><td>Viwa</td></tr><tr><td style="white-space:nowrap">152<a name="fiji-tikina-152"> </a></td><td>Vuda</td></tr><tr><td style="white-space:nowrap">54<a name="fiji-tikina-54"> </a></td><td>Vugalei</td></tr><tr><td style="white-space:nowrap">79<a name="fiji-tikina-79"> </a></td><td>Vulaga</td></tr><tr><td style="white-space:nowrap">122<a name="fiji-tikina-122"> </a></td><td>Vuna(Cakaudrove)</td></tr><tr><td style="white-space:nowrap">14<a name="fiji-tikina-14"> </a></td><td>Vuna(Naitasiri)</td></tr><tr><td style="white-space:nowrap">28<a name="fiji-tikina-28"> </a></td><td>Vutia</td></tr><tr><td style="white-space:nowrap">106<a name="fiji-tikina-106"> </a></td><td>Vuya</td></tr><tr><td style="white-space:nowrap">174<a name="fiji-tikina-174"> </a></td><td>Wai</td></tr><tr><td style="white-space:nowrap">175<a name="fiji-tikina-175"> </a></td><td>Waicoka</td></tr><tr><td style="white-space:nowrap">117<a name="fiji-tikina-117"> </a></td><td>Wailevu East</td></tr><tr><td style="white-space:nowrap">118<a name="fiji-tikina-118"> </a></td><td>Wailevu West</td></tr><tr><td style="white-space:nowrap">134<a name="fiji-tikina-134"> </a></td><td>Wailevu(Macuata)</td></tr><tr><td style="white-space:nowrap">55<a name="fiji-tikina-55"> </a></td><td>Wailevu(Tailevu)</td></tr><tr><td style="white-space:nowrap">15<a name="fiji-tikina-15"> </a></td><td>Waima</td></tr><tr><td style="white-space:nowrap">56<a name="fiji-tikina-56"> </a></td><td>Wainibuka(Nailega)</td></tr><tr><td style="white-space:nowrap">119<a name="fiji-tikina-119"> </a></td><td>Wainikeli</td></tr><tr><td style="white-space:nowrap">21<a name="fiji-tikina-21"> </a></td><td>Wainikoroiluva</td></tr><tr><td style="white-space:nowrap">16<a name="fiji-tikina-16"> </a></td><td>Wainimala(Nabobuco)</td></tr><tr><td style="white-space:nowrap">107<a name="fiji-tikina-107"> </a></td><td>Wainunu</td></tr><tr><td style="white-space:nowrap">120<a name="fiji-tikina-120"> </a></td><td>Wairiki</td></tr><tr><td style="white-space:nowrap">153<a name="fiji-tikina-153"> </a></td><td>Waya</td></tr><tr><td style="white-space:nowrap">64<a name="fiji-tikina-64"> </a></td><td>Yale</td></tr><tr><td style="white-space:nowrap">154<a name="fiji-tikina-154"> </a></td><td>Yasawa</td></tr><tr><td style="white-space:nowrap">65<a name="fiji-tikina-65"> </a></td><td>Yawe</td></tr></table></div>
+  </text>
+  <url value="https://core.fhir.health.gov.fj/CodeSystem/fiji-tikina"/>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:oid:2.16.840.1.113883.4.642.40.1005.16.8"/>
+  </identifier>
+  <version value="0.9.4"/>
+  <name value="FijiTikinaCS"/>
+  <title value="Fiji Tikina CodeSystem"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <date value="2026-12-04T03:43:58+00:00"/>
+  <publisher value="MHMS Fiji"/>
+  <contact>
+    <name value="MHMS Fiji"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://fhir.health.gov.fj"/>
+    </telecom>
+  </contact>
+  <contact>
+    <name value="Support"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.fhir.health.gov.fj"/>
+    </telecom>
+  </contact>
+  <description value="A code system representing Tikina for use in healthcare information exchange.&#xA;&#xA;Codes and display names below are derived from authoritative Fiji administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs)."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="FJ"/>
+      <display value="Fiji"/>
+    </coding>
+  </jurisdiction>
+  <copyright value="Distributed under the Creative Commons CC0-1.0 License (https://creativecommons.org/publicdomain/zero/1.0/)"/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="195"/>
+  <concept>
+    <code value="80"/>
+    <display value="Batiki"/>
+  </concept>
+  <concept>
+    <code value="29"/>
+    <display value="Batiwai"/>
+  </concept>
+  <concept>
+    <code value="35"/>
+    <display value="Bau"/>
+  </concept>
+  <concept>
+    <code value="155"/>
+    <display value="Bemana"/>
+  </concept>
+  <concept>
+    <code value="99"/>
+    <display value="Bua"/>
+  </concept>
+  <concept>
+    <code value="135"/>
+    <display value="Bulu"/>
+  </concept>
+  <concept>
+    <code value="22"/>
+    <display value="Burebasaga"/>
+  </concept>
+  <concept>
+    <code value="36"/>
+    <display value="Bureitu"/>
+  </concept>
+  <concept>
+    <code value="176"/>
+    <display value="Bureivanua"/>
+  </concept>
+  <concept>
+    <code value="177"/>
+    <display value="Bureiwai"/>
+  </concept>
+  <concept>
+    <code value="81"/>
+    <display value="Bureta"/>
+  </concept>
+  <concept>
+    <code value="108"/>
+    <display value="Cakaudrove"/>
+  </concept>
+  <concept>
+    <code value="82"/>
+    <display value="Cawa"/>
+  </concept>
+  <concept>
+    <code value="66"/>
+    <display value="Cicia"/>
+  </concept>
+  <concept>
+    <code value="123"/>
+    <display value="Cikobia"/>
+  </concept>
+  <concept>
+    <code value="156"/>
+    <display value="Conua"/>
+  </concept>
+  <concept>
+    <code value="157"/>
+    <display value="Cuvu"/>
+  </concept>
+  <concept>
+    <code value="100"/>
+    <display value="Dama"/>
+  </concept>
+  <concept>
+    <code value="37"/>
+    <display value="Dawasamu"/>
+  </concept>
+  <concept>
+    <code value="30"/>
+    <display value="Deuba"/>
+  </concept>
+  <concept>
+    <code value="124"/>
+    <display value="Dogotuki"/>
+  </concept>
+  <concept>
+    <code value="38"/>
+    <display value="Dravo"/>
+  </concept>
+  <concept>
+    <code value="125"/>
+    <display value="Dreketi(Macuata)"/>
+  </concept>
+  <concept>
+    <code value="23"/>
+    <display value="Dreketi(Rewa)"/>
+  </concept>
+  <concept>
+    <code value="92"/>
+    <display value="Itumuta"/>
+  </concept>
+  <concept>
+    <code value="93"/>
+    <display value="Juju"/>
+  </concept>
+  <concept>
+    <code value="67"/>
+    <display value="Kabara"/>
+  </concept>
+  <concept>
+    <code value="178"/>
+    <display value="Kavula"/>
+  </concept>
+  <concept>
+    <code value="31"/>
+    <display value="Komave(Nadroga)"/>
+  </concept>
+  <concept>
+    <code value="158"/>
+    <display value="Komave(Nadroga/Navosa)"/>
+  </concept>
+  <concept>
+    <code value="32"/>
+    <display value="Komave(Serua)"/>
+  </concept>
+  <concept>
+    <code value="159"/>
+    <display value="Koroinasau"/>
+  </concept>
+  <concept>
+    <code value="109"/>
+    <display value="Korolau"/>
+  </concept>
+  <concept>
+    <code value="160"/>
+    <display value="Korolevuiwai"/>
+  </concept>
+  <concept>
+    <code value="101"/>
+    <display value="Kubulau"/>
+  </concept>
+  <concept>
+    <code value="126"/>
+    <display value="Labasa"/>
+  </concept>
+  <concept>
+    <code value="68"/>
+    <display value="Lakeba"/>
+  </concept>
+  <concept>
+    <code value="110"/>
+    <display value="Laucala"/>
+  </concept>
+  <concept>
+    <code value="179"/>
+    <display value="Lawaki"/>
+  </concept>
+  <concept>
+    <code value="102"/>
+    <display value="Lekutu"/>
+  </concept>
+  <concept>
+    <code value="83"/>
+    <display value="Levuka"/>
+  </concept>
+  <concept>
+    <code value="69"/>
+    <display value="Lomaloma"/>
+  </concept>
+  <concept>
+    <code value="24"/>
+    <display value="Lomanikoro"/>
+  </concept>
+  <concept>
+    <code value="84"/>
+    <display value="Lovoni"/>
+  </concept>
+  <concept>
+    <code value="1"/>
+    <display value="Lutu"/>
+  </concept>
+  <concept>
+    <code value="127"/>
+    <display value="Macuata"/>
+  </concept>
+  <concept>
+    <code value="136"/>
+    <display value="Magodro"/>
+  </concept>
+  <concept>
+    <code value="94"/>
+    <display value="Malahaha"/>
+  </concept>
+  <concept>
+    <code value="128"/>
+    <display value="Mali"/>
+  </concept>
+  <concept>
+    <code value="161"/>
+    <display value="Malomalo"/>
+  </concept>
+  <concept>
+    <code value="2"/>
+    <display value="Matailobau"/>
+  </concept>
+  <concept>
+    <code value="180"/>
+    <display value="Mataso"/>
+  </concept>
+  <concept>
+    <code value="70"/>
+    <display value="Matuku"/>
+  </concept>
+  <concept>
+    <code value="162"/>
+    <display value="Mavua"/>
+  </concept>
+  <concept>
+    <code value="72"/>
+    <display value="Moala"/>
+  </concept>
+  <concept>
+    <code value="71"/>
+    <display value="Moce"/>
+  </concept>
+  <concept>
+    <code value="163"/>
+    <display value="Momi"/>
+  </concept>
+  <concept>
+    <code value="85"/>
+    <display value="Moturiki"/>
+  </concept>
+  <concept>
+    <code value="95"/>
+    <display value="Motusa"/>
+  </concept>
+  <concept>
+    <code value="3"/>
+    <display value="Muaira"/>
+  </concept>
+  <concept>
+    <code value="73"/>
+    <display value="Mualevu"/>
+  </concept>
+  <concept>
+    <code value="86"/>
+    <display value="Mudu"/>
+  </concept>
+  <concept>
+    <code value="181"/>
+    <display value="Nababa"/>
+  </concept>
+  <concept>
+    <code value="4"/>
+    <display value="Nabaitavo"/>
+  </concept>
+  <concept>
+    <code value="57"/>
+    <display value="Nabukelevu"/>
+  </concept>
+  <concept>
+    <code value="58"/>
+    <display value="Naceva"/>
+  </concept>
+  <concept>
+    <code value="137"/>
+    <display value="Nacula"/>
+  </concept>
+  <concept>
+    <code value="5"/>
+    <display value="Nadaravakawalu"/>
+  </concept>
+  <concept>
+    <code value="138"/>
+    <display value="Nadi(Ba)"/>
+  </concept>
+  <concept>
+    <code value="103"/>
+    <display value="Nadi(Bua)"/>
+  </concept>
+  <concept>
+    <code value="129"/>
+    <display value="Nadogo"/>
+  </concept>
+  <concept>
+    <code value="164"/>
+    <display value="Nadrau"/>
+  </concept>
+  <concept>
+    <code value="6"/>
+    <display value="Nagonenicolo"/>
+  </concept>
+  <concept>
+    <code value="139"/>
+    <display value="Nailaga"/>
+  </concept>
+  <concept>
+    <code value="195"/>
+    <display value="Naileva"/>
+  </concept>
+  <concept>
+    <code value="87"/>
+    <display value="Nairai"/>
+  </concept>
+  <concept>
+    <code value="7"/>
+    <display value="Naitasiri"/>
+  </concept>
+  <concept>
+    <code value="59"/>
+    <display value="Nakasaleka"/>
+  </concept>
+  <concept>
+    <code value="39"/>
+    <display value="Nakelo"/>
+  </concept>
+  <concept>
+    <code value="183"/>
+    <display value="Nakorotubu"/>
+  </concept>
+  <concept>
+    <code value="182"/>
+    <display value="Nakuailava"/>
+  </concept>
+  <concept>
+    <code value="184"/>
+    <display value="Nalaba"/>
+  </concept>
+  <concept>
+    <code value="185"/>
+    <display value="Nalawa"/>
+  </concept>
+  <concept>
+    <code value="140"/>
+    <display value="Nalotawa"/>
+  </concept>
+  <concept>
+    <code value="40"/>
+    <display value="Naloto(Tailevu)"/>
+  </concept>
+  <concept>
+    <code value="41"/>
+    <display value="Namalata"/>
+  </concept>
+  <concept>
+    <code value="43"/>
+    <display value="Namara"/>
+  </concept>
+  <concept>
+    <code value="44"/>
+    <display value="Namata"/>
+  </concept>
+  <concept>
+    <code value="165"/>
+    <display value="Namataku"/>
+  </concept>
+  <concept>
+    <code value="45"/>
+    <display value="Namena"/>
+  </concept>
+  <concept>
+    <code value="17"/>
+    <display value="Namosi"/>
+  </concept>
+  <concept>
+    <code value="130"/>
+    <display value="Namuka"/>
+  </concept>
+  <concept>
+    <code value="166"/>
+    <display value="Naqalimare"/>
+  </concept>
+  <concept>
+    <code value="18"/>
+    <display value="Naqarawai"/>
+  </concept>
+  <concept>
+    <code value="186"/>
+    <display value="Naroko"/>
+  </concept>
+  <concept>
+    <code value="187"/>
+    <display value="Nasau"/>
+  </concept>
+  <concept>
+    <code value="46"/>
+    <display value="Nasautoka"/>
+  </concept>
+  <concept>
+    <code value="167"/>
+    <display value="Nasikawa"/>
+  </concept>
+  <concept>
+    <code value="88"/>
+    <display value="Nasinu"/>
+  </concept>
+  <concept>
+    <code value="111"/>
+    <display value="Natewa"/>
+  </concept>
+  <concept>
+    <code value="42"/>
+    <display value="Nausori"/>
+  </concept>
+  <concept>
+    <code value="104"/>
+    <display value="Navakasiga"/>
+  </concept>
+  <concept>
+    <code value="168"/>
+    <display value="Navatusila"/>
+  </concept>
+  <concept>
+    <code value="141"/>
+    <display value="Naviti"/>
+  </concept>
+  <concept>
+    <code value="188"/>
+    <display value="Navitilevu"/>
+  </concept>
+  <concept>
+    <code value="189"/>
+    <display value="Navolau"/>
+  </concept>
+  <concept>
+    <code value="8"/>
+    <display value="Navuakece"/>
+  </concept>
+  <concept>
+    <code value="89"/>
+    <display value="Navukailagi"/>
+  </concept>
+  <concept>
+    <code value="9"/>
+    <display value="Nawaidina"/>
+  </concept>
+  <concept>
+    <code value="142"/>
+    <display value="Nawaka"/>
+  </concept>
+  <concept>
+    <code value="112"/>
+    <display value="Naweni"/>
+  </concept>
+  <concept>
+    <code value="74"/>
+    <display value="Nayau"/>
+  </concept>
+  <concept>
+    <code value="47"/>
+    <display value="Nayavu"/>
+  </concept>
+  <concept>
+    <code value="96"/>
+    <display value="Noatau"/>
+  </concept>
+  <concept>
+    <code value="25"/>
+    <display value="Noco"/>
+  </concept>
+  <concept>
+    <code value="169"/>
+    <display value="Noikoro"/>
+  </concept>
+  <concept>
+    <code value="10"/>
+    <display value="Noimalu"/>
+  </concept>
+  <concept>
+    <code value="170"/>
+    <display value="Nokonoko"/>
+  </concept>
+  <concept>
+    <code value="33"/>
+    <display value="Nuku(Serua)"/>
+  </concept>
+  <concept>
+    <code value="48"/>
+    <display value="Nuku(Tailevu)"/>
+  </concept>
+  <concept>
+    <code value="97"/>
+    <display value="Oinafa"/>
+  </concept>
+  <concept>
+    <code value="75"/>
+    <display value="Oneata"/>
+  </concept>
+  <concept>
+    <code value="60"/>
+    <display value="Ono(Kadavu)"/>
+  </concept>
+  <concept>
+    <code value="76"/>
+    <display value="Ono(Lau)"/>
+  </concept>
+  <concept>
+    <code value="98"/>
+    <display value="Pepejei"/>
+  </concept>
+  <concept>
+    <code value="143"/>
+    <display value="Qaliyalatina"/>
+  </concept>
+  <concept>
+    <code value="190"/>
+    <display value="Rakiraki"/>
+  </concept>
+  <concept>
+    <code value="11"/>
+    <display value="Rara"/>
+  </concept>
+  <concept>
+    <code value="191"/>
+    <display value="Raviravi"/>
+  </concept>
+  <concept>
+    <code value="61"/>
+    <display value="Ravitaki"/>
+  </concept>
+  <concept>
+    <code value="144"/>
+    <display value="Rukuruku"/>
+  </concept>
+  <concept>
+    <code value="145"/>
+    <display value="Sabeto"/>
+  </concept>
+  <concept>
+    <code value="192"/>
+    <display value="Saivou"/>
+  </concept>
+  <concept>
+    <code value="62"/>
+    <display value="Sanima"/>
+  </concept>
+  <concept>
+    <code value="113"/>
+    <display value="Saqani"/>
+  </concept>
+  <concept>
+    <code value="131"/>
+    <display value="Sasa"/>
+  </concept>
+  <concept>
+    <code value="146"/>
+    <display value="Savatu"/>
+  </concept>
+  <concept>
+    <code value="114"/>
+    <display value="Savusavu"/>
+  </concept>
+  <concept>
+    <code value="90"/>
+    <display value="Sawaieke"/>
+  </concept>
+  <concept>
+    <code value="49"/>
+    <display value="Sawakasa"/>
+  </concept>
+  <concept>
+    <code value="132"/>
+    <display value="Seaqaqa"/>
+  </concept>
+  <concept>
+    <code value="34"/>
+    <display value="Serua"/>
+  </concept>
+  <concept>
+    <code value="171"/>
+    <display value="Sigatoka"/>
+  </concept>
+  <concept>
+    <code value="147"/>
+    <display value="Sikituru"/>
+  </concept>
+  <concept>
+    <code value="105"/>
+    <display value="Solevu"/>
+  </concept>
+  <concept>
+    <code value="12"/>
+    <display value="Soloira"/>
+  </concept>
+  <concept>
+    <code value="26"/>
+    <display value="Suva"/>
+  </concept>
+  <concept>
+    <code value="50"/>
+    <display value="Tai"/>
+  </concept>
+  <concept>
+    <code value="51"/>
+    <display value="Taivugalei"/>
+  </concept>
+  <concept>
+    <code value="148"/>
+    <display value="Tavua(Ba)"/>
+  </concept>
+  <concept>
+    <code value="193"/>
+    <display value="Tavua(Ra)"/>
+  </concept>
+  <concept>
+    <code value="63"/>
+    <display value="Tavuki"/>
+  </concept>
+  <concept>
+    <code value="115"/>
+    <display value="Tawake"/>
+  </concept>
+  <concept>
+    <code value="27"/>
+    <display value="Toga"/>
+  </concept>
+  <concept>
+    <code value="194"/>
+    <display value="Tokaimalo"/>
+  </concept>
+  <concept>
+    <code value="52"/>
+    <display value="Tokatoka"/>
+  </concept>
+  <concept>
+    <code value="77"/>
+    <display value="Totoya"/>
+  </concept>
+  <concept>
+    <code value="78"/>
+    <display value="Totoya(Vanuavatu)"/>
+  </concept>
+  <concept>
+    <code value="116"/>
+    <display value="Tunuloa"/>
+  </concept>
+  <concept>
+    <code value="172"/>
+    <display value="Tuva"/>
+  </concept>
+  <concept>
+    <code value="133"/>
+    <display value="Udu"/>
+  </concept>
+  <concept>
+    <code value="91"/>
+    <display value="Vanuaso"/>
+  </concept>
+  <concept>
+    <code value="173"/>
+    <display value="Vatulele"/>
+  </concept>
+  <concept>
+    <code value="121"/>
+    <display value="Vaturova"/>
+  </concept>
+  <concept>
+    <code value="149"/>
+    <display value="Vaturu"/>
+  </concept>
+  <concept>
+    <code value="20"/>
+    <display value="Veinuqa"/>
+  </concept>
+  <concept>
+    <code value="19"/>
+    <display value="Veivatuloa"/>
+  </concept>
+  <concept>
+    <code value="53"/>
+    <display value="Verata"/>
+  </concept>
+  <concept>
+    <code value="13"/>
+    <display value="Viria"/>
+  </concept>
+  <concept>
+    <code value="150"/>
+    <display value="Vitogo"/>
+  </concept>
+  <concept>
+    <code value="151"/>
+    <display value="Viwa"/>
+  </concept>
+  <concept>
+    <code value="152"/>
+    <display value="Vuda"/>
+  </concept>
+  <concept>
+    <code value="54"/>
+    <display value="Vugalei"/>
+  </concept>
+  <concept>
+    <code value="79"/>
+    <display value="Vulaga"/>
+  </concept>
+  <concept>
+    <code value="122"/>
+    <display value="Vuna(Cakaudrove)"/>
+  </concept>
+  <concept>
+    <code value="14"/>
+    <display value="Vuna(Naitasiri)"/>
+  </concept>
+  <concept>
+    <code value="28"/>
+    <display value="Vutia"/>
+  </concept>
+  <concept>
+    <code value="106"/>
+    <display value="Vuya"/>
+  </concept>
+  <concept>
+    <code value="174"/>
+    <display value="Wai"/>
+  </concept>
+  <concept>
+    <code value="175"/>
+    <display value="Waicoka"/>
+  </concept>
+  <concept>
+    <code value="117"/>
+    <display value="Wailevu East"/>
+  </concept>
+  <concept>
+    <code value="118"/>
+    <display value="Wailevu West"/>
+  </concept>
+  <concept>
+    <code value="134"/>
+    <display value="Wailevu(Macuata)"/>
+  </concept>
+  <concept>
+    <code value="55"/>
+    <display value="Wailevu(Tailevu)"/>
+  </concept>
+  <concept>
+    <code value="15"/>
+    <display value="Waima"/>
+  </concept>
+  <concept>
+    <code value="56"/>
+    <display value="Wainibuka(Nailega)"/>
+  </concept>
+  <concept>
+    <code value="119"/>
+    <display value="Wainikeli"/>
+  </concept>
+  <concept>
+    <code value="21"/>
+    <display value="Wainikoroiluva"/>
+  </concept>
+  <concept>
+    <code value="16"/>
+    <display value="Wainimala(Nabobuco)"/>
+  </concept>
+  <concept>
+    <code value="107"/>
+    <display value="Wainunu"/>
+  </concept>
+  <concept>
+    <code value="120"/>
+    <display value="Wairiki"/>
+  </concept>
+  <concept>
+    <code value="153"/>
+    <display value="Waya"/>
+  </concept>
+  <concept>
+    <code value="64"/>
+    <display value="Yale"/>
+  </concept>
+  <concept>
+    <code value="154"/>
+    <display value="Yasawa"/>
+  </concept>
+  <concept>
+    <code value="65"/>
+    <display value="Yawe"/>
+  </concept>
+</CodeSystem>

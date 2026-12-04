@@ -1,0 +1,740 @@
+
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Fiji Tikina CodeSystem - Draft Fiji Core Implementation Guide v0.9.4</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"8.73"}
+    h3,h4,h5,h6{--heading-prefix:"8.73"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Draft Fiji Core Implementation Guide</span>
+            <br/>
+            <span style="display:inline-block;">0.9.4 - ci-build
+
+
+
+  <img alt="Fiji flag" src="../assets/images/fji.svg" height="16" title="Fiji"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Home</a>
+  </li>
+  <li>
+    <a href="resources.html">Resources</a>
+  </li>
+  <li>
+    <a href="terminology.html">Terminology</a>
+  </li>
+  <li>
+    <a href="datatypes.html">Data Types</a>
+  </li>
+  <li>
+    <a href="extensions.html">Extensions</a>
+  </li>
+  <li>
+    <a href="gettingstarted.html">Getting Started</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artifacts</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>Fiji Tikina CodeSystem</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<!-- layouts\layout-codesystem -->
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Draft Fiji Core Implementation Guide - Local Development build (v0.9.4) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://core.fhir.health.gov.fj/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Narrative Content</a>
+  </li>
+
+
+
+  
+    <li>
+      <a href="CodeSystem-fiji-tikina.xml.html">XML</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="CodeSystem-fiji-tikina.json.html">JSON</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="CodeSystem-fiji-tikina.ttl.html">TTL</a>
+    </li>
+  
+
+
+
+</ul>
+
+  <a name="root"> </a>
+
+  <h2 id="root">CodeSystem: Fiji Tikina CodeSystem
+
+  </h2>
+
+  <table class="colsi" data-fhir="generated">
+
+    <tr>
+      <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://core.fhir.health.gov.fj/CodeSystem/fiji-tikina<button title="Click to copy URL" class="btn-copy" data-clipboard-text="https://core.fhir.health.gov.fj/CodeSystem/fiji-tikina"/></span>
+      </td>
+      <td><i>Version</i>:
+      <span class="copy-text">0.9.4<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://core.fhir.health.gov.fj/CodeSystem/fiji-tikina|0.9.4"/></span>
+      </td>
+      <td style="text-align: right;border-left-style: hidden" title="Enable this to see changes since the last official release">
+        <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Highlight text changes?</label>
+  
+        <input style="margin:0" type="checkbox" id="showChanges" onchange="toggleChanges()"/>
+  
+      </span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="5">
+        
+          Active
+          
+
+            as of 
+2026-12-04
+
+          
+        
+      </td>
+
+
+
+      <td><i>Computable Name</i>: <span style="font-family: monospace;">FijiTikinaCS</span></td>
+    </tr>
+
+    <tr>
+      <td colspan="6">
+        <i>Other Identifiers:</i> OID:2.16.840.1.113883.4.642.40.1005.16.8
+      </td>
+    </tr>
+
+
+
+
+
+    <tr>
+      <td colspan="6" data-fhir="generated"><p><em>Copyright/Legal</em>: Distributed under the Creative Commons CC0-1.0 License (https://creativecommons.org/publicdomain/zero/1.0/)</p>
+</td>
+    </tr>
+
+  </table>
+
+<div data-fhir="generated">
+<p>A code system representing Tikina for use in healthcare information exchange.</p>
+
+<p>Codes and display names below are derived from authoritative Fiji administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs).</p>
+
+</div>
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <p>This Code system is referenced in the definition of the following value sets:</p>
+
+  
+<ul>
+ <li><a href="ValueSet-fiji-tikina.html">Fiji Tikina Value Set</a></li>
+ <li><a href="ValueSet-fiji-yasana.html">Fiji Yasana Value Set</a></li>
+</ul>
+
+
+  <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated"><p class="res-header-id"></p><a name="fiji-tikina"> </a><a name="hcfiji-tikina"> </a><p>This case-sensitive code system <code>https://core.fhir.health.gov.fj/CodeSystem/fiji-tikina</code> defines the following codes:</p>
+<table class="codes" data-fhir="generated"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr>
+<tr><td style="white-space:nowrap">80<a name="fiji-tikina-80"> </a></td>
+<td>Batiki</td></tr>
+<tr><td style="white-space:nowrap">29<a name="fiji-tikina-29"> </a></td>
+<td>Batiwai</td></tr>
+<tr><td style="white-space:nowrap">35<a name="fiji-tikina-35"> </a></td>
+<td>Bau</td></tr>
+<tr><td style="white-space:nowrap">155<a name="fiji-tikina-155"> </a></td>
+<td>Bemana</td></tr>
+<tr><td style="white-space:nowrap">99<a name="fiji-tikina-99"> </a></td>
+<td>Bua</td></tr>
+<tr><td style="white-space:nowrap">135<a name="fiji-tikina-135"> </a></td>
+<td>Bulu</td></tr>
+<tr><td style="white-space:nowrap">22<a name="fiji-tikina-22"> </a></td>
+<td>Burebasaga</td></tr>
+<tr><td style="white-space:nowrap">36<a name="fiji-tikina-36"> </a></td>
+<td>Bureitu</td></tr>
+<tr><td style="white-space:nowrap">176<a name="fiji-tikina-176"> </a></td>
+<td>Bureivanua</td></tr>
+<tr><td style="white-space:nowrap">177<a name="fiji-tikina-177"> </a></td>
+<td>Bureiwai</td></tr>
+<tr><td style="white-space:nowrap">81<a name="fiji-tikina-81"> </a></td>
+<td>Bureta</td></tr>
+<tr><td style="white-space:nowrap">108<a name="fiji-tikina-108"> </a></td>
+<td>Cakaudrove</td></tr>
+<tr><td style="white-space:nowrap">82<a name="fiji-tikina-82"> </a></td>
+<td>Cawa</td></tr>
+<tr><td style="white-space:nowrap">66<a name="fiji-tikina-66"> </a></td>
+<td>Cicia</td></tr>
+<tr><td style="white-space:nowrap">123<a name="fiji-tikina-123"> </a></td>
+<td>Cikobia</td></tr>
+<tr><td style="white-space:nowrap">156<a name="fiji-tikina-156"> </a></td>
+<td>Conua</td></tr>
+<tr><td style="white-space:nowrap">157<a name="fiji-tikina-157"> </a></td>
+<td>Cuvu</td></tr>
+<tr><td style="white-space:nowrap">100<a name="fiji-tikina-100"> </a></td>
+<td>Dama</td></tr>
+<tr><td style="white-space:nowrap">37<a name="fiji-tikina-37"> </a></td>
+<td>Dawasamu</td></tr>
+<tr><td style="white-space:nowrap">30<a name="fiji-tikina-30"> </a></td>
+<td>Deuba</td></tr>
+<tr><td style="white-space:nowrap">124<a name="fiji-tikina-124"> </a></td>
+<td>Dogotuki</td></tr>
+<tr><td style="white-space:nowrap">38<a name="fiji-tikina-38"> </a></td>
+<td>Dravo</td></tr>
+<tr><td style="white-space:nowrap">125<a name="fiji-tikina-125"> </a></td>
+<td>Dreketi(Macuata)</td></tr>
+<tr><td style="white-space:nowrap">23<a name="fiji-tikina-23"> </a></td>
+<td>Dreketi(Rewa)</td></tr>
+<tr><td style="white-space:nowrap">92<a name="fiji-tikina-92"> </a></td>
+<td>Itumuta</td></tr>
+<tr><td style="white-space:nowrap">93<a name="fiji-tikina-93"> </a></td>
+<td>Juju</td></tr>
+<tr><td style="white-space:nowrap">67<a name="fiji-tikina-67"> </a></td>
+<td>Kabara</td></tr>
+<tr><td style="white-space:nowrap">178<a name="fiji-tikina-178"> </a></td>
+<td>Kavula</td></tr>
+<tr><td style="white-space:nowrap">31<a name="fiji-tikina-31"> </a></td>
+<td>Komave(Nadroga)</td></tr>
+<tr><td style="white-space:nowrap">158<a name="fiji-tikina-158"> </a></td>
+<td>Komave(Nadroga/Navosa)</td></tr>
+<tr><td style="white-space:nowrap">32<a name="fiji-tikina-32"> </a></td>
+<td>Komave(Serua)</td></tr>
+<tr><td style="white-space:nowrap">159<a name="fiji-tikina-159"> </a></td>
+<td>Koroinasau</td></tr>
+<tr><td style="white-space:nowrap">109<a name="fiji-tikina-109"> </a></td>
+<td>Korolau</td></tr>
+<tr><td style="white-space:nowrap">160<a name="fiji-tikina-160"> </a></td>
+<td>Korolevuiwai</td></tr>
+<tr><td style="white-space:nowrap">101<a name="fiji-tikina-101"> </a></td>
+<td>Kubulau</td></tr>
+<tr><td style="white-space:nowrap">126<a name="fiji-tikina-126"> </a></td>
+<td>Labasa</td></tr>
+<tr><td style="white-space:nowrap">68<a name="fiji-tikina-68"> </a></td>
+<td>Lakeba</td></tr>
+<tr><td style="white-space:nowrap">110<a name="fiji-tikina-110"> </a></td>
+<td>Laucala</td></tr>
+<tr><td style="white-space:nowrap">179<a name="fiji-tikina-179"> </a></td>
+<td>Lawaki</td></tr>
+<tr><td style="white-space:nowrap">102<a name="fiji-tikina-102"> </a></td>
+<td>Lekutu</td></tr>
+<tr><td style="white-space:nowrap">83<a name="fiji-tikina-83"> </a></td>
+<td>Levuka</td></tr>
+<tr><td style="white-space:nowrap">69<a name="fiji-tikina-69"> </a></td>
+<td>Lomaloma</td></tr>
+<tr><td style="white-space:nowrap">24<a name="fiji-tikina-24"> </a></td>
+<td>Lomanikoro</td></tr>
+<tr><td style="white-space:nowrap">84<a name="fiji-tikina-84"> </a></td>
+<td>Lovoni</td></tr>
+<tr><td style="white-space:nowrap">1<a name="fiji-tikina-1"> </a></td>
+<td>Lutu</td></tr>
+<tr><td style="white-space:nowrap">127<a name="fiji-tikina-127"> </a></td>
+<td>Macuata</td></tr>
+<tr><td style="white-space:nowrap">136<a name="fiji-tikina-136"> </a></td>
+<td>Magodro</td></tr>
+<tr><td style="white-space:nowrap">94<a name="fiji-tikina-94"> </a></td>
+<td>Malahaha</td></tr>
+<tr><td style="white-space:nowrap">128<a name="fiji-tikina-128"> </a></td>
+<td>Mali</td></tr>
+<tr><td style="white-space:nowrap">161<a name="fiji-tikina-161"> </a></td>
+<td>Malomalo</td></tr>
+<tr><td style="white-space:nowrap">2<a name="fiji-tikina-2"> </a></td>
+<td>Matailobau</td></tr>
+<tr><td style="white-space:nowrap">180<a name="fiji-tikina-180"> </a></td>
+<td>Mataso</td></tr>
+<tr><td style="white-space:nowrap">70<a name="fiji-tikina-70"> </a></td>
+<td>Matuku</td></tr>
+<tr><td style="white-space:nowrap">162<a name="fiji-tikina-162"> </a></td>
+<td>Mavua</td></tr>
+<tr><td style="white-space:nowrap">72<a name="fiji-tikina-72"> </a></td>
+<td>Moala</td></tr>
+<tr><td style="white-space:nowrap">71<a name="fiji-tikina-71"> </a></td>
+<td>Moce</td></tr>
+<tr><td style="white-space:nowrap">163<a name="fiji-tikina-163"> </a></td>
+<td>Momi</td></tr>
+<tr><td style="white-space:nowrap">85<a name="fiji-tikina-85"> </a></td>
+<td>Moturiki</td></tr>
+<tr><td style="white-space:nowrap">95<a name="fiji-tikina-95"> </a></td>
+<td>Motusa</td></tr>
+<tr><td style="white-space:nowrap">3<a name="fiji-tikina-3"> </a></td>
+<td>Muaira</td></tr>
+<tr><td style="white-space:nowrap">73<a name="fiji-tikina-73"> </a></td>
+<td>Mualevu</td></tr>
+<tr><td style="white-space:nowrap">86<a name="fiji-tikina-86"> </a></td>
+<td>Mudu</td></tr>
+<tr><td style="white-space:nowrap">181<a name="fiji-tikina-181"> </a></td>
+<td>Nababa</td></tr>
+<tr><td style="white-space:nowrap">4<a name="fiji-tikina-4"> </a></td>
+<td>Nabaitavo</td></tr>
+<tr><td style="white-space:nowrap">57<a name="fiji-tikina-57"> </a></td>
+<td>Nabukelevu</td></tr>
+<tr><td style="white-space:nowrap">58<a name="fiji-tikina-58"> </a></td>
+<td>Naceva</td></tr>
+<tr><td style="white-space:nowrap">137<a name="fiji-tikina-137"> </a></td>
+<td>Nacula</td></tr>
+<tr><td style="white-space:nowrap">5<a name="fiji-tikina-5"> </a></td>
+<td>Nadaravakawalu</td></tr>
+<tr><td style="white-space:nowrap">138<a name="fiji-tikina-138"> </a></td>
+<td>Nadi(Ba)</td></tr>
+<tr><td style="white-space:nowrap">103<a name="fiji-tikina-103"> </a></td>
+<td>Nadi(Bua)</td></tr>
+<tr><td style="white-space:nowrap">129<a name="fiji-tikina-129"> </a></td>
+<td>Nadogo</td></tr>
+<tr><td style="white-space:nowrap">164<a name="fiji-tikina-164"> </a></td>
+<td>Nadrau</td></tr>
+<tr><td style="white-space:nowrap">6<a name="fiji-tikina-6"> </a></td>
+<td>Nagonenicolo</td></tr>
+<tr><td style="white-space:nowrap">139<a name="fiji-tikina-139"> </a></td>
+<td>Nailaga</td></tr>
+<tr><td style="white-space:nowrap">195<a name="fiji-tikina-195"> </a></td>
+<td>Naileva</td></tr>
+<tr><td style="white-space:nowrap">87<a name="fiji-tikina-87"> </a></td>
+<td>Nairai</td></tr>
+<tr><td style="white-space:nowrap">7<a name="fiji-tikina-7"> </a></td>
+<td>Naitasiri</td></tr>
+<tr><td style="white-space:nowrap">59<a name="fiji-tikina-59"> </a></td>
+<td>Nakasaleka</td></tr>
+<tr><td style="white-space:nowrap">39<a name="fiji-tikina-39"> </a></td>
+<td>Nakelo</td></tr>
+<tr><td style="white-space:nowrap">183<a name="fiji-tikina-183"> </a></td>
+<td>Nakorotubu</td></tr>
+<tr><td style="white-space:nowrap">182<a name="fiji-tikina-182"> </a></td>
+<td>Nakuailava</td></tr>
+<tr><td style="white-space:nowrap">184<a name="fiji-tikina-184"> </a></td>
+<td>Nalaba</td></tr>
+<tr><td style="white-space:nowrap">185<a name="fiji-tikina-185"> </a></td>
+<td>Nalawa</td></tr>
+<tr><td style="white-space:nowrap">140<a name="fiji-tikina-140"> </a></td>
+<td>Nalotawa</td></tr>
+<tr><td style="white-space:nowrap">40<a name="fiji-tikina-40"> </a></td>
+<td>Naloto(Tailevu)</td></tr>
+<tr><td style="white-space:nowrap">41<a name="fiji-tikina-41"> </a></td>
+<td>Namalata</td></tr>
+<tr><td style="white-space:nowrap">43<a name="fiji-tikina-43"> </a></td>
+<td>Namara</td></tr>
+<tr><td style="white-space:nowrap">44<a name="fiji-tikina-44"> </a></td>
+<td>Namata</td></tr>
+<tr><td style="white-space:nowrap">165<a name="fiji-tikina-165"> </a></td>
+<td>Namataku</td></tr>
+<tr><td style="white-space:nowrap">45<a name="fiji-tikina-45"> </a></td>
+<td>Namena</td></tr>
+<tr><td style="white-space:nowrap">17<a name="fiji-tikina-17"> </a></td>
+<td>Namosi</td></tr>
+<tr><td style="white-space:nowrap">130<a name="fiji-tikina-130"> </a></td>
+<td>Namuka</td></tr>
+<tr><td style="white-space:nowrap">166<a name="fiji-tikina-166"> </a></td>
+<td>Naqalimare</td></tr>
+<tr><td style="white-space:nowrap">18<a name="fiji-tikina-18"> </a></td>
+<td>Naqarawai</td></tr>
+<tr><td style="white-space:nowrap">186<a name="fiji-tikina-186"> </a></td>
+<td>Naroko</td></tr>
+<tr><td style="white-space:nowrap">187<a name="fiji-tikina-187"> </a></td>
+<td>Nasau</td></tr>
+<tr><td style="white-space:nowrap">46<a name="fiji-tikina-46"> </a></td>
+<td>Nasautoka</td></tr>
+<tr><td style="white-space:nowrap">167<a name="fiji-tikina-167"> </a></td>
+<td>Nasikawa</td></tr>
+<tr><td style="white-space:nowrap">88<a name="fiji-tikina-88"> </a></td>
+<td>Nasinu</td></tr>
+<tr><td style="white-space:nowrap">111<a name="fiji-tikina-111"> </a></td>
+<td>Natewa</td></tr>
+<tr><td style="white-space:nowrap">42<a name="fiji-tikina-42"> </a></td>
+<td>Nausori</td></tr>
+<tr><td style="white-space:nowrap">104<a name="fiji-tikina-104"> </a></td>
+<td>Navakasiga</td></tr>
+<tr><td style="white-space:nowrap">168<a name="fiji-tikina-168"> </a></td>
+<td>Navatusila</td></tr>
+<tr><td style="white-space:nowrap">141<a name="fiji-tikina-141"> </a></td>
+<td>Naviti</td></tr>
+<tr><td style="white-space:nowrap">188<a name="fiji-tikina-188"> </a></td>
+<td>Navitilevu</td></tr>
+<tr><td style="white-space:nowrap">189<a name="fiji-tikina-189"> </a></td>
+<td>Navolau</td></tr>
+<tr><td style="white-space:nowrap">8<a name="fiji-tikina-8"> </a></td>
+<td>Navuakece</td></tr>
+<tr><td style="white-space:nowrap">89<a name="fiji-tikina-89"> </a></td>
+<td>Navukailagi</td></tr>
+<tr><td style="white-space:nowrap">9<a name="fiji-tikina-9"> </a></td>
+<td>Nawaidina</td></tr>
+<tr><td style="white-space:nowrap">142<a name="fiji-tikina-142"> </a></td>
+<td>Nawaka</td></tr>
+<tr><td style="white-space:nowrap">112<a name="fiji-tikina-112"> </a></td>
+<td>Naweni</td></tr>
+<tr><td style="white-space:nowrap">74<a name="fiji-tikina-74"> </a></td>
+<td>Nayau</td></tr>
+<tr><td style="white-space:nowrap">47<a name="fiji-tikina-47"> </a></td>
+<td>Nayavu</td></tr>
+<tr><td style="white-space:nowrap">96<a name="fiji-tikina-96"> </a></td>
+<td>Noatau</td></tr>
+<tr><td style="white-space:nowrap">25<a name="fiji-tikina-25"> </a></td>
+<td>Noco</td></tr>
+<tr><td style="white-space:nowrap">169<a name="fiji-tikina-169"> </a></td>
+<td>Noikoro</td></tr>
+<tr><td style="white-space:nowrap">10<a name="fiji-tikina-10"> </a></td>
+<td>Noimalu</td></tr>
+<tr><td style="white-space:nowrap">170<a name="fiji-tikina-170"> </a></td>
+<td>Nokonoko</td></tr>
+<tr><td style="white-space:nowrap">33<a name="fiji-tikina-33"> </a></td>
+<td>Nuku(Serua)</td></tr>
+<tr><td style="white-space:nowrap">48<a name="fiji-tikina-48"> </a></td>
+<td>Nuku(Tailevu)</td></tr>
+<tr><td style="white-space:nowrap">97<a name="fiji-tikina-97"> </a></td>
+<td>Oinafa</td></tr>
+<tr><td style="white-space:nowrap">75<a name="fiji-tikina-75"> </a></td>
+<td>Oneata</td></tr>
+<tr><td style="white-space:nowrap">60<a name="fiji-tikina-60"> </a></td>
+<td>Ono(Kadavu)</td></tr>
+<tr><td style="white-space:nowrap">76<a name="fiji-tikina-76"> </a></td>
+<td>Ono(Lau)</td></tr>
+<tr><td style="white-space:nowrap">98<a name="fiji-tikina-98"> </a></td>
+<td>Pepejei</td></tr>
+<tr><td style="white-space:nowrap">143<a name="fiji-tikina-143"> </a></td>
+<td>Qaliyalatina</td></tr>
+<tr><td style="white-space:nowrap">190<a name="fiji-tikina-190"> </a></td>
+<td>Rakiraki</td></tr>
+<tr><td style="white-space:nowrap">11<a name="fiji-tikina-11"> </a></td>
+<td>Rara</td></tr>
+<tr><td style="white-space:nowrap">191<a name="fiji-tikina-191"> </a></td>
+<td>Raviravi</td></tr>
+<tr><td style="white-space:nowrap">61<a name="fiji-tikina-61"> </a></td>
+<td>Ravitaki</td></tr>
+<tr><td style="white-space:nowrap">144<a name="fiji-tikina-144"> </a></td>
+<td>Rukuruku</td></tr>
+<tr><td style="white-space:nowrap">145<a name="fiji-tikina-145"> </a></td>
+<td>Sabeto</td></tr>
+<tr><td style="white-space:nowrap">192<a name="fiji-tikina-192"> </a></td>
+<td>Saivou</td></tr>
+<tr><td style="white-space:nowrap">62<a name="fiji-tikina-62"> </a></td>
+<td>Sanima</td></tr>
+<tr><td style="white-space:nowrap">113<a name="fiji-tikina-113"> </a></td>
+<td>Saqani</td></tr>
+<tr><td style="white-space:nowrap">131<a name="fiji-tikina-131"> </a></td>
+<td>Sasa</td></tr>
+<tr><td style="white-space:nowrap">146<a name="fiji-tikina-146"> </a></td>
+<td>Savatu</td></tr>
+<tr><td style="white-space:nowrap">114<a name="fiji-tikina-114"> </a></td>
+<td>Savusavu</td></tr>
+<tr><td style="white-space:nowrap">90<a name="fiji-tikina-90"> </a></td>
+<td>Sawaieke</td></tr>
+<tr><td style="white-space:nowrap">49<a name="fiji-tikina-49"> </a></td>
+<td>Sawakasa</td></tr>
+<tr><td style="white-space:nowrap">132<a name="fiji-tikina-132"> </a></td>
+<td>Seaqaqa</td></tr>
+<tr><td style="white-space:nowrap">34<a name="fiji-tikina-34"> </a></td>
+<td>Serua</td></tr>
+<tr><td style="white-space:nowrap">171<a name="fiji-tikina-171"> </a></td>
+<td>Sigatoka</td></tr>
+<tr><td style="white-space:nowrap">147<a name="fiji-tikina-147"> </a></td>
+<td>Sikituru</td></tr>
+<tr><td style="white-space:nowrap">105<a name="fiji-tikina-105"> </a></td>
+<td>Solevu</td></tr>
+<tr><td style="white-space:nowrap">12<a name="fiji-tikina-12"> </a></td>
+<td>Soloira</td></tr>
+<tr><td style="white-space:nowrap">26<a name="fiji-tikina-26"> </a></td>
+<td>Suva</td></tr>
+<tr><td style="white-space:nowrap">50<a name="fiji-tikina-50"> </a></td>
+<td>Tai</td></tr>
+<tr><td style="white-space:nowrap">51<a name="fiji-tikina-51"> </a></td>
+<td>Taivugalei</td></tr>
+<tr><td style="white-space:nowrap">148<a name="fiji-tikina-148"> </a></td>
+<td>Tavua(Ba)</td></tr>
+<tr><td style="white-space:nowrap">193<a name="fiji-tikina-193"> </a></td>
+<td>Tavua(Ra)</td></tr>
+<tr><td style="white-space:nowrap">63<a name="fiji-tikina-63"> </a></td>
+<td>Tavuki</td></tr>
+<tr><td style="white-space:nowrap">115<a name="fiji-tikina-115"> </a></td>
+<td>Tawake</td></tr>
+<tr><td style="white-space:nowrap">27<a name="fiji-tikina-27"> </a></td>
+<td>Toga</td></tr>
+<tr><td style="white-space:nowrap">194<a name="fiji-tikina-194"> </a></td>
+<td>Tokaimalo</td></tr>
+<tr><td style="white-space:nowrap">52<a name="fiji-tikina-52"> </a></td>
+<td>Tokatoka</td></tr>
+<tr><td style="white-space:nowrap">77<a name="fiji-tikina-77"> </a></td>
+<td>Totoya</td></tr>
+<tr><td style="white-space:nowrap">78<a name="fiji-tikina-78"> </a></td>
+<td>Totoya(Vanuavatu)</td></tr>
+<tr><td style="white-space:nowrap">116<a name="fiji-tikina-116"> </a></td>
+<td>Tunuloa</td></tr>
+<tr><td style="white-space:nowrap">172<a name="fiji-tikina-172"> </a></td>
+<td>Tuva</td></tr>
+<tr><td style="white-space:nowrap">133<a name="fiji-tikina-133"> </a></td>
+<td>Udu</td></tr>
+<tr><td style="white-space:nowrap">91<a name="fiji-tikina-91"> </a></td>
+<td>Vanuaso</td></tr>
+<tr><td style="white-space:nowrap">173<a name="fiji-tikina-173"> </a></td>
+<td>Vatulele</td></tr>
+<tr><td style="white-space:nowrap">121<a name="fiji-tikina-121"> </a></td>
+<td>Vaturova</td></tr>
+<tr><td style="white-space:nowrap">149<a name="fiji-tikina-149"> </a></td>
+<td>Vaturu</td></tr>
+<tr><td style="white-space:nowrap">20<a name="fiji-tikina-20"> </a></td>
+<td>Veinuqa</td></tr>
+<tr><td style="white-space:nowrap">19<a name="fiji-tikina-19"> </a></td>
+<td>Veivatuloa</td></tr>
+<tr><td style="white-space:nowrap">53<a name="fiji-tikina-53"> </a></td>
+<td>Verata</td></tr>
+<tr><td style="white-space:nowrap">13<a name="fiji-tikina-13"> </a></td>
+<td>Viria</td></tr>
+<tr><td style="white-space:nowrap">150<a name="fiji-tikina-150"> </a></td>
+<td>Vitogo</td></tr>
+<tr><td style="white-space:nowrap">151<a name="fiji-tikina-151"> </a></td>
+<td>Viwa</td></tr>
+<tr><td style="white-space:nowrap">152<a name="fiji-tikina-152"> </a></td>
+<td>Vuda</td></tr>
+<tr><td style="white-space:nowrap">54<a name="fiji-tikina-54"> </a></td>
+<td>Vugalei</td></tr>
+<tr><td style="white-space:nowrap">79<a name="fiji-tikina-79"> </a></td>
+<td>Vulaga</td></tr>
+<tr><td style="white-space:nowrap">122<a name="fiji-tikina-122"> </a></td>
+<td>Vuna(Cakaudrove)</td></tr>
+<tr><td style="white-space:nowrap">14<a name="fiji-tikina-14"> </a></td>
+<td>Vuna(Naitasiri)</td></tr>
+<tr><td style="white-space:nowrap">28<a name="fiji-tikina-28"> </a></td>
+<td>Vutia</td></tr>
+<tr><td style="white-space:nowrap">106<a name="fiji-tikina-106"> </a></td>
+<td>Vuya</td></tr>
+<tr><td style="white-space:nowrap">174<a name="fiji-tikina-174"> </a></td>
+<td>Wai</td></tr>
+<tr><td style="white-space:nowrap">175<a name="fiji-tikina-175"> </a></td>
+<td>Waicoka</td></tr>
+<tr><td style="white-space:nowrap">117<a name="fiji-tikina-117"> </a></td>
+<td>Wailevu East</td></tr>
+<tr><td style="white-space:nowrap">118<a name="fiji-tikina-118"> </a></td>
+<td>Wailevu West</td></tr>
+<tr><td style="white-space:nowrap">134<a name="fiji-tikina-134"> </a></td>
+<td>Wailevu(Macuata)</td></tr>
+<tr><td style="white-space:nowrap">55<a name="fiji-tikina-55"> </a></td>
+<td>Wailevu(Tailevu)</td></tr>
+<tr><td style="white-space:nowrap">15<a name="fiji-tikina-15"> </a></td>
+<td>Waima</td></tr>
+<tr><td style="white-space:nowrap">56<a name="fiji-tikina-56"> </a></td>
+<td>Wainibuka(Nailega)</td></tr>
+<tr><td style="white-space:nowrap">119<a name="fiji-tikina-119"> </a></td>
+<td>Wainikeli</td></tr>
+<tr><td style="white-space:nowrap">21<a name="fiji-tikina-21"> </a></td>
+<td>Wainikoroiluva</td></tr>
+<tr><td style="white-space:nowrap">16<a name="fiji-tikina-16"> </a></td>
+<td>Wainimala(Nabobuco)</td></tr>
+<tr><td style="white-space:nowrap">107<a name="fiji-tikina-107"> </a></td>
+<td>Wainunu</td></tr>
+<tr><td style="white-space:nowrap">120<a name="fiji-tikina-120"> </a></td>
+<td>Wairiki</td></tr>
+<tr><td style="white-space:nowrap">153<a name="fiji-tikina-153"> </a></td>
+<td>Waya</td></tr>
+<tr><td style="white-space:nowrap">64<a name="fiji-tikina-64"> </a></td>
+<td>Yale</td></tr>
+<tr><td style="white-space:nowrap">154<a name="fiji-tikina-154"> </a></td>
+<td>Yasawa</td></tr>
+<tr><td style="white-space:nowrap">65<a name="fiji-tikina-65"> </a></td>
+<td>Yawe</td></tr></table></div>
+
+  <hr/>
+  <p>
+    <a href="http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology">Description of the above table(s)</a>.
+  </p>
+  
+
+  <!-- insert notes if present -->
+  
+
+
+
+  
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://fhir.health.gov.fj">MHMS Fiji</a>.  
+          Package fj.gov.health.fhir.core#0.9.4 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generated 
+  <span title="2026-12-04 03:43:00 +0000">
+    2026-12-04
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

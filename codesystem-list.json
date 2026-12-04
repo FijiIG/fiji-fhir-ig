@@ -1,0 +1,110 @@
+{
+  "codeSystems" : [{
+    "url" : "https://core.fhir.health.gov.fj/CodeSystem/fiji-admin-zones",
+    "version" : "0.9.4",
+    "status" : "active",
+    "name" : "FijiAdminZonesCS",
+    "title" : "Health administrative zones in Fiji",
+    "description" : "Health administrative zones in Fiji",
+    "oids" : ["2.16.840.1.113883.4.642.40.1005.16.12"]
+  },
+  {
+    "url" : "https://core.fhir.health.gov.fj/CodeSystem/fiji-ethnicity",
+    "version" : "0.9.4",
+    "status" : "active",
+    "name" : "FijiEthnicityCS",
+    "title" : "Ethnicity",
+    "description" : "Ethnicity as recorded by Fiji MHMS",
+    "oids" : ["2.16.840.1.113883.4.642.40.1005.16.14"]
+  },
+  {
+    "url" : "https://core.fhir.health.gov.fj/CodeSystem/fiji-korodina",
+    "version" : "0.9.4",
+    "status" : "active",
+    "name" : "FijiKorodinaCS",
+    "title" : "Fiji Korodina CodeSystem",
+    "description" : "A code system representing Korodina for use in healthcare information exchange.\n\nCodes and display names below are derived from authoritative Fiji administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs).",
+    "oids" : ["2.16.840.1.113883.4.642.40.1005.16.2"]
+  },
+  {
+    "url" : "https://core.fhir.health.gov.fj/CodeSystem/fiji-mataqali",
+    "version" : "0.9.4",
+    "status" : "active",
+    "name" : "FijiMataqaliCS",
+    "title" : "Fiji Mataqali CodeSystem",
+    "description" : "A code system representing Mataqali for use in healthcare information exchange.\n\nCodes and display names below are derived from authoritative Fiji administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs).\n\nERRORS in source data (rows not written to the .fsh file)\nRow 132: description has no alphanumeric characters: '????'  [code='361', description='????']\nRow 133: description has no alphanumeric characters: '????'  [code='363', description='????']\nRow 134: description has no alphanumeric characters: '????'  [code='380', description='????']\nRow 135: description has no alphanumeric characters: '????'  [code='384', description='????']\nRow 136: description has no alphanumeric characters: '????'  [code='4251', description='????']\nRow 137: description has no alphanumeric characters: '????'  [code='82', description='????']",
+    "oids" : ["2.16.840.1.113883.4.642.40.1005.16.3"]
+  },
+  {
+    "url" : "https://core.fhir.health.gov.fj/CodeSystem/fiji-msupply",
+    "version" : "0.9.4",
+    "status" : "active",
+    "name" : "FijiMedCS",
+    "title" : "Fiji MSupply Medication CodeSystem",
+    "description" : "A code system representing MSupply medication codes used in Fiji, for use in healthcare information exchange with legacy medication dispense information\nand until a standardised codesystem for medications is agreed.\n\nCodes and display names below are derived from authoritative Fiji administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs).\n\nERRORS in source data (rows not written to the .fsh file)\n\nRow 332: duplicate code '169' (first seen at row 17)  [code='169', description='Jelly KY Ointment 42g']\nRow 379: duplicate code '1881' (first seen at row 88)  [code='1881', description='Chloral Hydrate Syrup 100mg/mL (100mL)']\nRow 865: duplicate code '296' (first seen at row 43)  [code='296', description='Valproate Sodium Elixir 200mg/5mL 300mL']\nRow 872: duplicate code '297' (first seen at row 45)  [code='297', description='Valproate Sodium Tablets IR 200mg']\nRow 889: duplicate code '30' (first seen at row 6)  [code='30', description='Benzatropine Injection 2mg/2mL']\nRow 3940: duplicate code '6328' (first seen at row 112)  [code='6328', description='Oxycodone Tablets 5mg']\nRow 3984: duplicate code '6450' (first seen at row 113)  [code='6450', description='Mycophenolic acid (Mycophenolate) Mofetil Tablets 500mg']\nRow 4096: duplicate code '6614' (first seen at row 116)  [code='6614', description='Ethambutol Tablets 100mg']\nRow 5235: duplicate code '7091' (first seen at row 123)  [code='7091', description='Diclofenac Suppositories']\nRow 5699: duplicate code '7885' (first seen at row 128)  [code='7885', description='Dolutegravir Tablets 50mg']\n\nWARNINGS in source data (rows were written to the .fsh file)\nRow 7109: code 'VERF 10' contains spaces - written as quoted code #\"VERF 10\"\nRow 7110: code 'VERF 11' contains spaces - written as quoted code #\"VERF 11\"\nRow 7111: code 'VERF 12' contains spaces - written as quoted code #\"VERF 12\"\nRow 7112: code 'VERF 13' contains spaces - written as quoted code #\"VERF 13\"\nRow 7113: code 'VERF 14' contains spaces - written as quoted code #\"VERF 14\"\nRow 7114: code 'VERF 15' contains spaces - written as quoted code #\"VERF 15\"\nRow 7115: code 'VERF 16' contains spaces - written as quoted code #\"VERF 16\"\nRow 7116: code 'VERF 17' contains spaces - written as quoted code #\"VERF 17\"\nRow 7117: code 'VERF 18' contains spaces - written as quoted code #\"VERF 18\"\nRow 7118: code 'VERF 19' contains spaces - written as quoted code #\"VERF 19\"\nRow 7119: code 'VERF 20' contains spaces - written as quoted code #\"VERF 20\"\nRow 7120: code 'VERF 21' contains spaces - written as quoted code #\"VERF 21\"\nRow 7121: code 'VERF 22' contains spaces - written as quoted code #\"VERF 22\"\nRow 7122: code 'VERF 23' contains spaces - written as quoted code #\"VERF 23\"\nRow 7123: code 'VERF 24' contains spaces - written as quoted code #\"VERF 24\"\nRow 7124: code 'VERF 25' contains spaces - written as quoted code #\"VERF 25\"\nRow 7125: code 'VERF 26' contains spaces - written as quoted code #\"VERF 26\"\nRow 7126: code 'VERF 27' contains spaces - written as quoted code #\"VERF 27\"\nRow 7127: code 'VERF 28' contains spaces - written as quoted code #\"VERF 28\"\nRow 7128: code 'VERF 29' contains spaces - written as quoted code #\"VERF 29\"\nRow 7129: code 'VERF 30' contains spaces - written as quoted code #\"VERF 30\"\nRow 7130: code 'VERF 31' contains spaces - written as quoted code #\"VERF 31\"\nRow 7131: code 'VERF 32' contains spaces - written as quoted code #\"VERF 32\"\nRow 7132: code 'VERF 33' contains spaces - written as quoted code #\"VERF 33\"\nRow 7133: code 'VERF 37' contains spaces - written as quoted code #\"VERF 37\"\nRow 7134: code 'VERF 38' contains spaces - written as quoted code #\"VERF 38\"\nRow 7135: code 'VERF 39' contains spaces - written as quoted code #\"VERF 39\"\nRow 7136: code 'VERF 40' contains spaces - written as quoted code #\"VERF 40\"\nRow 7137: code 'VERF 41' contains spaces - written as quoted code #\"VERF 41\"\nRow 7138: code 'VERF 43' contains spaces - written as quoted code #\"VERF 43\"\nRow 7139: code 'VERF 44' contains spaces - written as quoted code #\"VERF 44\"\nRow 7140: code 'VERF 45' contains spaces - written as quoted code #\"VERF 45\"\nRow 7141: code 'VERF 46' contains spaces - written as quoted code #\"VERF 46\"\nRow 7142: code 'VERF 47' contains spaces - written as quoted code #\"VERF 47\"\nRow 7143: code 'VERF 48' contains spaces - written as quoted code #\"VERF 48\"\nRow 7144: code 'VERF 5' contains spaces - written as quoted code #\"VERF 5\"\nRow 7145: code 'VERF 7' contains spaces - written as quoted code #\"VERF 7\"\nRow 7146: code 'VERF 8' contains spaces - written as quoted code #\"VERF 8\"\nRow 7147: code 'VERF 9' contains spaces - written as quoted code #\"VERF 9\"",
+    "oids" : ["2.16.840.1.113883.4.642.40.1005.16.15"]
+  },
+  {
+    "url" : "https://core.fhir.health.gov.fj/CodeSystem/fiji-obs-interpretation-cs",
+    "version" : "0.9.4",
+    "status" : "active",
+    "name" : "FijiObsInterpretationCS",
+    "title" : "Observation interpretation local codes in Fiji",
+    "description" : "Observation Interpretation local codes in Fiji",
+    "oids" : ["2.16.840.1.113883.4.642.40.1005.16.6"]
+  },
+  {
+    "url" : "https://core.fhir.health.gov.fj/CodeSystem/fiji-occupation",
+    "version" : "0.9.4",
+    "status" : "active",
+    "name" : "FijiOccupationCS",
+    "title" : "Patient Occupation",
+    "description" : "Patient Occumpation as recorded by Fiji MHMS",
+    "oids" : ["2.16.840.1.113883.4.642.40.1005.16.16"]
+  },
+  {
+    "url" : "https://core.fhir.health.gov.fj/CodeSystem/fiji-religious-affiliation",
+    "version" : "0.9.4",
+    "status" : "active",
+    "name" : "FijiReligiousAffiliationCS",
+    "title" : "Religious Affiliation",
+    "description" : "A code system representing Religious Affiliation used in legacy data in MHMS.\n\nCodes and display names below are derived from authoritative Fiji administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs).",
+    "oids" : ["2.16.840.1.113883.4.642.40.1005.16.17"]
+  },
+  {
+    "url" : "https://core.fhir.health.gov.fj/CodeSystem/fiji-tikina",
+    "version" : "0.9.4",
+    "status" : "active",
+    "name" : "FijiTikinaCS",
+    "title" : "Fiji Tikina CodeSystem",
+    "description" : "A code system representing Tikina for use in healthcare information exchange.\n\nCodes and display names below are derived from authoritative Fiji administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs).",
+    "oids" : ["2.16.840.1.113883.4.642.40.1005.16.8"]
+  },
+  {
+    "url" : "https://core.fhir.health.gov.fj/CodeSystem/fiji-tokatoka",
+    "version" : "0.9.4",
+    "status" : "active",
+    "name" : "FijiTokatokaCS",
+    "title" : "Fiji Tokatoka CodeSystem",
+    "description" : "A code system representing Tokatoka for use in healthcare information exchange where identification of Tokatoka is required.\n\nCodes and display names below are derived from authoritative Fiji administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs).\n\nERRORS in source data (rows not written to the .fsh file)\n\nRow 153: description has no alphanumeric characters: '......'  [code='6368', description='......']\nRow 154: description has no alphanumeric characters: '..........'  [code='3155', description='..........']\nRow 155: description has no alphanumeric characters: '????'  [code='323', description='????']\nRow 156: description has no alphanumeric characters: '????'  [code='8410', description='????']\nRow 157: description has no alphanumeric characters: '????'  [code='8412', description='????']\nRow 158: description has no alphanumeric characters: '????'  [code='8413', description='????']\nRow 159: description has no alphanumeric characters: '????'  [code='8462', description='????']\nRow 160: description has no alphanumeric characters: '????'  [code='8948', description='????']",
+    "oids" : ["2.16.840.1.113883.4.642.40.1005.16.9"]
+  },
+  {
+    "url" : "https://core.fhir.health.gov.fj/CodeSystem/fiji-yasana",
+    "version" : "0.9.4",
+    "status" : "active",
+    "name" : "FijiYasanaCS",
+    "title" : "Fiji Yasana CodeSystem",
+    "description" : "A code system representing Yasana largest administrative division codes in Fiji iTaukei society as recognised in Fiji,\n\nCodes and display names below are derived from authoritative Fiji administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs).",
+    "oids" : ["2.16.840.1.113883.4.642.40.1005.16.10"]
+  },
+  {
+    "url" : "https://core.fhir.health.gov.fj/CodeSystem/fiji-yavusa",
+    "version" : "0.9.4",
+    "status" : "active",
+    "name" : "FijiYavusaCS",
+    "title" : "Fiji Yavusa CodeSystem",
+    "description" : "A code system representing Yavusa for use in healthcare information exchange.\n\nCodes and display names below are derived from authoritative Fiji administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs).",
+    "oids" : ["2.16.840.1.113883.4.642.40.1005.16.11"]
+  }]
+}

@@ -1,0 +1,5509 @@
+{
+  "date" : "Fri, 04 Dec, 2026 03:43:58 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-fj.gov.health.fhir.core.json",
+    "size" : 175545,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 9
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 20,
+      "length" : 12
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 20,
+      "length" : 166
+    },
+    {
+      "activity" : "validate",
+      "start" : 30,
+      "length" : 1306
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 36,
+      "length" : 111
+    },
+    {
+      "activity" : "generate2",
+      "start" : 41,
+      "length" : 374
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 11
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 104,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/AllergyIntolerance-FijiAllergyIntoleranceExample.json",
+    "size" : 1408,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 3
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 20,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 20,
+      "length" : 230
+    },
+    {
+      "activity" : "validate",
+      "start" : 31,
+      "length" : 122
+    },
+    {
+      "activity" : "generate1",
+      "start" : 36,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 41,
+      "length" : 19
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 104,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-fiji-admin-zones.json",
+    "size" : 984,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 17,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 20,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 24,
+      "length" : 43
+    },
+    {
+      "activity" : "generate1",
+      "start" : 36,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 41,
+      "length" : 69
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-fiji-ethnicity.json",
+    "size" : 695,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 17,
+      "length" : 2
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 20,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 20,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 24,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 36,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 41,
+      "length" : 48
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-fiji-korodina.json",
+    "size" : 84220,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 10
+    },
+    {
+      "activity" : "load",
+      "start" : 17,
+      "length" : 21
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 20,
+      "length" : 14
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 20,
+      "length" : 42
+    },
+    {
+      "activity" : "validate",
+      "start" : 24,
+      "length" : 259
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 36,
+      "length" : 65
+    },
+    {
+      "activity" : "generate2",
+      "start" : 41,
+      "length" : 655
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 13
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 104,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-fiji-mataqali.json",
+    "size" : 483727,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 38
+    },
+    {
+      "activity" : "load",
+      "start" : 17,
+      "length" : 109
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 20,
+      "length" : 3
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 20,
+      "length" : 44
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 20,
+      "length" : 157
+    },
+    {
+      "activity" : "validate",
+      "start" : 25,
+      "length" : 460
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 36,
+      "length" : 343
+    },
+    {
+      "activity" : "generate2",
+      "start" : 42,
+      "length" : 1366
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 93
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 104,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-fiji-msupply.json",
+    "size" : 631243,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 40
+    },
+    {
+      "activity" : "load",
+      "start" : 17,
+      "length" : 76
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 20,
+      "length" : 3
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 20,
+      "length" : 39
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 132
+    },
+    {
+      "activity" : "validate",
+      "start" : 25,
+      "length" : 426
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 31,
+      "length" : 2
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 37,
+      "length" : 352
+    },
+    {
+      "activity" : "generate2",
+      "start" : 43,
+      "length" : 1588
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 91
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 104,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-fiji-obs-interpretation-cs.json",
+    "size" : 633,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 25,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 37,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 45,
+      "length" : 30
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-fiji-occupation.json",
+    "size" : 487,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 25,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 37,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 45,
+      "length" : 25
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-fiji-religious-affiliation.json",
+    "size" : 2920,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 25,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 37,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 45,
+      "length" : 32
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-fiji-tikina.json",
+    "size" : 12492,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 3
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 20,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 25,
+      "length" : 12
+    },
+    {
+      "activity" : "generate1",
+      "start" : 37,
+      "length" : 10
+    },
+    {
+      "activity" : "generate2",
+      "start" : 45,
+      "length" : 59
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 104,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-fiji-tokatoka.json",
+    "size" : 828669,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 58
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 108
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 20,
+      "length" : 4
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 20,
+      "length" : 68
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 166
+    },
+    {
+      "activity" : "validate",
+      "start" : 25,
+      "length" : 567
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 31,
+      "length" : 4
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 37,
+      "length" : 550
+    },
+    {
+      "activity" : "generate2",
+      "start" : 45,
+      "length" : 1689
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 141
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 104,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-fiji-yasana.json",
+    "size" : 1514,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 23
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-fiji-yavusa.json",
+    "size" : 139609,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 11
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 17
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 20,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 20,
+      "length" : 12
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 17
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 100
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 72
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 283
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 21
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 104,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Condition-condition-example-diabetes2.json",
+    "size" : 1824,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 31,
+      "length" : 277
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 9
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Device-FijiDeviceExamplePulseOximeter.json",
+    "size" : 287,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 9
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Device-FijiDeviceExampleScale.json",
+    "size" : 270,
+    "processes" : [{
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Device-FijiDeviceExampleStadiometer.json",
+    "size" : 295,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/DiagnosticReport-ExampleLipidPanelReport.json",
+    "size" : 1096,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 107
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 16
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/DiagnosticReport-dr-ct-head-001.json",
+    "size" : 1670,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 38
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 7
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Encounter-FijiEncounterExample.json",
+    "size" : 1704,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 154
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 77
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 9
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Immunization-FijiImmunizationReactionExample.json",
+    "size" : 1279,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 109
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 8
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Immunization-FijiTdapImmunizationExample.json",
+    "size" : 1125,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 7
+    },
+    {
+      "activity" : "generateExampleZip",
+      "start" : 82,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Location-FijiLocationExample.json",
+    "size" : 528,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 13
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Medication-FijiMedicationExample.json",
+    "size" : 208,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/MedicationDispense-FijiMedicationDispenseExample.json",
+    "size" : 1189,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 179
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 417
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 10
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/MedicationRequest-FijiMedicationRequestExample.json",
+    "size" : 735,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 38
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 8
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/NamingSystem-FijiEncounterIdentifier.json",
+    "size" : 605,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 17,
+      "length" : 10
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 24,
+      "length" : 81
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 7
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/NamingSystem-FijiMedicationDispenseIdentifier.json",
+    "size" : 555,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 17,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 24,
+      "length" : 14
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 6
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/NamingSystem-FijiNationalPatientIdentifier.json",
+    "size" : 647,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 24,
+      "length" : 14
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/NamingSystem-FijiOrganizationIdentifier.json",
+    "size" : 601,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 17,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 24,
+      "length" : 12
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/NamingSystem-FijiPractitionerMedicalRegistrationNumber.json",
+    "size" : 623,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 24,
+      "length" : 13
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/NamingSystem-FijiRISAccessionNumber.json",
+    "size" : 645,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 17,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 24,
+      "length" : 14
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-Example-BMI.json",
+    "size" : 1217,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 37
+    },
+    {
+      "activity" : "validate",
+      "start" : 32,
+      "length" : 112
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 11
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-Example-BodyHeight.json",
+    "size" : 994,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 36
+    },
+    {
+      "activity" : "validate",
+      "start" : 33,
+      "length" : 180
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-Example-BodyWeight.json",
+    "size" : 1060,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 35
+    },
+    {
+      "activity" : "validate",
+      "start" : 33,
+      "length" : 180
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 7
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-ExampleArterialPO2.json",
+    "size" : 907,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 35
+    },
+    {
+      "activity" : "validate",
+      "start" : 33,
+      "length" : 139
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-ExampleBloodPressure.json",
+    "size" : 2590,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 20,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 70
+    },
+    {
+      "activity" : "validate",
+      "start" : 33,
+      "length" : 353
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 9
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-ExampleHDLCholesterol.json",
+    "size" : 991,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 35
+    },
+    {
+      "activity" : "validate",
+      "start" : 33,
+      "length" : 143
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 7
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-ExampleLDLCholesterol.json",
+    "size" : 991,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 34,
+      "length" : 74
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-ExampleLipidPanel.json",
+    "size" : 1192,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 34,
+      "length" : 71
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 8
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-ExampleTotalCholesterol.json",
+    "size" : 986,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 20,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 34,
+      "length" : 74
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 7
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-ExampleTriglycerides.json",
+    "size" : 984,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 34,
+      "length" : 74
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-FijiBodyTemperatureExample.json",
+    "size" : 1823,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 36
+    },
+    {
+      "activity" : "validate",
+      "start" : 34,
+      "length" : 347
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 8
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-FijiDiagnosticObservationChestXrayReport.json",
+    "size" : 1034,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 34,
+      "length" : 71
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 7
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-FijiDiagnosticObservationPleuralEffusion.json",
+    "size" : 997,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 34,
+      "length" : 137
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-FijiDiagnosticObservationPulmonaryConsolidation.json",
+    "size" : 998,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 34,
+      "length" : 137
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-FijiHeadCircumferenceExample.json",
+    "size" : 971,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 73
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 7
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-FijiTdapReactionObservation.json",
+    "size" : 655,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 102
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-HeartRateExample.json",
+    "size" : 1672,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 36
+    },
+    {
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 313
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-OxygenSaturationExample.json",
+    "size" : 1331,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 36
+    },
+    {
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 109
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-RespiratoryRateExample.json",
+    "size" : 1528,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 176
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Organization-FijiClinicExample.json",
+    "size" : 895,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 37
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 9
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Organization-FijiDivisionExample.json",
+    "size" : 547,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Organization-FijiDivisionExampleCentral.json",
+    "size" : 572,
+    "processes" : [{
+      "activity" : "checkR4R4B",
+      "start" : 20,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Organization-FijiHospitalExample.json",
+    "size" : 947,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 35
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Organization-FijiMedicalAreaExample.json",
+    "size" : 638,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Organization-FijiNursingZoneExample.json",
+    "size" : 657,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Organization-FijiOrganizationExample.json",
+    "size" : 689,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Organization-FijiSubdivisionExample.json",
+    "size" : 614,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Organization-FijiSubdivisionExampleNamosi.json",
+    "size" : 631,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 36
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Patient-FijiPatientChildExample.json",
+    "size" : 728,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 36
+    },
+    {
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 11
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Patient-FijiPatientExample.json",
+    "size" : 3557,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 33
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 8
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Patient-FijiPatientExample1.json",
+    "size" : 856,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Patient-FijiPatientExample2.json",
+    "size" : 874,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Patient-FijiPatientFijiIndo.json",
+    "size" : 1009,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Practitioner-FijiPractitionerExample.json",
+    "size" : 1529,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 214
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 8
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Practitioner-FijiRadiologistExample.json",
+    "size" : 1128,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 36,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/PractitionerRole-FijiPractitionerRoleExample.json",
+    "size" : 627,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 36,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 7
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Procedure-AppendectomyProcedureExample.json",
+    "size" : 1053,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 36,
+      "length" : 175
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 10
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/RelatedPerson-FijiRelatedPersonExample.json",
+    "size" : 279,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 36,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ServiceRequest-sr-ct-head-001.json",
+    "size" : 952,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 36,
+      "length" : 70
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 12
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Specimen-ExampleLipidSpecimen.json",
+    "size" : 631,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 36,
+      "length" : 135
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 9
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Specimen-FijiSpecimenExample.json",
+    "size" : 415,
+    "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 9
+    },
+    {
+      "activity" : "validate",
+      "start" : 36,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-birthdate-verified-indicator.json",
+    "size" : 1551,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 8
+    },
+    {
+      "activity" : "loadDepInfo",
+      "start" : 20,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 20,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 591
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 117
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 10
+    },
+    {
+      "activity" : "generate2",
+      "start" : 47,
+      "length" : 490
+    },
+    {
+      "activity" : "generate2",
+      "start" : 65,
+      "length" : 1994
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-address.json",
+    "size" : 5063,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 10
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 13
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 35
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 18
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 220
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 112
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 2
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 104,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-administrative-zone.json",
+    "size" : 6087,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 14
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 20,
+      "length" : 6
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 18
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 58
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 21
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 265
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 88
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-allergy-intolerance.json",
+    "size" : 8533,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 22
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 20,
+      "length" : 9
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 17
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 55
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 34
+    },
+    {
+      "activity" : "generate2",
+      "start" : 48,
+      "length" : 355
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 88
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-condition.json",
+    "size" : 5707,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 20
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 20,
+      "length" : 7
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 17
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 49
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 33
+    },
+    {
+      "activity" : "generate2",
+      "start" : 49,
+      "length" : 1007
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 71
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-device.json",
+    "size" : 878,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 24
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 12
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 52
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 50
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 271
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 75
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 4
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 104,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-diagnostic-observation.json",
+    "size" : 10216,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 26
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 20,
+      "length" : 10
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 17
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 61
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 41
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 626
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 58
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-encounter.json",
+    "size" : 9922,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 27
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 20,
+      "length" : 13
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 28
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 84
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 43
+    },
+    {
+      "activity" : "generate2",
+      "start" : 51,
+      "length" : 448
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 62
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 6
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 104,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 104,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-facility.json",
+    "size" : 8767,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 15
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 19
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 35
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 26
+    },
+    {
+      "activity" : "generate2",
+      "start" : 51,
+      "length" : 222
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 32
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-humanname.json",
+    "size" : 3774,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 6
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 7
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 30
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 11
+    },
+    {
+      "activity" : "generate2",
+      "start" : 51,
+      "length" : 119
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 17
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-iTaukei-affiliation.json",
+    "size" : 6196,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 14
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 20
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 51
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 25
+    },
+    {
+      "activity" : "generate2",
+      "start" : 51,
+      "length" : 199
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 28
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-imaging-diagnostic-report.json",
+    "size" : 12096,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 25
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 20,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 25
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 73
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 47
+    },
+    {
+      "activity" : "generate2",
+      "start" : 52,
+      "length" : 464
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 60
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 8
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 104,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-immunization.json",
+    "size" : 7659,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 83
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 20,
+      "length" : 6
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 16
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 59
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 32
+    },
+    {
+      "activity" : "generate2",
+      "start" : 52,
+      "length" : 388
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 83
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-laboratory-diagnostic-report.json",
+    "size" : 10154,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 14
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 20,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 14
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 39
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 23
+    },
+    {
+      "activity" : "generate2",
+      "start" : 52,
+      "length" : 344
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 39
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 4
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 104,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-location.json",
+    "size" : 1305,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 11
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 8
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 29
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 19
+    },
+    {
+      "activity" : "generate2",
+      "start" : 53,
+      "length" : 179
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 23
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-medication-dispense.json",
+    "size" : 18983,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 22
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 20,
+      "length" : 3
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 20,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 24
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 91
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 38
+    },
+    {
+      "activity" : "generate2",
+      "start" : 53,
+      "length" : 485
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 69
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 6
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 104,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-medication-request.json",
+    "size" : 15174,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 25
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 20,
+      "length" : 42
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 21
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 96
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 38,
+      "length" : 38
+    },
+    {
+      "activity" : "generate2",
+      "start" : 53,
+      "length" : 460
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 64
+    },
+    {
+      "activity" : "makeDependencies",
+      "start" : 69,
+      "length" : 1
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-medication.json",
+    "size" : 1147,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 8
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 6
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 19
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 13
+    },
+    {
+      "activity" : "generate2",
+      "start" : 54,
+      "length" : 155
+    },
+    {
+      "activity" : "generate2",
+      "start" : 68,
+      "length" : 27
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-pathology-observation.json",
+    "size" : 12900,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 18
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 20,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 16
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 37
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 29
+    },
+    {
+      "activity" : "generate2",
+      "start" : 54,
+      "length" : 1406
+    },
+    {
+      "activity" : "generate2",
+      "start" : 68,
+      "length" : 36
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 5
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 104,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 104,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-patient-ethnicity.json",
+    "size" : 2050,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 11
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 55,
+      "length" : 106
+    },
+    {
+      "activity" : "generate2",
+      "start" : 68,
+      "length" : 11
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-patient-occupation.json",
+    "size" : 2101,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 5
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 11
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 8
+    },
+    {
+      "activity" : "generate2",
+      "start" : 56,
+      "length" : 97
+    },
+    {
+      "activity" : "generate2",
+      "start" : 68,
+      "length" : 8
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-patient.json",
+    "size" : 23565,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 28
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 20,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 38
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 64
+    },
+    {
+      "activity" : "validate",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 41
+    },
+    {
+      "activity" : "generate2",
+      "start" : 56,
+      "length" : 443
+    },
+    {
+      "activity" : "generate2",
+      "start" : 68,
+      "length" : 61
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 9
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 104,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-practitioner-role.json",
+    "size" : 3099,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 11
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 6
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 22
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 17
+    },
+    {
+      "activity" : "generate2",
+      "start" : 56,
+      "length" : 168
+    },
+    {
+      "activity" : "generate2",
+      "start" : 68,
+      "length" : 26
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-practitioner.json",
+    "size" : 9612,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 16
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 11
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 38
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 48
+    },
+    {
+      "activity" : "generate2",
+      "start" : 56,
+      "length" : 321
+    },
+    {
+      "activity" : "generate2",
+      "start" : 68,
+      "length" : 30
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-procedure.json",
+    "size" : 11226,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 14
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 20,
+      "length" : 10
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 95
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 46
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 23
+    },
+    {
+      "activity" : "generate2",
+      "start" : 57,
+      "length" : 337
+    },
+    {
+      "activity" : "generate2",
+      "start" : 68,
+      "length" : 29
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 6
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 104,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-related-person.json",
+    "size" : 697,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 7
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 6
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 24
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 11
+    },
+    {
+      "activity" : "generate2",
+      "start" : 57,
+      "length" : 112
+    },
+    {
+      "activity" : "generate2",
+      "start" : 68,
+      "length" : 16
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-service-request.json",
+    "size" : 2481,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 10
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 8
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 44
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 20
+    },
+    {
+      "activity" : "generate2",
+      "start" : 57,
+      "length" : 189
+    },
+    {
+      "activity" : "generate2",
+      "start" : 68,
+      "length" : 32
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-specimen.json",
+    "size" : 1110,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 11
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 6
+    },
+    {
+      "activity" : "validate",
+      "start" : 28,
+      "length" : 45
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 18
+    },
+    {
+      "activity" : "generate2",
+      "start" : 57,
+      "length" : 186
+    },
+    {
+      "activity" : "generate2",
+      "start" : 68,
+      "length" : 30
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 3
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 104,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-vital-blood-pressure.json",
+    "size" : 5654,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 8
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 30
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 21
+    },
+    {
+      "activity" : "validate",
+      "start" : 29,
+      "length" : 359
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 56
+    },
+    {
+      "activity" : "generate2",
+      "start" : 57,
+      "length" : 655
+    },
+    {
+      "activity" : "generate2",
+      "start" : 68,
+      "length" : 79
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 11
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 104,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-vital-bmi.json",
+    "size" : 3105,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 19
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 20,
+      "length" : 1
+    },
+    {
+      "activity" : "scan",
+      "start" : 20,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 10
+    },
+    {
+      "activity" : "validate",
+      "start" : 29,
+      "length" : 151
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 15
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 38
+    },
+    {
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 286
+    },
+    {
+      "activity" : "generate2",
+      "start" : 68,
+      "length" : 59
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 7
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 104,
+      "length" : 2
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 104,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-vital-body-temperature.json",
+    "size" : 3947,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 18
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 12
+    },
+    {
+      "activity" : "validate",
+      "start" : 29,
+      "length" : 84
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 37
+    },
+    {
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 272
+    },
+    {
+      "activity" : "generate2",
+      "start" : 68,
+      "length" : 57
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 8
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-vital-head-circumference.json",
+    "size" : 3230,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 19
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 20,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 11
+    },
+    {
+      "activity" : "validate",
+      "start" : 29,
+      "length" : 132
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 33
+    },
+    {
+      "activity" : "generate2",
+      "start" : 59,
+      "length" : 317
+    },
+    {
+      "activity" : "generate2",
+      "start" : 68,
+      "length" : 46
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 7
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 104,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-vital-heart-rate.json",
+    "size" : 4879,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 20
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 17
+    },
+    {
+      "activity" : "validate",
+      "start" : 29,
+      "length" : 150
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 36
+    },
+    {
+      "activity" : "generate2",
+      "start" : 59,
+      "length" : 341
+    },
+    {
+      "activity" : "generate2",
+      "start" : 68,
+      "length" : 51
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 7
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 104,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-vital-height.json",
+    "size" : 4647,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 20
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 17
+    },
+    {
+      "activity" : "validate",
+      "start" : 29,
+      "length" : 122
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 37
+    },
+    {
+      "activity" : "generate2",
+      "start" : 59,
+      "length" : 284
+    },
+    {
+      "activity" : "generate2",
+      "start" : 68,
+      "length" : 39
+    },
+    {
+      "activity" : "makeDependencies",
+      "start" : 69,
+      "length" : 1
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 6
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 104,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-vital-oxygen-saturation.json",
+    "size" : 4553,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 19
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 13
+    },
+    {
+      "activity" : "validate",
+      "start" : 29,
+      "length" : 141
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 35
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 286
+    },
+    {
+      "activity" : "generate2",
+      "start" : 68,
+      "length" : 37
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 5
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 104,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-vital-respiratory-rate.json",
+    "size" : 4593,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 18,
+      "length" : 18
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 12
+    },
+    {
+      "activity" : "validate",
+      "start" : 30,
+      "length" : 102
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 35
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 282
+    },
+    {
+      "activity" : "generate2",
+      "start" : 68,
+      "length" : 42
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-fiji-vital-weight.json",
+    "size" : 3544,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 19,
+      "length" : 22
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 13
+    },
+    {
+      "activity" : "validate",
+      "start" : 30,
+      "length" : 107
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 33
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 266
+    },
+    {
+      "activity" : "generate2",
+      "start" : 68,
+      "length" : 37
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 5
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 104,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-admin-zones.json",
+    "size" : 494,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 26
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 43
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 46
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-allergy-agent-vs.json",
+    "size" : 1517,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 177
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 311
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-body-position-vs.json",
+    "size" : 658,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 35
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 61,
+      "length" : 79
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-body-site-vs.json",
+    "size" : 684,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 36
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 61,
+      "length" : 284
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-condition-code-vs.json",
+    "size" : 980,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 69
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 42
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 61,
+      "length" : 265
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-dcm-modality-vs.json",
+    "size" : 481,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 20,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 61,
+      "length" : 205
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 7
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-encounter-reason-vs.json",
+    "size" : 910,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 35
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 62,
+      "length" : 335
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-ethnicity.json",
+    "size" : 472,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 62,
+      "length" : 29
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-evidence-vs.json",
+    "size" : 1267,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 103
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 109
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 62,
+      "length" : 280
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-imaging-report-vs.json",
+    "size" : 870,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 69
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 62,
+      "length" : 62
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-korodina.json",
+    "size" : 493,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 62,
+      "length" : 133
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-mataqali.json",
+    "size" : 481,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 20,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 62,
+      "length" : 97
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-med-vs.json",
+    "size" : 855,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 39
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 63,
+      "length" : 412
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-medication-request-reason-vs.json",
+    "size" : 3114,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 23,
+      "length" : 407
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 63,
+      "length" : 74
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-medication-route-vs.json",
+    "size" : 741,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 24,
+      "length" : 35
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 63,
+      "length" : 76
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-obs-interpretation-vs.json",
+    "size" : 832,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 5
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 24,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 63,
+      "length" : 50
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-occupation.json",
+    "size" : 477,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 63,
+      "length" : 24
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-organization-role-vs.json",
+    "size" : 780,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 24,
+      "length" : 35
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 63,
+      "length" : 110
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-radiology-findings-vs.json",
+    "size" : 917,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 20,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 24,
+      "length" : 69
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 63,
+      "length" : 181
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-religious-affiliation.json",
+    "size" : 715,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 63,
+      "length" : 41
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-service-type-vs.json",
+    "size" : 647,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 24,
+      "length" : 34
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 63,
+      "length" : 110
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-tikina.json",
+    "size" : 481,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "scan",
+      "start" : 20,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 24,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 64,
+      "length" : 41
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-tokatoka.json",
+    "size" : 481,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 24,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 64,
+      "length" : 209
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-vital-body-weight-vs.json",
+    "size" : 848,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 24,
+      "length" : 38
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 72
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 64,
+      "length" : 62
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-vital-method-vs.json",
+    "size" : 3087,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 24,
+      "length" : 37
+    },
+    {
+      "activity" : "validate",
+      "start" : 26,
+      "length" : 108
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 64,
+      "length" : 70
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-yasana.json",
+    "size" : 481,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 24,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 64,
+      "length" : 31
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-fiji-yavusa.json",
+    "size" : 481,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 24,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 64,
+      "length" : 83
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-heart-rate-loinc.json",
+    "size" : 634,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 24,
+      "length" : 35
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 68
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 64,
+      "length" : 57
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-imm-vs.json",
+    "size" : 440,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 24,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 39
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 64,
+      "length" : 84
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-immunization-status-reason.json",
+    "size" : 2184,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 17,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 18,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 24,
+      "length" : 50
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 410
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 64,
+      "length" : 74
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-obs-vs.json",
+    "size" : 451,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 18,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 20,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 64,
+      "length" : 228
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 85,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 9052
+  },
+  {
+    "name" : "/fsh-generated/includes/menu.xml",
+    "size" : 1351,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 30,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 65,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/ig-metadata.md",
+    "size" : 318,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 65,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/datatypes.md",
+    "size" : 2648
+  },
+  {
+    "name" : "/input/pagecontent/extensions.md",
+    "size" : 962,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 65,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/resources.md",
+    "size" : 3135
+  },
+  {
+    "name" : "/input/pagecontent/terminology.md",
+    "size" : 17377,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 65,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 3755,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 65,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/gettingstarted.md",
+    "size" : 4253,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 65,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/template/config",
+    "size" : 0
+  },
+  {
+    "name" : "/template/config/_config.yml",
+    "size" : 140
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 216
+  },
+  {
+    "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
+    "size" : 4240
+  }]
+}

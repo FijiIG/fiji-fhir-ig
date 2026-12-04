@@ -1,0 +1,179 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "fiji-religious-affiliation",
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem fiji-religious-affiliation</b></p><a name=\"fiji-religious-affiliation\"> </a><a name=\"hcfiji-religious-affiliation\"> </a><p>This case-sensitive code system <code>https://core.fhir.health.gov.fj/CodeSystem/fiji-religious-affiliation</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">140000002<a name=\"fiji-religious-affiliation-140000002\"> </a></td><td>All Nation</td></tr><tr><td style=\"white-space:nowrap\">9<a name=\"fiji-religious-affiliation-9\"> </a></td><td>Anglican</td></tr><tr><td style=\"white-space:nowrap\">130000508<a name=\"fiji-religious-affiliation-130000508\"> </a></td><td>Apostle</td></tr><tr><td style=\"white-space:nowrap\">8<a name=\"fiji-religious-affiliation-8\"> </a></td><td>Assembly of God</td></tr><tr><td style=\"white-space:nowrap\">14<a name=\"fiji-religious-affiliation-14\"> </a></td><td>Bahai</td></tr><tr><td style=\"white-space:nowrap\">11<a name=\"fiji-religious-affiliation-11\"> </a></td><td>Baptist</td></tr><tr><td style=\"white-space:nowrap\">16<a name=\"fiji-religious-affiliation-16\"> </a></td><td>Buddist</td></tr><tr><td style=\"white-space:nowrap\">320001619<a name=\"fiji-religious-affiliation-320001619\"> </a></td><td>Christian Greek Orthodox</td></tr><tr><td style=\"white-space:nowrap\">140000030<a name=\"fiji-religious-affiliation-140000030\"> </a></td><td>Christian Mission Fellowship</td></tr><tr><td style=\"white-space:nowrap\">150001002<a name=\"fiji-religious-affiliation-150001002\"> </a></td><td>Christian Outreach Centre</td></tr><tr><td style=\"white-space:nowrap\">990000105<a name=\"fiji-religious-affiliation-990000105\"> </a></td><td>Christian Revival Crusade</td></tr><tr><td style=\"white-space:nowrap\">130000509<a name=\"fiji-religious-affiliation-130000509\"> </a></td><td>Church of Christ</td></tr><tr><td style=\"white-space:nowrap\">6<a name=\"fiji-religious-affiliation-6\"> </a></td><td>Church of Nazarene</td></tr><tr><td style=\"white-space:nowrap\">320000333<a name=\"fiji-religious-affiliation-320000333\"> </a></td><td>Church of the Poor</td></tr><tr><td style=\"white-space:nowrap\">2<a name=\"fiji-religious-affiliation-2\"> </a></td><td>Congregational Christian Church</td></tr><tr><td style=\"white-space:nowrap\">990000106<a name=\"fiji-religious-affiliation-990000106\"> </a></td><td>Faith Ministry</td></tr><tr><td style=\"white-space:nowrap\">150001003<a name=\"fiji-religious-affiliation-150001003\"> </a></td><td>Gospel</td></tr><tr><td style=\"white-space:nowrap\">15<a name=\"fiji-religious-affiliation-15\"> </a></td><td>Hindu</td></tr><tr><td style=\"white-space:nowrap\">12<a name=\"fiji-religious-affiliation-12\"> </a></td><td>Jehovah's Witness</td></tr><tr><td style=\"white-space:nowrap\">4<a name=\"fiji-religious-affiliation-4\"> </a></td><td>Latter Day Saints</td></tr><tr><td style=\"white-space:nowrap\">1<a name=\"fiji-religious-affiliation-1\"> </a></td><td>Methodist</td></tr><tr><td style=\"white-space:nowrap\">17<a name=\"fiji-religious-affiliation-17\"> </a></td><td>Muslim</td></tr><tr><td style=\"white-space:nowrap\">120001106<a name=\"fiji-religious-affiliation-120001106\"> </a></td><td>New Life</td></tr><tr><td style=\"white-space:nowrap\">120001105<a name=\"fiji-religious-affiliation-120001105\"> </a></td><td>New Methodist</td></tr><tr><td style=\"white-space:nowrap\">13<a name=\"fiji-religious-affiliation-13\"> </a></td><td>Other</td></tr><tr><td style=\"white-space:nowrap\">990000107<a name=\"fiji-religious-affiliation-990000107\"> </a></td><td>Outreach</td></tr><tr><td style=\"white-space:nowrap\">140000427<a name=\"fiji-religious-affiliation-140000427\"> </a></td><td>Penticost</td></tr><tr><td style=\"white-space:nowrap\">10<a name=\"fiji-religious-affiliation-10\"> </a></td><td>Protestant</td></tr><tr><td style=\"white-space:nowrap\">3<a name=\"fiji-religious-affiliation-3\"> </a></td><td>Roman Catholic</td></tr><tr><td style=\"white-space:nowrap\">320000332<a name=\"fiji-religious-affiliation-320000332\"> </a></td><td>Salvation Army</td></tr><tr><td style=\"white-space:nowrap\">5<a name=\"fiji-religious-affiliation-5\"> </a></td><td>Seventh Day Adventist</td></tr><tr><td style=\"white-space:nowrap\">320000331<a name=\"fiji-religious-affiliation-320000331\"> </a></td><td>Sikh</td></tr><tr><td style=\"white-space:nowrap\">7<a name=\"fiji-religious-affiliation-7\"> </a></td><td>Unknown</td></tr></table></div>"
+  },
+  "url" : "https://core.fhir.health.gov.fj/CodeSystem/fiji-religious-affiliation",
+  "identifier" : [{
+    "system" : "urn:ietf:rfc:3986",
+    "value" : "urn:oid:2.16.840.1.113883.4.642.40.1005.16.17"
+  }],
+  "version" : "0.9.4",
+  "name" : "FijiReligiousAffiliationCS",
+  "title" : "Religious Affiliation",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-04T03:43:58+00:00",
+  "publisher" : "MHMS Fiji",
+  "contact" : [{
+    "name" : "MHMS Fiji",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://fhir.health.gov.fj"
+    }]
+  },
+  {
+    "name" : "Support",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.fhir.health.gov.fj"
+    }]
+  }],
+  "description" : "A code system representing Religious Affiliation used in legacy data in MHMS.\n\nCodes and display names below are derived from authoritative Fiji administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs).",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "FJ",
+      "display" : "Fiji"
+    }]
+  }],
+  "copyright" : "Distributed under the Creative Commons CC0-1.0 License (https://creativecommons.org/publicdomain/zero/1.0/)",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 33,
+  "concept" : [{
+    "code" : "140000002",
+    "display" : "All Nation"
+  },
+  {
+    "code" : "9",
+    "display" : "Anglican"
+  },
+  {
+    "code" : "130000508",
+    "display" : "Apostle"
+  },
+  {
+    "code" : "8",
+    "display" : "Assembly of God"
+  },
+  {
+    "code" : "14",
+    "display" : "Bahai"
+  },
+  {
+    "code" : "11",
+    "display" : "Baptist"
+  },
+  {
+    "code" : "16",
+    "display" : "Buddist"
+  },
+  {
+    "code" : "320001619",
+    "display" : "Christian Greek Orthodox"
+  },
+  {
+    "code" : "140000030",
+    "display" : "Christian Mission Fellowship"
+  },
+  {
+    "code" : "150001002",
+    "display" : "Christian Outreach Centre"
+  },
+  {
+    "code" : "990000105",
+    "display" : "Christian Revival Crusade"
+  },
+  {
+    "code" : "130000509",
+    "display" : "Church of Christ"
+  },
+  {
+    "code" : "6",
+    "display" : "Church of Nazarene"
+  },
+  {
+    "code" : "320000333",
+    "display" : "Church of the Poor"
+  },
+  {
+    "code" : "2",
+    "display" : "Congregational Christian Church"
+  },
+  {
+    "code" : "990000106",
+    "display" : "Faith Ministry"
+  },
+  {
+    "code" : "150001003",
+    "display" : "Gospel"
+  },
+  {
+    "code" : "15",
+    "display" : "Hindu"
+  },
+  {
+    "code" : "12",
+    "display" : "Jehovah's Witness"
+  },
+  {
+    "code" : "4",
+    "display" : "Latter Day Saints"
+  },
+  {
+    "code" : "1",
+    "display" : "Methodist"
+  },
+  {
+    "code" : "17",
+    "display" : "Muslim"
+  },
+  {
+    "code" : "120001106",
+    "display" : "New Life"
+  },
+  {
+    "code" : "120001105",
+    "display" : "New Methodist"
+  },
+  {
+    "code" : "13",
+    "display" : "Other"
+  },
+  {
+    "code" : "990000107",
+    "display" : "Outreach"
+  },
+  {
+    "code" : "140000427",
+    "display" : "Penticost"
+  },
+  {
+    "code" : "10",
+    "display" : "Protestant"
+  },
+  {
+    "code" : "3",
+    "display" : "Roman Catholic"
+  },
+  {
+    "code" : "320000332",
+    "display" : "Salvation Army"
+  },
+  {
+    "code" : "5",
+    "display" : "Seventh Day Adventist"
+  },
+  {
+    "code" : "320000331",
+    "display" : "Sikh"
+  },
+  {
+    "code" : "7",
+    "display" : "Unknown"
+  }]
+}

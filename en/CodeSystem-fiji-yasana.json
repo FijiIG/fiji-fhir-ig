@@ -1,0 +1,107 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "fiji-yasana",
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem fiji-yasana</b></p><a name=\"fiji-yasana\"> </a><a name=\"hcfiji-yasana\"> </a><p>This case-sensitive code system <code>https://core.fhir.health.gov.fj/CodeSystem/fiji-yasana</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">13<a name=\"fiji-yasana-13\"> </a></td><td>Ba</td></tr><tr><td style=\"white-space:nowrap\">10<a name=\"fiji-yasana-10\"> </a></td><td>Bua</td></tr><tr><td style=\"white-space:nowrap\">11<a name=\"fiji-yasana-11\"> </a></td><td>Cakaudrove</td></tr><tr><td style=\"white-space:nowrap\">6<a name=\"fiji-yasana-6\"> </a></td><td>Kadavu</td></tr><tr><td style=\"white-space:nowrap\">7<a name=\"fiji-yasana-7\"> </a></td><td>Lau</td></tr><tr><td style=\"white-space:nowrap\">8<a name=\"fiji-yasana-8\"> </a></td><td>Lomaiviti</td></tr><tr><td style=\"white-space:nowrap\">12<a name=\"fiji-yasana-12\"> </a></td><td>Macuata</td></tr><tr><td style=\"white-space:nowrap\">14<a name=\"fiji-yasana-14\"> </a></td><td>Nadroga/Navosa</td></tr><tr><td style=\"white-space:nowrap\">1<a name=\"fiji-yasana-1\"> </a></td><td>Naitasiri</td></tr><tr><td style=\"white-space:nowrap\">2<a name=\"fiji-yasana-2\"> </a></td><td>Namosi</td></tr><tr><td style=\"white-space:nowrap\">15<a name=\"fiji-yasana-15\"> </a></td><td>Ra</td></tr><tr><td style=\"white-space:nowrap\">3<a name=\"fiji-yasana-3\"> </a></td><td>Rewa</td></tr><tr><td style=\"white-space:nowrap\">9<a name=\"fiji-yasana-9\"> </a></td><td>Rotuma</td></tr><tr><td style=\"white-space:nowrap\">4<a name=\"fiji-yasana-4\"> </a></td><td>Serua</td></tr><tr><td style=\"white-space:nowrap\">5<a name=\"fiji-yasana-5\"> </a></td><td>Tailevu</td></tr></table></div>"
+  },
+  "url" : "https://core.fhir.health.gov.fj/CodeSystem/fiji-yasana",
+  "identifier" : [{
+    "system" : "urn:ietf:rfc:3986",
+    "value" : "urn:oid:2.16.840.1.113883.4.642.40.1005.16.10"
+  }],
+  "version" : "0.9.4",
+  "name" : "FijiYasanaCS",
+  "title" : "Fiji Yasana CodeSystem",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-04T03:43:58+00:00",
+  "publisher" : "MHMS Fiji",
+  "contact" : [{
+    "name" : "MHMS Fiji",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://fhir.health.gov.fj"
+    }]
+  },
+  {
+    "name" : "Support",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.fhir.health.gov.fj"
+    }]
+  }],
+  "description" : "A code system representing Yasana largest administrative division codes in Fiji iTaukei society as recognised in Fiji,\n\nCodes and display names below are derived from authoritative Fiji administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs).",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "FJ",
+      "display" : "Fiji"
+    }]
+  }],
+  "copyright" : "Distributed under the Creative Commons CC0-1.0 License (https://creativecommons.org/publicdomain/zero/1.0/)",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 15,
+  "concept" : [{
+    "code" : "13",
+    "display" : "Ba"
+  },
+  {
+    "code" : "10",
+    "display" : "Bua"
+  },
+  {
+    "code" : "11",
+    "display" : "Cakaudrove"
+  },
+  {
+    "code" : "6",
+    "display" : "Kadavu"
+  },
+  {
+    "code" : "7",
+    "display" : "Lau"
+  },
+  {
+    "code" : "8",
+    "display" : "Lomaiviti"
+  },
+  {
+    "code" : "12",
+    "display" : "Macuata"
+  },
+  {
+    "code" : "14",
+    "display" : "Nadroga/Navosa"
+  },
+  {
+    "code" : "1",
+    "display" : "Naitasiri"
+  },
+  {
+    "code" : "2",
+    "display" : "Namosi"
+  },
+  {
+    "code" : "15",
+    "display" : "Ra"
+  },
+  {
+    "code" : "3",
+    "display" : "Rewa"
+  },
+  {
+    "code" : "9",
+    "display" : "Rotuma"
+  },
+  {
+    "code" : "4",
+    "display" : "Serua"
+  },
+  {
+    "code" : "5",
+    "display" : "Tailevu"
+  }]
+}
