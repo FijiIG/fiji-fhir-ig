@@ -17,7 +17,6 @@ This version of the Fiji Core IG defines [24 profiles](resources.html) with data
 
 Future versions of this IG will progressively strengthen the data standard requirements and extend the scope of resource profiles according to defined priorities for Fiji healthcare interoperability.
 
-This initial version
 
 ### Audience
 
