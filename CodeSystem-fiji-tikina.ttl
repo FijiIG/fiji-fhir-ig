@@ -1,0 +1,847 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://core.fhir.health.gov.fj/CodeSystem/fiji-tikina> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "fiji-tikina"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem fiji-tikina</b></p><a name=\"fiji-tikina\"> </a><a name=\"hcfiji-tikina\"> </a><p>This case-sensitive code system <code>https://core.fhir.health.gov.fj/CodeSystem/fiji-tikina</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">80<a name=\"fiji-tikina-80\"> </a></td><td>Batiki</td></tr><tr><td style=\"white-space:nowrap\">29<a name=\"fiji-tikina-29\"> </a></td><td>Batiwai</td></tr><tr><td style=\"white-space:nowrap\">35<a name=\"fiji-tikina-35\"> </a></td><td>Bau</td></tr><tr><td style=\"white-space:nowrap\">155<a name=\"fiji-tikina-155\"> </a></td><td>Bemana</td></tr><tr><td style=\"white-space:nowrap\">99<a name=\"fiji-tikina-99\"> </a></td><td>Bua</td></tr><tr><td style=\"white-space:nowrap\">135<a name=\"fiji-tikina-135\"> </a></td><td>Bulu</td></tr><tr><td style=\"white-space:nowrap\">22<a name=\"fiji-tikina-22\"> </a></td><td>Burebasaga</td></tr><tr><td style=\"white-space:nowrap\">36<a name=\"fiji-tikina-36\"> </a></td><td>Bureitu</td></tr><tr><td style=\"white-space:nowrap\">176<a name=\"fiji-tikina-176\"> </a></td><td>Bureivanua</td></tr><tr><td style=\"white-space:nowrap\">177<a name=\"fiji-tikina-177\"> </a></td><td>Bureiwai</td></tr><tr><td style=\"white-space:nowrap\">81<a name=\"fiji-tikina-81\"> </a></td><td>Bureta</td></tr><tr><td style=\"white-space:nowrap\">108<a name=\"fiji-tikina-108\"> </a></td><td>Cakaudrove</td></tr><tr><td style=\"white-space:nowrap\">82<a name=\"fiji-tikina-82\"> </a></td><td>Cawa</td></tr><tr><td style=\"white-space:nowrap\">66<a name=\"fiji-tikina-66\"> </a></td><td>Cicia</td></tr><tr><td style=\"white-space:nowrap\">123<a name=\"fiji-tikina-123\"> </a></td><td>Cikobia</td></tr><tr><td style=\"white-space:nowrap\">156<a name=\"fiji-tikina-156\"> </a></td><td>Conua</td></tr><tr><td style=\"white-space:nowrap\">157<a name=\"fiji-tikina-157\"> </a></td><td>Cuvu</td></tr><tr><td style=\"white-space:nowrap\">100<a name=\"fiji-tikina-100\"> </a></td><td>Dama</td></tr><tr><td style=\"white-space:nowrap\">37<a name=\"fiji-tikina-37\"> </a></td><td>Dawasamu</td></tr><tr><td style=\"white-space:nowrap\">30<a name=\"fiji-tikina-30\"> </a></td><td>Deuba</td></tr><tr><td style=\"white-space:nowrap\">124<a name=\"fiji-tikina-124\"> </a></td><td>Dogotuki</td></tr><tr><td style=\"white-space:nowrap\">38<a name=\"fiji-tikina-38\"> </a></td><td>Dravo</td></tr><tr><td style=\"white-space:nowrap\">125<a name=\"fiji-tikina-125\"> </a></td><td>Dreketi(Macuata)</td></tr><tr><td style=\"white-space:nowrap\">23<a name=\"fiji-tikina-23\"> </a></td><td>Dreketi(Rewa)</td></tr><tr><td style=\"white-space:nowrap\">92<a name=\"fiji-tikina-92\"> </a></td><td>Itumuta</td></tr><tr><td style=\"white-space:nowrap\">93<a name=\"fiji-tikina-93\"> </a></td><td>Juju</td></tr><tr><td style=\"white-space:nowrap\">67<a name=\"fiji-tikina-67\"> </a></td><td>Kabara</td></tr><tr><td style=\"white-space:nowrap\">178<a name=\"fiji-tikina-178\"> </a></td><td>Kavula</td></tr><tr><td style=\"white-space:nowrap\">31<a name=\"fiji-tikina-31\"> </a></td><td>Komave(Nadroga)</td></tr><tr><td style=\"white-space:nowrap\">158<a name=\"fiji-tikina-158\"> </a></td><td>Komave(Nadroga/Navosa)</td></tr><tr><td style=\"white-space:nowrap\">32<a name=\"fiji-tikina-32\"> </a></td><td>Komave(Serua)</td></tr><tr><td style=\"white-space:nowrap\">159<a name=\"fiji-tikina-159\"> </a></td><td>Koroinasau</td></tr><tr><td style=\"white-space:nowrap\">109<a name=\"fiji-tikina-109\"> </a></td><td>Korolau</td></tr><tr><td style=\"white-space:nowrap\">160<a name=\"fiji-tikina-160\"> </a></td><td>Korolevuiwai</td></tr><tr><td style=\"white-space:nowrap\">101<a name=\"fiji-tikina-101\"> </a></td><td>Kubulau</td></tr><tr><td style=\"white-space:nowrap\">126<a name=\"fiji-tikina-126\"> </a></td><td>Labasa</td></tr><tr><td style=\"white-space:nowrap\">68<a name=\"fiji-tikina-68\"> </a></td><td>Lakeba</td></tr><tr><td style=\"white-space:nowrap\">110<a name=\"fiji-tikina-110\"> </a></td><td>Laucala</td></tr><tr><td style=\"white-space:nowrap\">179<a name=\"fiji-tikina-179\"> </a></td><td>Lawaki</td></tr><tr><td style=\"white-space:nowrap\">102<a name=\"fiji-tikina-102\"> </a></td><td>Lekutu</td></tr><tr><td style=\"white-space:nowrap\">83<a name=\"fiji-tikina-83\"> </a></td><td>Levuka</td></tr><tr><td style=\"white-space:nowrap\">69<a name=\"fiji-tikina-69\"> </a></td><td>Lomaloma</td></tr><tr><td style=\"white-space:nowrap\">24<a name=\"fiji-tikina-24\"> </a></td><td>Lomanikoro</td></tr><tr><td style=\"white-space:nowrap\">84<a name=\"fiji-tikina-84\"> </a></td><td>Lovoni</td></tr><tr><td style=\"white-space:nowrap\">1<a name=\"fiji-tikina-1\"> </a></td><td>Lutu</td></tr><tr><td style=\"white-space:nowrap\">127<a name=\"fiji-tikina-127\"> </a></td><td>Macuata</td></tr><tr><td style=\"white-space:nowrap\">136<a name=\"fiji-tikina-136\"> </a></td><td>Magodro</td></tr><tr><td style=\"white-space:nowrap\">94<a name=\"fiji-tikina-94\"> </a></td><td>Malahaha</td></tr><tr><td style=\"white-space:nowrap\">128<a name=\"fiji-tikina-128\"> </a></td><td>Mali</td></tr><tr><td style=\"white-space:nowrap\">161<a name=\"fiji-tikina-161\"> </a></td><td>Malomalo</td></tr><tr><td style=\"white-space:nowrap\">2<a name=\"fiji-tikina-2\"> </a></td><td>Matailobau</td></tr><tr><td style=\"white-space:nowrap\">180<a name=\"fiji-tikina-180\"> </a></td><td>Mataso</td></tr><tr><td style=\"white-space:nowrap\">70<a name=\"fiji-tikina-70\"> </a></td><td>Matuku</td></tr><tr><td style=\"white-space:nowrap\">162<a name=\"fiji-tikina-162\"> </a></td><td>Mavua</td></tr><tr><td style=\"white-space:nowrap\">72<a name=\"fiji-tikina-72\"> </a></td><td>Moala</td></tr><tr><td style=\"white-space:nowrap\">71<a name=\"fiji-tikina-71\"> </a></td><td>Moce</td></tr><tr><td style=\"white-space:nowrap\">163<a name=\"fiji-tikina-163\"> </a></td><td>Momi</td></tr><tr><td style=\"white-space:nowrap\">85<a name=\"fiji-tikina-85\"> </a></td><td>Moturiki</td></tr><tr><td style=\"white-space:nowrap\">95<a name=\"fiji-tikina-95\"> </a></td><td>Motusa</td></tr><tr><td style=\"white-space:nowrap\">3<a name=\"fiji-tikina-3\"> </a></td><td>Muaira</td></tr><tr><td style=\"white-space:nowrap\">73<a name=\"fiji-tikina-73\"> </a></td><td>Mualevu</td></tr><tr><td style=\"white-space:nowrap\">86<a name=\"fiji-tikina-86\"> </a></td><td>Mudu</td></tr><tr><td style=\"white-space:nowrap\">181<a name=\"fiji-tikina-181\"> </a></td><td>Nababa</td></tr><tr><td style=\"white-space:nowrap\">4<a name=\"fiji-tikina-4\"> </a></td><td>Nabaitavo</td></tr><tr><td style=\"white-space:nowrap\">57<a name=\"fiji-tikina-57\"> </a></td><td>Nabukelevu</td></tr><tr><td style=\"white-space:nowrap\">58<a name=\"fiji-tikina-58\"> </a></td><td>Naceva</td></tr><tr><td style=\"white-space:nowrap\">137<a name=\"fiji-tikina-137\"> </a></td><td>Nacula</td></tr><tr><td style=\"white-space:nowrap\">5<a name=\"fiji-tikina-5\"> </a></td><td>Nadaravakawalu</td></tr><tr><td style=\"white-space:nowrap\">138<a name=\"fiji-tikina-138\"> </a></td><td>Nadi(Ba)</td></tr><tr><td style=\"white-space:nowrap\">103<a name=\"fiji-tikina-103\"> </a></td><td>Nadi(Bua)</td></tr><tr><td style=\"white-space:nowrap\">129<a name=\"fiji-tikina-129\"> </a></td><td>Nadogo</td></tr><tr><td style=\"white-space:nowrap\">164<a name=\"fiji-tikina-164\"> </a></td><td>Nadrau</td></tr><tr><td style=\"white-space:nowrap\">6<a name=\"fiji-tikina-6\"> </a></td><td>Nagonenicolo</td></tr><tr><td style=\"white-space:nowrap\">139<a name=\"fiji-tikina-139\"> </a></td><td>Nailaga</td></tr><tr><td style=\"white-space:nowrap\">195<a name=\"fiji-tikina-195\"> </a></td><td>Naileva</td></tr><tr><td style=\"white-space:nowrap\">87<a name=\"fiji-tikina-87\"> </a></td><td>Nairai</td></tr><tr><td style=\"white-space:nowrap\">7<a name=\"fiji-tikina-7\"> </a></td><td>Naitasiri</td></tr><tr><td style=\"white-space:nowrap\">59<a name=\"fiji-tikina-59\"> </a></td><td>Nakasaleka</td></tr><tr><td style=\"white-space:nowrap\">39<a name=\"fiji-tikina-39\"> </a></td><td>Nakelo</td></tr><tr><td style=\"white-space:nowrap\">183<a name=\"fiji-tikina-183\"> </a></td><td>Nakorotubu</td></tr><tr><td style=\"white-space:nowrap\">182<a name=\"fiji-tikina-182\"> </a></td><td>Nakuailava</td></tr><tr><td style=\"white-space:nowrap\">184<a name=\"fiji-tikina-184\"> </a></td><td>Nalaba</td></tr><tr><td style=\"white-space:nowrap\">185<a name=\"fiji-tikina-185\"> </a></td><td>Nalawa</td></tr><tr><td style=\"white-space:nowrap\">140<a name=\"fiji-tikina-140\"> </a></td><td>Nalotawa</td></tr><tr><td style=\"white-space:nowrap\">40<a name=\"fiji-tikina-40\"> </a></td><td>Naloto(Tailevu)</td></tr><tr><td style=\"white-space:nowrap\">41<a name=\"fiji-tikina-41\"> </a></td><td>Namalata</td></tr><tr><td style=\"white-space:nowrap\">43<a name=\"fiji-tikina-43\"> </a></td><td>Namara</td></tr><tr><td style=\"white-space:nowrap\">44<a name=\"fiji-tikina-44\"> </a></td><td>Namata</td></tr><tr><td style=\"white-space:nowrap\">165<a name=\"fiji-tikina-165\"> </a></td><td>Namataku</td></tr><tr><td style=\"white-space:nowrap\">45<a name=\"fiji-tikina-45\"> </a></td><td>Namena</td></tr><tr><td style=\"white-space:nowrap\">17<a name=\"fiji-tikina-17\"> </a></td><td>Namosi</td></tr><tr><td style=\"white-space:nowrap\">130<a name=\"fiji-tikina-130\"> </a></td><td>Namuka</td></tr><tr><td style=\"white-space:nowrap\">166<a name=\"fiji-tikina-166\"> </a></td><td>Naqalimare</td></tr><tr><td style=\"white-space:nowrap\">18<a name=\"fiji-tikina-18\"> </a></td><td>Naqarawai</td></tr><tr><td style=\"white-space:nowrap\">186<a name=\"fiji-tikina-186\"> </a></td><td>Naroko</td></tr><tr><td style=\"white-space:nowrap\">187<a name=\"fiji-tikina-187\"> </a></td><td>Nasau</td></tr><tr><td style=\"white-space:nowrap\">46<a name=\"fiji-tikina-46\"> </a></td><td>Nasautoka</td></tr><tr><td style=\"white-space:nowrap\">167<a name=\"fiji-tikina-167\"> </a></td><td>Nasikawa</td></tr><tr><td style=\"white-space:nowrap\">88<a name=\"fiji-tikina-88\"> </a></td><td>Nasinu</td></tr><tr><td style=\"white-space:nowrap\">111<a name=\"fiji-tikina-111\"> </a></td><td>Natewa</td></tr><tr><td style=\"white-space:nowrap\">42<a name=\"fiji-tikina-42\"> </a></td><td>Nausori</td></tr><tr><td style=\"white-space:nowrap\">104<a name=\"fiji-tikina-104\"> </a></td><td>Navakasiga</td></tr><tr><td style=\"white-space:nowrap\">168<a name=\"fiji-tikina-168\"> </a></td><td>Navatusila</td></tr><tr><td style=\"white-space:nowrap\">141<a name=\"fiji-tikina-141\"> </a></td><td>Naviti</td></tr><tr><td style=\"white-space:nowrap\">188<a name=\"fiji-tikina-188\"> </a></td><td>Navitilevu</td></tr><tr><td style=\"white-space:nowrap\">189<a name=\"fiji-tikina-189\"> </a></td><td>Navolau</td></tr><tr><td style=\"white-space:nowrap\">8<a name=\"fiji-tikina-8\"> </a></td><td>Navuakece</td></tr><tr><td style=\"white-space:nowrap\">89<a name=\"fiji-tikina-89\"> </a></td><td>Navukailagi</td></tr><tr><td style=\"white-space:nowrap\">9<a name=\"fiji-tikina-9\"> </a></td><td>Nawaidina</td></tr><tr><td style=\"white-space:nowrap\">142<a name=\"fiji-tikina-142\"> </a></td><td>Nawaka</td></tr><tr><td style=\"white-space:nowrap\">112<a name=\"fiji-tikina-112\"> </a></td><td>Naweni</td></tr><tr><td style=\"white-space:nowrap\">74<a name=\"fiji-tikina-74\"> </a></td><td>Nayau</td></tr><tr><td style=\"white-space:nowrap\">47<a name=\"fiji-tikina-47\"> </a></td><td>Nayavu</td></tr><tr><td style=\"white-space:nowrap\">96<a name=\"fiji-tikina-96\"> </a></td><td>Noatau</td></tr><tr><td style=\"white-space:nowrap\">25<a name=\"fiji-tikina-25\"> </a></td><td>Noco</td></tr><tr><td style=\"white-space:nowrap\">169<a name=\"fiji-tikina-169\"> </a></td><td>Noikoro</td></tr><tr><td style=\"white-space:nowrap\">10<a name=\"fiji-tikina-10\"> </a></td><td>Noimalu</td></tr><tr><td style=\"white-space:nowrap\">170<a name=\"fiji-tikina-170\"> </a></td><td>Nokonoko</td></tr><tr><td style=\"white-space:nowrap\">33<a name=\"fiji-tikina-33\"> </a></td><td>Nuku(Serua)</td></tr><tr><td style=\"white-space:nowrap\">48<a name=\"fiji-tikina-48\"> </a></td><td>Nuku(Tailevu)</td></tr><tr><td style=\"white-space:nowrap\">97<a name=\"fiji-tikina-97\"> </a></td><td>Oinafa</td></tr><tr><td style=\"white-space:nowrap\">75<a name=\"fiji-tikina-75\"> </a></td><td>Oneata</td></tr><tr><td style=\"white-space:nowrap\">60<a name=\"fiji-tikina-60\"> </a></td><td>Ono(Kadavu)</td></tr><tr><td style=\"white-space:nowrap\">76<a name=\"fiji-tikina-76\"> </a></td><td>Ono(Lau)</td></tr><tr><td style=\"white-space:nowrap\">98<a name=\"fiji-tikina-98\"> </a></td><td>Pepejei</td></tr><tr><td style=\"white-space:nowrap\">143<a name=\"fiji-tikina-143\"> </a></td><td>Qaliyalatina</td></tr><tr><td style=\"white-space:nowrap\">190<a name=\"fiji-tikina-190\"> </a></td><td>Rakiraki</td></tr><tr><td style=\"white-space:nowrap\">11<a name=\"fiji-tikina-11\"> </a></td><td>Rara</td></tr><tr><td style=\"white-space:nowrap\">191<a name=\"fiji-tikina-191\"> </a></td><td>Raviravi</td></tr><tr><td style=\"white-space:nowrap\">61<a name=\"fiji-tikina-61\"> </a></td><td>Ravitaki</td></tr><tr><td style=\"white-space:nowrap\">144<a name=\"fiji-tikina-144\"> </a></td><td>Rukuruku</td></tr><tr><td style=\"white-space:nowrap\">145<a name=\"fiji-tikina-145\"> </a></td><td>Sabeto</td></tr><tr><td style=\"white-space:nowrap\">192<a name=\"fiji-tikina-192\"> </a></td><td>Saivou</td></tr><tr><td style=\"white-space:nowrap\">62<a name=\"fiji-tikina-62\"> </a></td><td>Sanima</td></tr><tr><td style=\"white-space:nowrap\">113<a name=\"fiji-tikina-113\"> </a></td><td>Saqani</td></tr><tr><td style=\"white-space:nowrap\">131<a name=\"fiji-tikina-131\"> </a></td><td>Sasa</td></tr><tr><td style=\"white-space:nowrap\">146<a name=\"fiji-tikina-146\"> </a></td><td>Savatu</td></tr><tr><td style=\"white-space:nowrap\">114<a name=\"fiji-tikina-114\"> </a></td><td>Savusavu</td></tr><tr><td style=\"white-space:nowrap\">90<a name=\"fiji-tikina-90\"> </a></td><td>Sawaieke</td></tr><tr><td style=\"white-space:nowrap\">49<a name=\"fiji-tikina-49\"> </a></td><td>Sawakasa</td></tr><tr><td style=\"white-space:nowrap\">132<a name=\"fiji-tikina-132\"> </a></td><td>Seaqaqa</td></tr><tr><td style=\"white-space:nowrap\">34<a name=\"fiji-tikina-34\"> </a></td><td>Serua</td></tr><tr><td style=\"white-space:nowrap\">171<a name=\"fiji-tikina-171\"> </a></td><td>Sigatoka</td></tr><tr><td style=\"white-space:nowrap\">147<a name=\"fiji-tikina-147\"> </a></td><td>Sikituru</td></tr><tr><td style=\"white-space:nowrap\">105<a name=\"fiji-tikina-105\"> </a></td><td>Solevu</td></tr><tr><td style=\"white-space:nowrap\">12<a name=\"fiji-tikina-12\"> </a></td><td>Soloira</td></tr><tr><td style=\"white-space:nowrap\">26<a name=\"fiji-tikina-26\"> </a></td><td>Suva</td></tr><tr><td style=\"white-space:nowrap\">50<a name=\"fiji-tikina-50\"> </a></td><td>Tai</td></tr><tr><td style=\"white-space:nowrap\">51<a name=\"fiji-tikina-51\"> </a></td><td>Taivugalei</td></tr><tr><td style=\"white-space:nowrap\">148<a name=\"fiji-tikina-148\"> </a></td><td>Tavua(Ba)</td></tr><tr><td style=\"white-space:nowrap\">193<a name=\"fiji-tikina-193\"> </a></td><td>Tavua(Ra)</td></tr><tr><td style=\"white-space:nowrap\">63<a name=\"fiji-tikina-63\"> </a></td><td>Tavuki</td></tr><tr><td style=\"white-space:nowrap\">115<a name=\"fiji-tikina-115\"> </a></td><td>Tawake</td></tr><tr><td style=\"white-space:nowrap\">27<a name=\"fiji-tikina-27\"> </a></td><td>Toga</td></tr><tr><td style=\"white-space:nowrap\">194<a name=\"fiji-tikina-194\"> </a></td><td>Tokaimalo</td></tr><tr><td style=\"white-space:nowrap\">52<a name=\"fiji-tikina-52\"> </a></td><td>Tokatoka</td></tr><tr><td style=\"white-space:nowrap\">77<a name=\"fiji-tikina-77\"> </a></td><td>Totoya</td></tr><tr><td style=\"white-space:nowrap\">78<a name=\"fiji-tikina-78\"> </a></td><td>Totoya(Vanuavatu)</td></tr><tr><td style=\"white-space:nowrap\">116<a name=\"fiji-tikina-116\"> </a></td><td>Tunuloa</td></tr><tr><td style=\"white-space:nowrap\">172<a name=\"fiji-tikina-172\"> </a></td><td>Tuva</td></tr><tr><td style=\"white-space:nowrap\">133<a name=\"fiji-tikina-133\"> </a></td><td>Udu</td></tr><tr><td style=\"white-space:nowrap\">91<a name=\"fiji-tikina-91\"> </a></td><td>Vanuaso</td></tr><tr><td style=\"white-space:nowrap\">173<a name=\"fiji-tikina-173\"> </a></td><td>Vatulele</td></tr><tr><td style=\"white-space:nowrap\">121<a name=\"fiji-tikina-121\"> </a></td><td>Vaturova</td></tr><tr><td style=\"white-space:nowrap\">149<a name=\"fiji-tikina-149\"> </a></td><td>Vaturu</td></tr><tr><td style=\"white-space:nowrap\">20<a name=\"fiji-tikina-20\"> </a></td><td>Veinuqa</td></tr><tr><td style=\"white-space:nowrap\">19<a name=\"fiji-tikina-19\"> </a></td><td>Veivatuloa</td></tr><tr><td style=\"white-space:nowrap\">53<a name=\"fiji-tikina-53\"> </a></td><td>Verata</td></tr><tr><td style=\"white-space:nowrap\">13<a name=\"fiji-tikina-13\"> </a></td><td>Viria</td></tr><tr><td style=\"white-space:nowrap\">150<a name=\"fiji-tikina-150\"> </a></td><td>Vitogo</td></tr><tr><td style=\"white-space:nowrap\">151<a name=\"fiji-tikina-151\"> </a></td><td>Viwa</td></tr><tr><td style=\"white-space:nowrap\">152<a name=\"fiji-tikina-152\"> </a></td><td>Vuda</td></tr><tr><td style=\"white-space:nowrap\">54<a name=\"fiji-tikina-54\"> </a></td><td>Vugalei</td></tr><tr><td style=\"white-space:nowrap\">79<a name=\"fiji-tikina-79\"> </a></td><td>Vulaga</td></tr><tr><td style=\"white-space:nowrap\">122<a name=\"fiji-tikina-122\"> </a></td><td>Vuna(Cakaudrove)</td></tr><tr><td style=\"white-space:nowrap\">14<a name=\"fiji-tikina-14\"> </a></td><td>Vuna(Naitasiri)</td></tr><tr><td style=\"white-space:nowrap\">28<a name=\"fiji-tikina-28\"> </a></td><td>Vutia</td></tr><tr><td style=\"white-space:nowrap\">106<a name=\"fiji-tikina-106\"> </a></td><td>Vuya</td></tr><tr><td style=\"white-space:nowrap\">174<a name=\"fiji-tikina-174\"> </a></td><td>Wai</td></tr><tr><td style=\"white-space:nowrap\">175<a name=\"fiji-tikina-175\"> </a></td><td>Waicoka</td></tr><tr><td style=\"white-space:nowrap\">117<a name=\"fiji-tikina-117\"> </a></td><td>Wailevu East</td></tr><tr><td style=\"white-space:nowrap\">118<a name=\"fiji-tikina-118\"> </a></td><td>Wailevu West</td></tr><tr><td style=\"white-space:nowrap\">134<a name=\"fiji-tikina-134\"> </a></td><td>Wailevu(Macuata)</td></tr><tr><td style=\"white-space:nowrap\">55<a name=\"fiji-tikina-55\"> </a></td><td>Wailevu(Tailevu)</td></tr><tr><td style=\"white-space:nowrap\">15<a name=\"fiji-tikina-15\"> </a></td><td>Waima</td></tr><tr><td style=\"white-space:nowrap\">56<a name=\"fiji-tikina-56\"> </a></td><td>Wainibuka(Nailega)</td></tr><tr><td style=\"white-space:nowrap\">119<a name=\"fiji-tikina-119\"> </a></td><td>Wainikeli</td></tr><tr><td style=\"white-space:nowrap\">21<a name=\"fiji-tikina-21\"> </a></td><td>Wainikoroiluva</td></tr><tr><td style=\"white-space:nowrap\">16<a name=\"fiji-tikina-16\"> </a></td><td>Wainimala(Nabobuco)</td></tr><tr><td style=\"white-space:nowrap\">107<a name=\"fiji-tikina-107\"> </a></td><td>Wainunu</td></tr><tr><td style=\"white-space:nowrap\">120<a name=\"fiji-tikina-120\"> </a></td><td>Wairiki</td></tr><tr><td style=\"white-space:nowrap\">153<a name=\"fiji-tikina-153\"> </a></td><td>Waya</td></tr><tr><td style=\"white-space:nowrap\">64<a name=\"fiji-tikina-64\"> </a></td><td>Yale</td></tr><tr><td style=\"white-space:nowrap\">154<a name=\"fiji-tikina-154\"> </a></td><td>Yasawa</td></tr><tr><td style=\"white-space:nowrap\">65<a name=\"fiji-tikina-65\"> </a></td><td>Yawe</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://core.fhir.health.gov.fj/CodeSystem/fiji-tikina"] ;
+  fhir:CodeSystem.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.16.840.1.113883.4.642.40.1005.16.8" ]
+  ] ;
+  fhir:CodeSystem.version [ fhir:value "0.9.4"] ;
+  fhir:CodeSystem.name [ fhir:value "FijiTikinaCS"] ;
+  fhir:CodeSystem.title [ fhir:value "Fiji Tikina CodeSystem"] ;
+  fhir:CodeSystem.status [ fhir:value "active"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-10T22:40:37+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "MHMS Fiji"] ;
+  fhir:CodeSystem.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "MHMS Fiji" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://fhir.health.gov.fj" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:ContactDetail.name [ fhir:value "Support" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.fhir.health.gov.fj" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "A code system representing Tikina for use in healthcare information exchange.\n\nCodes and display names below are derived from authoritative Fiji administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs)."] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "FJ" ] ;
+       fhir:Coding.display [ fhir:value "Fiji" ]
+     ]
+  ] ;
+  fhir:CodeSystem.copyright [ fhir:value "Distributed under the Creative Commons CC0-1.0 License (https://creativecommons.org/publicdomain/zero/1.0/)"] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "195"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "80" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Batiki" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "29" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Batiwai" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "35" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bau" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "155" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bemana" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "99" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bua" ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "135" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bulu" ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "22" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Burebasaga" ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "36" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bureitu" ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "176" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bureivanua" ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "177" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bureiwai" ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "81" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bureta" ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "108" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cakaudrove" ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "82" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cawa" ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "66" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cicia" ]
+  ], [
+     fhir:index 14 ;
+     fhir:CodeSystem.concept.code [ fhir:value "123" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cikobia" ]
+  ], [
+     fhir:index 15 ;
+     fhir:CodeSystem.concept.code [ fhir:value "156" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Conua" ]
+  ], [
+     fhir:index 16 ;
+     fhir:CodeSystem.concept.code [ fhir:value "157" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cuvu" ]
+  ], [
+     fhir:index 17 ;
+     fhir:CodeSystem.concept.code [ fhir:value "100" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Dama" ]
+  ], [
+     fhir:index 18 ;
+     fhir:CodeSystem.concept.code [ fhir:value "37" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Dawasamu" ]
+  ], [
+     fhir:index 19 ;
+     fhir:CodeSystem.concept.code [ fhir:value "30" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Deuba" ]
+  ], [
+     fhir:index 20 ;
+     fhir:CodeSystem.concept.code [ fhir:value "124" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Dogotuki" ]
+  ], [
+     fhir:index 21 ;
+     fhir:CodeSystem.concept.code [ fhir:value "38" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Dravo" ]
+  ], [
+     fhir:index 22 ;
+     fhir:CodeSystem.concept.code [ fhir:value "125" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Dreketi(Macuata)" ]
+  ], [
+     fhir:index 23 ;
+     fhir:CodeSystem.concept.code [ fhir:value "23" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Dreketi(Rewa)" ]
+  ], [
+     fhir:index 24 ;
+     fhir:CodeSystem.concept.code [ fhir:value "92" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Itumuta" ]
+  ], [
+     fhir:index 25 ;
+     fhir:CodeSystem.concept.code [ fhir:value "93" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Juju" ]
+  ], [
+     fhir:index 26 ;
+     fhir:CodeSystem.concept.code [ fhir:value "67" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Kabara" ]
+  ], [
+     fhir:index 27 ;
+     fhir:CodeSystem.concept.code [ fhir:value "178" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Kavula" ]
+  ], [
+     fhir:index 28 ;
+     fhir:CodeSystem.concept.code [ fhir:value "31" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Komave(Nadroga)" ]
+  ], [
+     fhir:index 29 ;
+     fhir:CodeSystem.concept.code [ fhir:value "158" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Komave(Nadroga/Navosa)" ]
+  ], [
+     fhir:index 30 ;
+     fhir:CodeSystem.concept.code [ fhir:value "32" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Komave(Serua)" ]
+  ], [
+     fhir:index 31 ;
+     fhir:CodeSystem.concept.code [ fhir:value "159" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Koroinasau" ]
+  ], [
+     fhir:index 32 ;
+     fhir:CodeSystem.concept.code [ fhir:value "109" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Korolau" ]
+  ], [
+     fhir:index 33 ;
+     fhir:CodeSystem.concept.code [ fhir:value "160" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Korolevuiwai" ]
+  ], [
+     fhir:index 34 ;
+     fhir:CodeSystem.concept.code [ fhir:value "101" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Kubulau" ]
+  ], [
+     fhir:index 35 ;
+     fhir:CodeSystem.concept.code [ fhir:value "126" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Labasa" ]
+  ], [
+     fhir:index 36 ;
+     fhir:CodeSystem.concept.code [ fhir:value "68" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lakeba" ]
+  ], [
+     fhir:index 37 ;
+     fhir:CodeSystem.concept.code [ fhir:value "110" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Laucala" ]
+  ], [
+     fhir:index 38 ;
+     fhir:CodeSystem.concept.code [ fhir:value "179" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lawaki" ]
+  ], [
+     fhir:index 39 ;
+     fhir:CodeSystem.concept.code [ fhir:value "102" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lekutu" ]
+  ], [
+     fhir:index 40 ;
+     fhir:CodeSystem.concept.code [ fhir:value "83" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Levuka" ]
+  ], [
+     fhir:index 41 ;
+     fhir:CodeSystem.concept.code [ fhir:value "69" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lomaloma" ]
+  ], [
+     fhir:index 42 ;
+     fhir:CodeSystem.concept.code [ fhir:value "24" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lomanikoro" ]
+  ], [
+     fhir:index 43 ;
+     fhir:CodeSystem.concept.code [ fhir:value "84" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lovoni" ]
+  ], [
+     fhir:index 44 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Lutu" ]
+  ], [
+     fhir:index 45 ;
+     fhir:CodeSystem.concept.code [ fhir:value "127" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Macuata" ]
+  ], [
+     fhir:index 46 ;
+     fhir:CodeSystem.concept.code [ fhir:value "136" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Magodro" ]
+  ], [
+     fhir:index 47 ;
+     fhir:CodeSystem.concept.code [ fhir:value "94" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Malahaha" ]
+  ], [
+     fhir:index 48 ;
+     fhir:CodeSystem.concept.code [ fhir:value "128" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mali" ]
+  ], [
+     fhir:index 49 ;
+     fhir:CodeSystem.concept.code [ fhir:value "161" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Malomalo" ]
+  ], [
+     fhir:index 50 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Matailobau" ]
+  ], [
+     fhir:index 51 ;
+     fhir:CodeSystem.concept.code [ fhir:value "180" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mataso" ]
+  ], [
+     fhir:index 52 ;
+     fhir:CodeSystem.concept.code [ fhir:value "70" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Matuku" ]
+  ], [
+     fhir:index 53 ;
+     fhir:CodeSystem.concept.code [ fhir:value "162" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mavua" ]
+  ], [
+     fhir:index 54 ;
+     fhir:CodeSystem.concept.code [ fhir:value "72" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Moala" ]
+  ], [
+     fhir:index 55 ;
+     fhir:CodeSystem.concept.code [ fhir:value "71" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Moce" ]
+  ], [
+     fhir:index 56 ;
+     fhir:CodeSystem.concept.code [ fhir:value "163" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Momi" ]
+  ], [
+     fhir:index 57 ;
+     fhir:CodeSystem.concept.code [ fhir:value "85" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Moturiki" ]
+  ], [
+     fhir:index 58 ;
+     fhir:CodeSystem.concept.code [ fhir:value "95" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Motusa" ]
+  ], [
+     fhir:index 59 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Muaira" ]
+  ], [
+     fhir:index 60 ;
+     fhir:CodeSystem.concept.code [ fhir:value "73" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mualevu" ]
+  ], [
+     fhir:index 61 ;
+     fhir:CodeSystem.concept.code [ fhir:value "86" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mudu" ]
+  ], [
+     fhir:index 62 ;
+     fhir:CodeSystem.concept.code [ fhir:value "181" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nababa" ]
+  ], [
+     fhir:index 63 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nabaitavo" ]
+  ], [
+     fhir:index 64 ;
+     fhir:CodeSystem.concept.code [ fhir:value "57" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nabukelevu" ]
+  ], [
+     fhir:index 65 ;
+     fhir:CodeSystem.concept.code [ fhir:value "58" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Naceva" ]
+  ], [
+     fhir:index 66 ;
+     fhir:CodeSystem.concept.code [ fhir:value "137" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nacula" ]
+  ], [
+     fhir:index 67 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nadaravakawalu" ]
+  ], [
+     fhir:index 68 ;
+     fhir:CodeSystem.concept.code [ fhir:value "138" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nadi(Ba)" ]
+  ], [
+     fhir:index 69 ;
+     fhir:CodeSystem.concept.code [ fhir:value "103" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nadi(Bua)" ]
+  ], [
+     fhir:index 70 ;
+     fhir:CodeSystem.concept.code [ fhir:value "129" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nadogo" ]
+  ], [
+     fhir:index 71 ;
+     fhir:CodeSystem.concept.code [ fhir:value "164" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nadrau" ]
+  ], [
+     fhir:index 72 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nagonenicolo" ]
+  ], [
+     fhir:index 73 ;
+     fhir:CodeSystem.concept.code [ fhir:value "139" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nailaga" ]
+  ], [
+     fhir:index 74 ;
+     fhir:CodeSystem.concept.code [ fhir:value "195" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Naileva" ]
+  ], [
+     fhir:index 75 ;
+     fhir:CodeSystem.concept.code [ fhir:value "87" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nairai" ]
+  ], [
+     fhir:index 76 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Naitasiri" ]
+  ], [
+     fhir:index 77 ;
+     fhir:CodeSystem.concept.code [ fhir:value "59" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nakasaleka" ]
+  ], [
+     fhir:index 78 ;
+     fhir:CodeSystem.concept.code [ fhir:value "39" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nakelo" ]
+  ], [
+     fhir:index 79 ;
+     fhir:CodeSystem.concept.code [ fhir:value "183" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nakorotubu" ]
+  ], [
+     fhir:index 80 ;
+     fhir:CodeSystem.concept.code [ fhir:value "182" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nakuailava" ]
+  ], [
+     fhir:index 81 ;
+     fhir:CodeSystem.concept.code [ fhir:value "184" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nalaba" ]
+  ], [
+     fhir:index 82 ;
+     fhir:CodeSystem.concept.code [ fhir:value "185" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nalawa" ]
+  ], [
+     fhir:index 83 ;
+     fhir:CodeSystem.concept.code [ fhir:value "140" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nalotawa" ]
+  ], [
+     fhir:index 84 ;
+     fhir:CodeSystem.concept.code [ fhir:value "40" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Naloto(Tailevu)" ]
+  ], [
+     fhir:index 85 ;
+     fhir:CodeSystem.concept.code [ fhir:value "41" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Namalata" ]
+  ], [
+     fhir:index 86 ;
+     fhir:CodeSystem.concept.code [ fhir:value "43" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Namara" ]
+  ], [
+     fhir:index 87 ;
+     fhir:CodeSystem.concept.code [ fhir:value "44" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Namata" ]
+  ], [
+     fhir:index 88 ;
+     fhir:CodeSystem.concept.code [ fhir:value "165" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Namataku" ]
+  ], [
+     fhir:index 89 ;
+     fhir:CodeSystem.concept.code [ fhir:value "45" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Namena" ]
+  ], [
+     fhir:index 90 ;
+     fhir:CodeSystem.concept.code [ fhir:value "17" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Namosi" ]
+  ], [
+     fhir:index 91 ;
+     fhir:CodeSystem.concept.code [ fhir:value "130" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Namuka" ]
+  ], [
+     fhir:index 92 ;
+     fhir:CodeSystem.concept.code [ fhir:value "166" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Naqalimare" ]
+  ], [
+     fhir:index 93 ;
+     fhir:CodeSystem.concept.code [ fhir:value "18" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Naqarawai" ]
+  ], [
+     fhir:index 94 ;
+     fhir:CodeSystem.concept.code [ fhir:value "186" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Naroko" ]
+  ], [
+     fhir:index 95 ;
+     fhir:CodeSystem.concept.code [ fhir:value "187" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nasau" ]
+  ], [
+     fhir:index 96 ;
+     fhir:CodeSystem.concept.code [ fhir:value "46" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nasautoka" ]
+  ], [
+     fhir:index 97 ;
+     fhir:CodeSystem.concept.code [ fhir:value "167" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nasikawa" ]
+  ], [
+     fhir:index 98 ;
+     fhir:CodeSystem.concept.code [ fhir:value "88" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nasinu" ]
+  ], [
+     fhir:index 99 ;
+     fhir:CodeSystem.concept.code [ fhir:value "111" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Natewa" ]
+  ], [
+     fhir:index 100 ;
+     fhir:CodeSystem.concept.code [ fhir:value "42" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nausori" ]
+  ], [
+     fhir:index 101 ;
+     fhir:CodeSystem.concept.code [ fhir:value "104" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Navakasiga" ]
+  ], [
+     fhir:index 102 ;
+     fhir:CodeSystem.concept.code [ fhir:value "168" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Navatusila" ]
+  ], [
+     fhir:index 103 ;
+     fhir:CodeSystem.concept.code [ fhir:value "141" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Naviti" ]
+  ], [
+     fhir:index 104 ;
+     fhir:CodeSystem.concept.code [ fhir:value "188" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Navitilevu" ]
+  ], [
+     fhir:index 105 ;
+     fhir:CodeSystem.concept.code [ fhir:value "189" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Navolau" ]
+  ], [
+     fhir:index 106 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Navuakece" ]
+  ], [
+     fhir:index 107 ;
+     fhir:CodeSystem.concept.code [ fhir:value "89" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Navukailagi" ]
+  ], [
+     fhir:index 108 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nawaidina" ]
+  ], [
+     fhir:index 109 ;
+     fhir:CodeSystem.concept.code [ fhir:value "142" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nawaka" ]
+  ], [
+     fhir:index 110 ;
+     fhir:CodeSystem.concept.code [ fhir:value "112" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Naweni" ]
+  ], [
+     fhir:index 111 ;
+     fhir:CodeSystem.concept.code [ fhir:value "74" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nayau" ]
+  ], [
+     fhir:index 112 ;
+     fhir:CodeSystem.concept.code [ fhir:value "47" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nayavu" ]
+  ], [
+     fhir:index 113 ;
+     fhir:CodeSystem.concept.code [ fhir:value "96" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Noatau" ]
+  ], [
+     fhir:index 114 ;
+     fhir:CodeSystem.concept.code [ fhir:value "25" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Noco" ]
+  ], [
+     fhir:index 115 ;
+     fhir:CodeSystem.concept.code [ fhir:value "169" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Noikoro" ]
+  ], [
+     fhir:index 116 ;
+     fhir:CodeSystem.concept.code [ fhir:value "10" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Noimalu" ]
+  ], [
+     fhir:index 117 ;
+     fhir:CodeSystem.concept.code [ fhir:value "170" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nokonoko" ]
+  ], [
+     fhir:index 118 ;
+     fhir:CodeSystem.concept.code [ fhir:value "33" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nuku(Serua)" ]
+  ], [
+     fhir:index 119 ;
+     fhir:CodeSystem.concept.code [ fhir:value "48" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Nuku(Tailevu)" ]
+  ], [
+     fhir:index 120 ;
+     fhir:CodeSystem.concept.code [ fhir:value "97" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Oinafa" ]
+  ], [
+     fhir:index 121 ;
+     fhir:CodeSystem.concept.code [ fhir:value "75" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Oneata" ]
+  ], [
+     fhir:index 122 ;
+     fhir:CodeSystem.concept.code [ fhir:value "60" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ono(Kadavu)" ]
+  ], [
+     fhir:index 123 ;
+     fhir:CodeSystem.concept.code [ fhir:value "76" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ono(Lau)" ]
+  ], [
+     fhir:index 124 ;
+     fhir:CodeSystem.concept.code [ fhir:value "98" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pepejei" ]
+  ], [
+     fhir:index 125 ;
+     fhir:CodeSystem.concept.code [ fhir:value "143" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Qaliyalatina" ]
+  ], [
+     fhir:index 126 ;
+     fhir:CodeSystem.concept.code [ fhir:value "190" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Rakiraki" ]
+  ], [
+     fhir:index 127 ;
+     fhir:CodeSystem.concept.code [ fhir:value "11" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Rara" ]
+  ], [
+     fhir:index 128 ;
+     fhir:CodeSystem.concept.code [ fhir:value "191" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Raviravi" ]
+  ], [
+     fhir:index 129 ;
+     fhir:CodeSystem.concept.code [ fhir:value "61" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ravitaki" ]
+  ], [
+     fhir:index 130 ;
+     fhir:CodeSystem.concept.code [ fhir:value "144" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Rukuruku" ]
+  ], [
+     fhir:index 131 ;
+     fhir:CodeSystem.concept.code [ fhir:value "145" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sabeto" ]
+  ], [
+     fhir:index 132 ;
+     fhir:CodeSystem.concept.code [ fhir:value "192" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Saivou" ]
+  ], [
+     fhir:index 133 ;
+     fhir:CodeSystem.concept.code [ fhir:value "62" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sanima" ]
+  ], [
+     fhir:index 134 ;
+     fhir:CodeSystem.concept.code [ fhir:value "113" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Saqani" ]
+  ], [
+     fhir:index 135 ;
+     fhir:CodeSystem.concept.code [ fhir:value "131" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sasa" ]
+  ], [
+     fhir:index 136 ;
+     fhir:CodeSystem.concept.code [ fhir:value "146" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Savatu" ]
+  ], [
+     fhir:index 137 ;
+     fhir:CodeSystem.concept.code [ fhir:value "114" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Savusavu" ]
+  ], [
+     fhir:index 138 ;
+     fhir:CodeSystem.concept.code [ fhir:value "90" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sawaieke" ]
+  ], [
+     fhir:index 139 ;
+     fhir:CodeSystem.concept.code [ fhir:value "49" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sawakasa" ]
+  ], [
+     fhir:index 140 ;
+     fhir:CodeSystem.concept.code [ fhir:value "132" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Seaqaqa" ]
+  ], [
+     fhir:index 141 ;
+     fhir:CodeSystem.concept.code [ fhir:value "34" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Serua" ]
+  ], [
+     fhir:index 142 ;
+     fhir:CodeSystem.concept.code [ fhir:value "171" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sigatoka" ]
+  ], [
+     fhir:index 143 ;
+     fhir:CodeSystem.concept.code [ fhir:value "147" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sikituru" ]
+  ], [
+     fhir:index 144 ;
+     fhir:CodeSystem.concept.code [ fhir:value "105" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Solevu" ]
+  ], [
+     fhir:index 145 ;
+     fhir:CodeSystem.concept.code [ fhir:value "12" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Soloira" ]
+  ], [
+     fhir:index 146 ;
+     fhir:CodeSystem.concept.code [ fhir:value "26" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Suva" ]
+  ], [
+     fhir:index 147 ;
+     fhir:CodeSystem.concept.code [ fhir:value "50" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Tai" ]
+  ], [
+     fhir:index 148 ;
+     fhir:CodeSystem.concept.code [ fhir:value "51" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Taivugalei" ]
+  ], [
+     fhir:index 149 ;
+     fhir:CodeSystem.concept.code [ fhir:value "148" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Tavua(Ba)" ]
+  ], [
+     fhir:index 150 ;
+     fhir:CodeSystem.concept.code [ fhir:value "193" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Tavua(Ra)" ]
+  ], [
+     fhir:index 151 ;
+     fhir:CodeSystem.concept.code [ fhir:value "63" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Tavuki" ]
+  ], [
+     fhir:index 152 ;
+     fhir:CodeSystem.concept.code [ fhir:value "115" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Tawake" ]
+  ], [
+     fhir:index 153 ;
+     fhir:CodeSystem.concept.code [ fhir:value "27" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Toga" ]
+  ], [
+     fhir:index 154 ;
+     fhir:CodeSystem.concept.code [ fhir:value "194" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Tokaimalo" ]
+  ], [
+     fhir:index 155 ;
+     fhir:CodeSystem.concept.code [ fhir:value "52" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Tokatoka" ]
+  ], [
+     fhir:index 156 ;
+     fhir:CodeSystem.concept.code [ fhir:value "77" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Totoya" ]
+  ], [
+     fhir:index 157 ;
+     fhir:CodeSystem.concept.code [ fhir:value "78" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Totoya(Vanuavatu)" ]
+  ], [
+     fhir:index 158 ;
+     fhir:CodeSystem.concept.code [ fhir:value "116" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Tunuloa" ]
+  ], [
+     fhir:index 159 ;
+     fhir:CodeSystem.concept.code [ fhir:value "172" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Tuva" ]
+  ], [
+     fhir:index 160 ;
+     fhir:CodeSystem.concept.code [ fhir:value "133" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Udu" ]
+  ], [
+     fhir:index 161 ;
+     fhir:CodeSystem.concept.code [ fhir:value "91" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vanuaso" ]
+  ], [
+     fhir:index 162 ;
+     fhir:CodeSystem.concept.code [ fhir:value "173" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vatulele" ]
+  ], [
+     fhir:index 163 ;
+     fhir:CodeSystem.concept.code [ fhir:value "121" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vaturova" ]
+  ], [
+     fhir:index 164 ;
+     fhir:CodeSystem.concept.code [ fhir:value "149" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vaturu" ]
+  ], [
+     fhir:index 165 ;
+     fhir:CodeSystem.concept.code [ fhir:value "20" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Veinuqa" ]
+  ], [
+     fhir:index 166 ;
+     fhir:CodeSystem.concept.code [ fhir:value "19" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Veivatuloa" ]
+  ], [
+     fhir:index 167 ;
+     fhir:CodeSystem.concept.code [ fhir:value "53" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Verata" ]
+  ], [
+     fhir:index 168 ;
+     fhir:CodeSystem.concept.code [ fhir:value "13" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Viria" ]
+  ], [
+     fhir:index 169 ;
+     fhir:CodeSystem.concept.code [ fhir:value "150" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vitogo" ]
+  ], [
+     fhir:index 170 ;
+     fhir:CodeSystem.concept.code [ fhir:value "151" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Viwa" ]
+  ], [
+     fhir:index 171 ;
+     fhir:CodeSystem.concept.code [ fhir:value "152" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vuda" ]
+  ], [
+     fhir:index 172 ;
+     fhir:CodeSystem.concept.code [ fhir:value "54" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vugalei" ]
+  ], [
+     fhir:index 173 ;
+     fhir:CodeSystem.concept.code [ fhir:value "79" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vulaga" ]
+  ], [
+     fhir:index 174 ;
+     fhir:CodeSystem.concept.code [ fhir:value "122" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vuna(Cakaudrove)" ]
+  ], [
+     fhir:index 175 ;
+     fhir:CodeSystem.concept.code [ fhir:value "14" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vuna(Naitasiri)" ]
+  ], [
+     fhir:index 176 ;
+     fhir:CodeSystem.concept.code [ fhir:value "28" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vutia" ]
+  ], [
+     fhir:index 177 ;
+     fhir:CodeSystem.concept.code [ fhir:value "106" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vuya" ]
+  ], [
+     fhir:index 178 ;
+     fhir:CodeSystem.concept.code [ fhir:value "174" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Wai" ]
+  ], [
+     fhir:index 179 ;
+     fhir:CodeSystem.concept.code [ fhir:value "175" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Waicoka" ]
+  ], [
+     fhir:index 180 ;
+     fhir:CodeSystem.concept.code [ fhir:value "117" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Wailevu East" ]
+  ], [
+     fhir:index 181 ;
+     fhir:CodeSystem.concept.code [ fhir:value "118" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Wailevu West" ]
+  ], [
+     fhir:index 182 ;
+     fhir:CodeSystem.concept.code [ fhir:value "134" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Wailevu(Macuata)" ]
+  ], [
+     fhir:index 183 ;
+     fhir:CodeSystem.concept.code [ fhir:value "55" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Wailevu(Tailevu)" ]
+  ], [
+     fhir:index 184 ;
+     fhir:CodeSystem.concept.code [ fhir:value "15" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Waima" ]
+  ], [
+     fhir:index 185 ;
+     fhir:CodeSystem.concept.code [ fhir:value "56" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Wainibuka(Nailega)" ]
+  ], [
+     fhir:index 186 ;
+     fhir:CodeSystem.concept.code [ fhir:value "119" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Wainikeli" ]
+  ], [
+     fhir:index 187 ;
+     fhir:CodeSystem.concept.code [ fhir:value "21" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Wainikoroiluva" ]
+  ], [
+     fhir:index 188 ;
+     fhir:CodeSystem.concept.code [ fhir:value "16" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Wainimala(Nabobuco)" ]
+  ], [
+     fhir:index 189 ;
+     fhir:CodeSystem.concept.code [ fhir:value "107" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Wainunu" ]
+  ], [
+     fhir:index 190 ;
+     fhir:CodeSystem.concept.code [ fhir:value "120" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Wairiki" ]
+  ], [
+     fhir:index 191 ;
+     fhir:CodeSystem.concept.code [ fhir:value "153" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Waya" ]
+  ], [
+     fhir:index 192 ;
+     fhir:CodeSystem.concept.code [ fhir:value "64" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Yale" ]
+  ], [
+     fhir:index 193 ;
+     fhir:CodeSystem.concept.code [ fhir:value "154" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Yasawa" ]
+  ], [
+     fhir:index 194 ;
+     fhir:CodeSystem.concept.code [ fhir:value "65" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Yawe" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://core.fhir.health.gov.fj/CodeSystem/fiji-tikina.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

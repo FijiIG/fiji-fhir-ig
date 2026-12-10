@@ -1,0 +1,199 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://core.fhir.health.gov.fj/CodeSystem/fiji-religious-affiliation> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "fiji-religious-affiliation"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem fiji-religious-affiliation</b></p><a name=\"fiji-religious-affiliation\"> </a><a name=\"hcfiji-religious-affiliation\"> </a><p>This case-sensitive code system <code>https://core.fhir.health.gov.fj/CodeSystem/fiji-religious-affiliation</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">140000002<a name=\"fiji-religious-affiliation-140000002\"> </a></td><td>All Nation</td></tr><tr><td style=\"white-space:nowrap\">9<a name=\"fiji-religious-affiliation-9\"> </a></td><td>Anglican</td></tr><tr><td style=\"white-space:nowrap\">130000508<a name=\"fiji-religious-affiliation-130000508\"> </a></td><td>Apostle</td></tr><tr><td style=\"white-space:nowrap\">8<a name=\"fiji-religious-affiliation-8\"> </a></td><td>Assembly of God</td></tr><tr><td style=\"white-space:nowrap\">14<a name=\"fiji-religious-affiliation-14\"> </a></td><td>Bahai</td></tr><tr><td style=\"white-space:nowrap\">11<a name=\"fiji-religious-affiliation-11\"> </a></td><td>Baptist</td></tr><tr><td style=\"white-space:nowrap\">16<a name=\"fiji-religious-affiliation-16\"> </a></td><td>Buddist</td></tr><tr><td style=\"white-space:nowrap\">320001619<a name=\"fiji-religious-affiliation-320001619\"> </a></td><td>Christian Greek Orthodox</td></tr><tr><td style=\"white-space:nowrap\">140000030<a name=\"fiji-religious-affiliation-140000030\"> </a></td><td>Christian Mission Fellowship</td></tr><tr><td style=\"white-space:nowrap\">150001002<a name=\"fiji-religious-affiliation-150001002\"> </a></td><td>Christian Outreach Centre</td></tr><tr><td style=\"white-space:nowrap\">990000105<a name=\"fiji-religious-affiliation-990000105\"> </a></td><td>Christian Revival Crusade</td></tr><tr><td style=\"white-space:nowrap\">130000509<a name=\"fiji-religious-affiliation-130000509\"> </a></td><td>Church of Christ</td></tr><tr><td style=\"white-space:nowrap\">6<a name=\"fiji-religious-affiliation-6\"> </a></td><td>Church of Nazarene</td></tr><tr><td style=\"white-space:nowrap\">320000333<a name=\"fiji-religious-affiliation-320000333\"> </a></td><td>Church of the Poor</td></tr><tr><td style=\"white-space:nowrap\">2<a name=\"fiji-religious-affiliation-2\"> </a></td><td>Congregational Christian Church</td></tr><tr><td style=\"white-space:nowrap\">990000106<a name=\"fiji-religious-affiliation-990000106\"> </a></td><td>Faith Ministry</td></tr><tr><td style=\"white-space:nowrap\">150001003<a name=\"fiji-religious-affiliation-150001003\"> </a></td><td>Gospel</td></tr><tr><td style=\"white-space:nowrap\">15<a name=\"fiji-religious-affiliation-15\"> </a></td><td>Hindu</td></tr><tr><td style=\"white-space:nowrap\">12<a name=\"fiji-religious-affiliation-12\"> </a></td><td>Jehovah's Witness</td></tr><tr><td style=\"white-space:nowrap\">4<a name=\"fiji-religious-affiliation-4\"> </a></td><td>Latter Day Saints</td></tr><tr><td style=\"white-space:nowrap\">1<a name=\"fiji-religious-affiliation-1\"> </a></td><td>Methodist</td></tr><tr><td style=\"white-space:nowrap\">17<a name=\"fiji-religious-affiliation-17\"> </a></td><td>Muslim</td></tr><tr><td style=\"white-space:nowrap\">120001106<a name=\"fiji-religious-affiliation-120001106\"> </a></td><td>New Life</td></tr><tr><td style=\"white-space:nowrap\">120001105<a name=\"fiji-religious-affiliation-120001105\"> </a></td><td>New Methodist</td></tr><tr><td style=\"white-space:nowrap\">13<a name=\"fiji-religious-affiliation-13\"> </a></td><td>Other</td></tr><tr><td style=\"white-space:nowrap\">990000107<a name=\"fiji-religious-affiliation-990000107\"> </a></td><td>Outreach</td></tr><tr><td style=\"white-space:nowrap\">140000427<a name=\"fiji-religious-affiliation-140000427\"> </a></td><td>Penticost</td></tr><tr><td style=\"white-space:nowrap\">10<a name=\"fiji-religious-affiliation-10\"> </a></td><td>Protestant</td></tr><tr><td style=\"white-space:nowrap\">3<a name=\"fiji-religious-affiliation-3\"> </a></td><td>Roman Catholic</td></tr><tr><td style=\"white-space:nowrap\">320000332<a name=\"fiji-religious-affiliation-320000332\"> </a></td><td>Salvation Army</td></tr><tr><td style=\"white-space:nowrap\">5<a name=\"fiji-religious-affiliation-5\"> </a></td><td>Seventh Day Adventist</td></tr><tr><td style=\"white-space:nowrap\">320000331<a name=\"fiji-religious-affiliation-320000331\"> </a></td><td>Sikh</td></tr><tr><td style=\"white-space:nowrap\">7<a name=\"fiji-religious-affiliation-7\"> </a></td><td>Unknown</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://core.fhir.health.gov.fj/CodeSystem/fiji-religious-affiliation"] ;
+  fhir:CodeSystem.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.16.840.1.113883.4.642.40.1005.16.17" ]
+  ] ;
+  fhir:CodeSystem.version [ fhir:value "0.9.4"] ;
+  fhir:CodeSystem.name [ fhir:value "FijiReligiousAffiliationCS"] ;
+  fhir:CodeSystem.title [ fhir:value "Religious Affiliation"] ;
+  fhir:CodeSystem.status [ fhir:value "active"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-10T22:40:37+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "MHMS Fiji"] ;
+  fhir:CodeSystem.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "MHMS Fiji" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://fhir.health.gov.fj" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:ContactDetail.name [ fhir:value "Support" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.fhir.health.gov.fj" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "A code system representing Religious Affiliation used in legacy data in MHMS.\n\nCodes and display names below are derived from authoritative Fiji administrative dataset in 'Reference Data For FHIR IG.xlsx' workbook (see Docs)."] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "FJ" ] ;
+       fhir:Coding.display [ fhir:value "Fiji" ]
+     ]
+  ] ;
+  fhir:CodeSystem.copyright [ fhir:value "Distributed under the Creative Commons CC0-1.0 License (https://creativecommons.org/publicdomain/zero/1.0/)"] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "33"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "140000002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "All Nation" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "9" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Anglican" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "130000508" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Apostle" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "8" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Assembly of God" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "14" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Bahai" ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "11" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Baptist" ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "16" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Buddist" ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "320001619" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Christian Greek Orthodox" ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "140000030" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Christian Mission Fellowship" ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "150001002" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Christian Outreach Centre" ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "990000105" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Christian Revival Crusade" ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "130000509" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Church of Christ" ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "6" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Church of Nazarene" ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "320000333" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Church of the Poor" ]
+  ], [
+     fhir:index 14 ;
+     fhir:CodeSystem.concept.code [ fhir:value "2" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Congregational Christian Church" ]
+  ], [
+     fhir:index 15 ;
+     fhir:CodeSystem.concept.code [ fhir:value "990000106" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Faith Ministry" ]
+  ], [
+     fhir:index 16 ;
+     fhir:CodeSystem.concept.code [ fhir:value "150001003" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Gospel" ]
+  ], [
+     fhir:index 17 ;
+     fhir:CodeSystem.concept.code [ fhir:value "15" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hindu" ]
+  ], [
+     fhir:index 18 ;
+     fhir:CodeSystem.concept.code [ fhir:value "12" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Jehovah's Witness" ]
+  ], [
+     fhir:index 19 ;
+     fhir:CodeSystem.concept.code [ fhir:value "4" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Latter Day Saints" ]
+  ], [
+     fhir:index 20 ;
+     fhir:CodeSystem.concept.code [ fhir:value "1" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Methodist" ]
+  ], [
+     fhir:index 21 ;
+     fhir:CodeSystem.concept.code [ fhir:value "17" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Muslim" ]
+  ], [
+     fhir:index 22 ;
+     fhir:CodeSystem.concept.code [ fhir:value "120001106" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "New Life" ]
+  ], [
+     fhir:index 23 ;
+     fhir:CodeSystem.concept.code [ fhir:value "120001105" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "New Methodist" ]
+  ], [
+     fhir:index 24 ;
+     fhir:CodeSystem.concept.code [ fhir:value "13" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Other" ]
+  ], [
+     fhir:index 25 ;
+     fhir:CodeSystem.concept.code [ fhir:value "990000107" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Outreach" ]
+  ], [
+     fhir:index 26 ;
+     fhir:CodeSystem.concept.code [ fhir:value "140000427" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Penticost" ]
+  ], [
+     fhir:index 27 ;
+     fhir:CodeSystem.concept.code [ fhir:value "10" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Protestant" ]
+  ], [
+     fhir:index 28 ;
+     fhir:CodeSystem.concept.code [ fhir:value "3" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Roman Catholic" ]
+  ], [
+     fhir:index 29 ;
+     fhir:CodeSystem.concept.code [ fhir:value "320000332" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Salvation Army" ]
+  ], [
+     fhir:index 30 ;
+     fhir:CodeSystem.concept.code [ fhir:value "5" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Seventh Day Adventist" ]
+  ], [
+     fhir:index 31 ;
+     fhir:CodeSystem.concept.code [ fhir:value "320000331" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sikh" ]
+  ], [
+     fhir:index 32 ;
+     fhir:CodeSystem.concept.code [ fhir:value "7" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Unknown" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://core.fhir.health.gov.fj/CodeSystem/fiji-religious-affiliation.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+
